@@ -136,7 +136,7 @@
   },
   {
     "category": "The Arts & Literature",
-    "word": "Illiad",
+    "word": "The Iliad",
     "explanation": "Homer's epic poem about the Trojan War and the hero Achilles."
   },
   {
@@ -1116,11 +1116,6 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Microsoft Xbox",
-    "explanation": "A video gaming brand created by Microsoft that includes a series of consoles and the popular Game Pass service."
-  },
-  {
-    "category": "Brands & Companies",
     "word": "PlayStation",
     "explanation": "The world-famous video game console brand produced by Sony, known for its best-selling systems and exclusive games."
   },
@@ -1162,7 +1157,7 @@
   {
     "category": "Brands & Companies",
     "word": "General Electric",
-    "explanation": "An American conglomerate that operates in aviation, power, and renewable energy, once led by the famous Jack Welch."
+    "explanation": "An American company dating to 1892, historically known for electrical equipment, appliances, and jet engines."
   },
   {
     "category": "Brands & Companies",
@@ -1906,11 +1901,6 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Bitcoin",
-    "explanation": "The world's first and most famous cryptocurrency, a digital currency that operates independently of any central bank."
-  },
-  {
-    "category": "Brands & Companies",
     "word": "Robinhood",
     "explanation": "A financial services app that popularized commission-free trading of stocks and cryptocurrencies for individual investors."
   },
@@ -2028,11 +2018,6 @@
     "category": "Brands & Companies",
     "word": "AliExpress",
     "explanation": "An online retail service based in China that is part of the Alibaba Group, known for its wide range of very low-priced products."
-  },
-  {
-    "category": "Brands & Companies",
-    "word": "X",
-    "explanation": "The social media platform formerly known as Twitter, known for its short-form posts and real-time news updates."
   },
   {
     "category": "Brands & Companies",
@@ -2188,11 +2173,6 @@
     "category": "Everyday Objects",
     "word": "Wallet",
     "explanation": "A small, flat folding case used for carrying paper money, credit cards, and identification."
-  },
-  {
-    "category": "Everyday Objects",
-    "word": "Wristwatch",
-    "explanation": "A small clock worn on a strap around the wrist to allow a person to check the time easily."
   },
   {
     "category": "Everyday Objects",
@@ -2788,11 +2768,6 @@
     "category": "Everyday Objects",
     "word": "Purse",
     "explanation": "A small bag used by women for carrying money and personal items like makeup and keys."
-  },
-  {
-    "category": "Everyday Objects",
-    "word": "Handbag",
-    "explanation": "A medium to large bag used for carrying everyday personal items, often with handles or a shoulder strap."
   },
   {
     "category": "Everyday Objects",
@@ -3818,11 +3793,6 @@
     "category": "Everyday Objects",
     "word": "Washcloth",
     "explanation": "A small square cloth used for washing the face or body."
-  },
-  {
-    "category": "Everyday Objects",
-    "word": "Scales",
-    "explanation": "A device used to measure how much a person or object weighs."
   },
   {
     "category": "Everyday Objects",
@@ -5041,11 +5011,6 @@
   },
   {
     "category": "Famous People",
-    "word": "Fred Rogers",
-    "explanation": "An American television host and Presbyterian minister known as the creator and host of 'Mister Rogers' Neighborhood.' He was famous for his kindness and his focus on children's emotional health."
-  },
-  {
-    "category": "Famous People",
     "word": "Anthony Bourdain",
     "explanation": "An American celebrity chef and travel documentarian who hosted 'No Reservations' and 'Parts Unknown.' He was celebrated for his storytelling and his exploration of international culture through food."
   },
@@ -5551,11 +5516,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Shaggy Rogers",
-    "explanation": "Scooby-Doo's best friend and fellow coward, known for his green shirt, messy hair, and enormous appetite. He is often the first to run from danger."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Fred Jones",
     "explanation": "The leader of the Mystery Inc. gang in 'Scooby-Doo,' known for driving the Mystery Machine and setting elaborate traps to catch villains."
   },
@@ -5588,11 +5548,6 @@
     "category": "Fictional Characters",
     "word": "Goofy",
     "explanation": "A tall, anthropomorphic dog who is one of Mickey Mouse's best friends. He is known for his clumsiness, his unique laugh, and his signature catchphrase 'Gawrsh!'"
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Popeye the Sailor",
-    "explanation": "A muscular sailor character known for eating spinach to gain superhuman strength. He is often seen protecting his girlfriend, Olive Oyl, from the villain Bluto."
   },
   {
     "category": "Fictional Characters",
@@ -6036,11 +5991,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Dwight",
-    "explanation": "A beet farmer and top salesman at Dunder Mifflin known for his intense personality and strict adherence to rules. He is the Assistant to the Regional Manager and a black belt in karate."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Jim",
     "explanation": "A salesman at Dunder Mifflin known for his pranks on Dwight and his long-running romance with the receptionist, Pam. He often looks directly at the camera to share his reactions to office antics."
   },
@@ -6456,11 +6406,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "The Hulk",
-    "explanation": "The alter ego of scientist Bruce Banner, who transforms into a giant, green, incredibly strong monster whenever he is overcome by rage."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Star-Lord",
     "explanation": "Peter Quill, the half-human leader of the Guardians of the Galaxy who is known for his love of 1970s and 80s music and his signature mask."
   },
@@ -6493,16 +6438,6 @@
     "category": "Fictional Characters",
     "word": "Falcon",
     "explanation": "Sam Wilson, a hero who uses a pair of mechanical wings to fly and later takes on the mantle of Captain America after Steve Rogers retires."
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Lord Voldemort",
-    "explanation": "The evilest wizard of all time who sought to achieve immortality and rule over the wizarding world, famously known as 'He-Who-Must-Not-Be-Named.'"
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Albus Dumbledore",
-    "explanation": "The wise and powerful headmaster of Hogwarts who served as a mentor to Harry Potter and led the fight against Voldemort."
   },
   {
     "category": "Fictional Characters",
@@ -6561,11 +6496,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Squidward Tentacles",
-    "explanation": "SpongeBob's grumpy neighbor who plays the clarinet and hates his job at the Krusty Krab."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Marge Simpson",
     "explanation": "The mother of the Simpson family who is known for her tall, blue hair and her raspy voice."
   },
@@ -6596,18 +6526,8 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "The Genie",
-    "explanation": "The magical blue being from the movie Aladdin who lives in a lamp and is voiced by Robin Williams."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Dwight Schrute",
     "explanation": "A top paper salesman and beet farmer in The Office who is obsessed with rules and authority."
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Pooh Bear",
-    "explanation": "An alternative name for Winnie the Pooh, the honey-loving bear from the Hundred Acre Wood."
   },
   {
     "category": "Fictional Characters",
@@ -7511,11 +7431,6 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Tikka Masala",
-    "explanation": "A dish consisting of roasted marinated chicken chunks in a spiced sauce. The sauce is usually creamy and orange-colored due to the use of tomato and spices."
-  },
-  {
-    "category": "Food & Drinks",
     "word": "Peking Duck",
     "explanation": "A dish from Beijing that has been prepared since the imperial era. It is characterized by its thin, crisp skin and is traditionally served with pancakes and hoisin sauce."
   },
@@ -7656,11 +7571,6 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Onion Soup",
-    "explanation": "A type of soup usually based on meat stock and onions, and often served gratiné with croutons and cheese on top."
-  },
-  {
-    "category": "Food & Drinks",
     "word": "Minestrone",
     "explanation": "A thick soup of Italian origin made with vegetables, often with the addition of pasta or rice, sometimes both."
   },
@@ -7796,8 +7706,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Jelly",
-    "explanation": "A semi-solid, wobbly dessert made from fruit juice and gelatin. It is often served to children as a snack."
+    "word": "Jell-O",
+    "explanation": "A sweet gelatin dessert, often fruit-flavored, that sets into a soft, wobbly shape."
   },
   {
     "category": "Food & Drinks",
@@ -8381,8 +8291,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Margarita Pizza",
-    "explanation": "A simple Italian pizza topped with tomatoes, sliced mozzarella, fresh basil, and extra-virgin olive oil, representing the colors of the Italian flag."
+    "word": "Margherita Pizza",
+    "explanation": "A simple Italian pizza topped with tomatoes, mozzarella, and fresh basil."
   },
   {
     "category": "Food & Drinks",
@@ -8503,11 +8413,6 @@
     "category": "Food & Drinks",
     "word": "Balsamic Vinegar",
     "explanation": "A very dark, concentrated, and intensely flavored vinegar originating in Italy, made wholly or partially from grape must."
-  },
-  {
-    "category": "Food & Drinks",
-    "word": "Mac and Cheese",
-    "explanation": "A comfort dish of macaroni pasta in a creamy cheese sauce, especially associated with boxed dinners and American home cooking."
   },
   {
     "category": "Food & Drinks",
@@ -8787,7 +8692,7 @@
   {
     "category": "Games & Toys",
     "word": "Mortal Kombat",
-    "explanation": "A fighting game series famous for its 'Fatalities' and its secret characters like Scorpion and Sub-Zero."
+    "explanation": "A fighting game series famous for its brutal finishing moves called Fatalities and characters such as Scorpion and Sub-Zero."
   },
   {
     "category": "Games & Toys",
@@ -9126,11 +9031,6 @@
   },
   {
     "category": "Games & Toys",
-    "word": "MUD",
-    "explanation": "Multi-User Dungeon; an early type of multiplayer real-time virtual world, usually text-based."
-  },
-  {
-    "category": "Games & Toys",
     "word": "Mod",
     "explanation": "Short for modification; an alteration by players or fans of a video game that changes how it looks or plays."
   },
@@ -9218,11 +9118,6 @@
     "category": "Games & Toys",
     "word": "Game Boy Color",
     "explanation": "An upgraded version of the original Game Boy that featured a color screen."
-  },
-  {
-    "category": "Games & Toys",
-    "word": "Tetrimino",
-    "explanation": "The official name for the geometric shapes that fall in the game of Tetris."
   },
   {
     "category": "Games & Toys",
@@ -9343,11 +9238,6 @@
     "category": "Games & Toys",
     "word": "Cloud Gaming",
     "explanation": "A type of online gaming that runs games on remote servers and streams them directly to a user's device."
-  },
-  {
-    "category": "Games & Toys",
-    "word": "Subscription Service",
-    "explanation": "A business model where a customer must pay a recurring price at regular intervals to access a service."
   },
   {
     "category": "Games & Toys",
@@ -9797,7 +9687,7 @@
   {
     "category": "General Knowledge",
     "word": "Optician",
-    "explanation": "A person qualified to prescribe and dispense glasses and contact lenses."
+    "explanation": "A professional who fits and dispenses eyeglasses and contact lenses based on a prescription."
   },
   {
     "category": "General Knowledge",
@@ -9806,8 +9696,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Physiotherapist",
-    "explanation": "A person qualified to treat disease, injury, or deformity by physical methods such as massage and exercise."
+    "word": "Physical Therapist",
+    "explanation": "A health professional who helps people improve movement and function through physical therapy."
   },
   {
     "category": "General Knowledge",
@@ -10427,7 +10317,7 @@
   {
     "category": "General Knowledge",
     "word": "Leap Year",
-    "explanation": "A year, occurring once every four years, that has 366 days including February 29th."
+    "explanation": "A year with 366 days, including February 29; it usually occurs every four years, with exceptions for some century years."
   },
   {
     "category": "General Knowledge",
@@ -10476,8 +10366,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Caravan",
-    "explanation": "A vehicle equipped for living in, typically towed by a car and used for vacations."
+    "word": "Travel Trailer",
+    "explanation": "A vehicle equipped for living in that is towed by another vehicle, often used for vacations."
   },
   {
     "category": "General Knowledge",
@@ -10728,11 +10618,6 @@
     "category": "General Knowledge",
     "word": "Millennium",
     "explanation": "A period of a thousand years."
-  },
-  {
-    "category": "General Knowledge",
-    "word": "Journal",
-    "explanation": "A daily record of news and events of a personal nature; a diary."
   },
   {
     "category": "General Knowledge",
@@ -11382,7 +11267,7 @@
   {
     "category": "General Knowledge",
     "word": "Mortgage",
-    "explanation": "A legal agreement by which a bank or other creditor lends money at interest in exchange for taking title of the debtor's property."
+    "explanation": "A loan used to buy or refinance a home, with the property serving as security for repayment."
   },
   {
     "category": "General Knowledge",
@@ -11678,11 +11563,6 @@
     "category": "General Knowledge",
     "word": "Security",
     "explanation": "The state of being free from danger or threat."
-  },
-  {
-    "category": "General Knowledge",
-    "word": "Encipher",
-    "explanation": "To convert information into a code or cipher, typically to prevent unauthorized access."
   },
   {
     "category": "General Knowledge",
@@ -12156,7 +12036,7 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Action speaks louder than words",
+    "word": "Actions speak louder than words",
     "explanation": "A proverb meaning that what you do is more significant than what you say."
   },
   {
@@ -12293,11 +12173,6 @@
     "category": "History & Mythology",
     "word": "Joan of Arc",
     "explanation": "A French heroine and saint who led the French army to several important victories during the Hundred Years' War before being burned at the stake."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "Tutankhamun",
-    "explanation": "An ancient Egyptian pharaoh whose nearly intact tomb was discovered in 1922, making him a household name as 'King Tut.'"
   },
   {
     "category": "History & Mythology",
@@ -12611,11 +12486,6 @@
   },
   {
     "category": "History & Mythology",
-    "word": "Magellan",
-    "explanation": "Ferdinand Magellan, a Portuguese explorer who organized the Spanish expedition to the East Indies from 1519 to 1522, resulting in the first circumnavigation of the Earth."
-  },
-  {
-    "category": "History & Mythology",
     "word": "Marco Polo",
     "explanation": "An Italian merchant, explorer, and writer who traveled through Asia along the Silk Road between 1271 and 1295."
   },
@@ -12623,11 +12493,6 @@
     "category": "History & Mythology",
     "word": "Vasco da Gama",
     "explanation": "A Portuguese explorer and the first European to reach India by sea, connecting Europe and Asia by an ocean route."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "Captain Cook",
-    "explanation": "James Cook, a British explorer and cartographer who made detailed maps of Newfoundland prior to making three voyages to the Pacific Ocean."
   },
   {
     "category": "History & Mythology",
@@ -12866,11 +12731,6 @@
   },
   {
     "category": "History & Mythology",
-    "word": "King Louis XIV",
-    "explanation": "Known as the 'Sun King,' the King of France who built the Palace of Versailles and ruled for over 72 years."
-  },
-  {
-    "category": "History & Mythology",
     "word": "Marie Antoinette",
     "explanation": "The last Queen of France before the French Revolution, often associated with the phrase 'Let them eat cake.'"
   },
@@ -13102,7 +12962,7 @@
   {
     "category": "History & Mythology",
     "word": "Thomas Edison",
-    "explanation": "The American inventor of the light bulb, the phonograph, and the motion picture camera."
+    "explanation": "An American inventor who developed the phonograph and helped make electric lighting and motion pictures practical."
   },
   {
     "category": "History & Mythology",
@@ -13123,21 +12983,6 @@
     "category": "History & Mythology",
     "word": "Malala Yousafzai",
     "explanation": "A Pakistani activist for female education and the youngest-ever Nobel Prize laureate, who survived an assassination attempt by the Taliban."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The French Revolution",
-    "explanation": "A period of radical social and political change in France that ended the monarchy and led to the rise of Napoleon."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The Industrial Revolution",
-    "explanation": "The transition to new manufacturing processes in Europe and the US, moving from hand production to machines."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The Black Death",
-    "explanation": "A devastating global epidemic of bubonic plague that killed nearly half of Europe's population in the 14th century."
   },
   {
     "category": "History & Mythology",
@@ -13318,11 +13163,6 @@
     "category": "History & Mythology",
     "word": "Ancient Rome",
     "explanation": "The civilization that grew from a small town in Italy to become a massive empire that dominated the Mediterranean for centuries."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The Renaissance",
-    "explanation": "The 'rebirth' of European culture, art, and science that followed the Middle Ages, beginning in 14th-century Italy."
   },
   {
     "category": "History & Mythology",
@@ -14556,7 +14396,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "The Great British Bake Off",
+    "word": "The Great British Baking Show",
     "explanation": "A popular baking competition where amateur bakers face a series of challenges to impress judges with their cakes, breads, and pastries."
   },
   {
@@ -15286,7 +15126,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "The 101 Dalmatians",
+    "word": "One Hundred and One Dalmatians",
     "explanation": "An animated adventure where two dogs must rescue their puppies from the villainous Cruella de Vil, who wants to use their fur for a coat."
   },
   {
@@ -15676,11 +15516,6 @@
   },
   {
     "category": "Movies & TV",
-    "word": "Parks and Rec",
-    "explanation": "A shortened title for the comedy series 'Parks and Recreation,' following the public servants of Pawnee."
-  },
-  {
-    "category": "Movies & TV",
     "word": "Scooby-Doo",
     "explanation": "An animated franchise about a group of mystery-solving teens and their talking Great Dane."
   },
@@ -15862,7 +15697,7 @@
   {
     "category": "Movies & TV",
     "word": "Ben Affleck",
-    "explanation": "An actor and director who won Oscars for writing 'Good Will Hunting' and directing the thriller 'Argo.'"
+    "explanation": "An actor and director who won Oscars for co-writing 'Good Will Hunting' and producing the Best Picture winner 'Argo.'"
   },
   {
     "category": "Movies & TV",
@@ -15897,7 +15732,7 @@
   {
     "category": "Movies & TV",
     "word": "Robert De Niro",
-    "explanation": "A legendary actor known for his collaborations with Martin Scorsese in films like 'Taxi Driver' and 'The Godfather Part II.'"
+    "explanation": "A legendary actor known for his collaborations with Martin Scorsese in films like 'Taxi Driver' and 'Goodfellas.'"
   },
   {
     "category": "Movies & TV",
@@ -16242,7 +16077,7 @@
   {
     "category": "Movies & TV",
     "word": "Sundance Film Festival",
-    "explanation": "The largest independent film festival in the United States, founded by Robert Redford to support new filmmakers."
+    "explanation": "A major independent film festival in the United States, presented by the Sundance Institute and associated with Robert Redford."
   },
   {
     "category": "Movies & TV",
@@ -16327,7 +16162,7 @@
   {
     "category": "Movies & TV",
     "word": "Method Acting",
-    "explanation": "A technique where actors stay in character even when the cameras aren't rolling to achieve a more realistic performance."
+    "explanation": "An approach to acting in which performers draw on personal experience and emotion to create a convincing character."
   },
   {
     "category": "Movies & TV",
@@ -16608,11 +16443,6 @@
     "category": "Movies & TV",
     "word": "Easter Egg",
     "explanation": "A hidden message, reference, or feature in a movie or TV show that is intended for fans to discover."
-  },
-  {
-    "category": "Movies & TV",
-    "word": "Met Gala",
-    "explanation": "An annual fundraising gala for the Metropolitan Museum of Art's Costume Institute, famous for its elaborate red carpet fashion."
   },
   {
     "category": "Movies & TV",
@@ -18516,11 +18346,6 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Vatican",
-    "explanation": "An independent city-state enclaved within Rome, Italy, which serves as the headquarters of the Roman Catholic Church and home to the Pope."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Times Square",
     "explanation": "A major commercial intersection, tourist destination, and entertainment center in Midtown Manhattan, known for its bright neon signs and billboards."
   },
@@ -18656,7 +18481,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Mount Blanc",
+    "word": "Mont Blanc",
     "explanation": "The highest mountain in the Alps and Western Europe, located on the border between France and Italy."
   },
   {
@@ -18668,11 +18493,6 @@
     "category": "Places & Landmarks",
     "word": "Mount Rainier",
     "explanation": "A large active stratovolcano in the Cascade Range of the Pacific Northwest, located in Washington state, United States."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Louvre",
-    "explanation": "A historic monument in Paris, France, and the world's most-visited art museum, featuring a prominent glass pyramid entrance."
   },
   {
     "category": "Places & Landmarks",
@@ -18771,7 +18591,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Mount Table Mountain",
+    "word": "Table Mountain",
     "explanation": "A flat-topped mountain forming a prominent landmark overlooking the city of Cape Town in South Africa."
   },
   {
@@ -18781,7 +18601,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Mount Ben Nevis",
+    "word": "Ben Nevis",
     "explanation": "The highest mountain in the British Isles, located at the western end of the Grampian Mountains in Scotland."
   },
   {
@@ -19041,18 +18861,8 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Grand Canyon",
-    "explanation": "A massive, colorful canyon in Arizona, USA, carved by the Colorado River over millions of years."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Brandenburg Gate",
     "explanation": "An 18th-century neoclassical monument in Berlin, now a symbol of German unity and one of the city's most famous landmarks."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Forbidden City",
-    "explanation": "A former imperial palace complex in Beijing, China, which served as the home of emperors for nearly 500 years."
   },
   {
     "category": "Places & Landmarks",
@@ -19061,33 +18871,13 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Great Wall of China",
-    "explanation": "A thousands-of-miles-long ancient wall built to protect Chinese territory from nomadic tribes."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Vatican City",
     "explanation": "The smallest country in the world, located within Rome, which is the spiritual and administrative center of the Roman Catholic Church."
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Taj Mahal",
-    "explanation": "A magnificent white marble mausoleum in Agra, India, built by Emperor Shah Jahan in memory of his favorite wife."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Colosseum",
-    "explanation": "A massive ancient amphitheater in Rome, Italy, used for gladiator battles and public shows."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Great Sphinx",
     "explanation": "A limestone statue of a mythical creature with the body of a lion and the head of a human, located on the Giza Plateau in Egypt."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Leaning Tower of Pisa",
-    "explanation": "A famous bell tower in Italy known for its unintended tilt, caused by an unstable foundation."
   },
   {
     "category": "Places & Landmarks",
@@ -19103,11 +18893,6 @@
     "category": "Places & Landmarks",
     "word": "The Amazon River",
     "explanation": "The largest river by discharge volume of water in the world, flowing through the South American rainforest."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "Sahara Desert",
-    "explanation": "The largest hot desert in the world, covering most of North Africa with its vast sand dunes."
   },
   {
     "category": "Places & Landmarks",
@@ -19171,16 +18956,6 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Great Barrier Reef",
-    "explanation": "The largest coral reef in the world, located off the coast of Australia and visible from space."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Grand Canal",
-    "explanation": "The main waterway in Venice, Italy, which snakelike through the city and is lined with historic palaces and traveled by gondolas."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Red Sea",
     "explanation": "A seawater inlet of the Indian Ocean, lying between Africa and Asia, famous for its world-class diving and coral reefs."
   },
@@ -19206,23 +18981,8 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Etna",
-    "explanation": "An active stratovolcano on the east coast of Sicily, Italy, and one of the most active volcanoes in the world."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Danube River",
     "explanation": "The second-longest river in Europe, flowing through ten countries including Germany, Austria, Hungary, and Romania."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Rhine River",
-    "explanation": "A major European river that flows from the Swiss Alps through Germany and the Netherlands to the North Sea."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Thames River",
-    "explanation": "The longest river entirely in England, flowing through southern England and notably through the center of London."
   },
   {
     "category": "Places & Landmarks",
@@ -19241,28 +19001,13 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Mediterranean",
-    "explanation": "A large sea almost completely enclosed by land, connecting Europe, Africa, and Asia, famous for its warm climate and ancient civilizations."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Arctic Circle",
     "explanation": "One of the five major circles of latitude that mark maps of the Earth, north of which the sun does not set on the summer solstice."
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Sahara Desert",
-    "explanation": "The largest hot desert in the world, covering most of North Africa and known for its vast sand dunes and extreme heat."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Great Lakes",
-    "explanation": "A series of five interconnected freshwater lakes on the Canada–United States border, consisting of Superior, Michigan, Huron, Erie, and Ontario."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Nile River",
-    "explanation": "Historically considered the longest river in the world, flowing through northeastern Africa and serving as the lifeblood of ancient Egypt."
+    "explanation": "A group of five interconnected freshwater lakes in North America: Superior, Michigan, Huron, Erie, and Ontario."
   },
   {
     "category": "Places & Landmarks",
@@ -19383,11 +19128,6 @@
     "category": "Places & Landmarks",
     "word": "The Hamptons",
     "explanation": "A string of seaside communities on eastern Long Island, New York, which are a popular summer destination for affluent residents of New York City."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Vatican City",
-    "explanation": "The smallest independent state in the world, located within the city of Rome, and the headquarters of the Roman Catholic Church."
   },
   {
     "category": "Places & Landmarks",
@@ -19591,71 +19331,6 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Eiffel Tower",
-    "explanation": "The iconic iron lattice tower on the Champ de Mars in Paris, which is one of the most visited paid monuments in the world."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Statue of Liberty",
-    "explanation": "A colossal copper statue on Liberty Island in New York Harbor, a gift from France symbolizing freedom and democracy."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Pyramids of Giza",
-    "explanation": "Ancient royal tombs in Egypt, including the Great Pyramid, which is the only surviving wonder of the ancient world."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Sydney Opera House",
-    "explanation": "A multi-venue performing arts center in Sydney, Australia, famous for its unique sail-like shell design."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Empire State Building",
-    "explanation": "A world-famous Art Deco skyscraper in New York City, once the tallest building in the world and a symbol of the city."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Golden Gate Bridge",
-    "explanation": "A world-famous suspension bridge spanning the strait connecting San Francisco Bay and the Pacific Ocean."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Louvre Museum",
-    "explanation": "The world's largest art museum and a historic monument in Paris, home to the Mona Lisa and thousands of other masterpieces."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "Notre-Dame de Paris",
-    "explanation": "A historic Catholic cathedral on the eastern half of the Île de la Cité in Paris, considered one of the finest examples of French Gothic architecture."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Burj Khalifa",
-    "explanation": "A skyscraper in Dubai that is the tallest structure and building in the world, standing at a total height of 829.8 meters."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Acropolis",
-    "explanation": "An ancient citadel located on a rocky outcrop above the city of Athens, Greece, containing the remains of several ancient buildings like the Parthenon."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Hollywood Sign",
-    "explanation": "A famous landmark and cultural icon located on Mount Lee in the Santa Monica Mountains overlooking Hollywood in Los Angeles."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Galapagos Islands",
-    "explanation": "A volcanic archipelago in the Pacific Ocean, famous for its unique animal species which helped inspire Charles Darwin's theory of evolution."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Amazon Rainforest",
-    "explanation": "The world's largest tropical rainforest, located in South America and known for its unparalleled biodiversity and importance to the global climate."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Blue Mosque",
     "explanation": "A historic mosque in Istanbul, Turkey, famous for its blue tilework and its six distinctive minarets."
   },
@@ -19678,11 +19353,6 @@
     "category": "Places & Landmarks",
     "word": "The Berlin Wall",
     "explanation": "A concrete barrier that physically and ideologically divided Berlin from 1961 to 1989, becoming a symbol of the Cold War."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Brandenburg Gate",
-    "explanation": "An 18th-century neoclassical monument in Berlin, now a symbol of German unity and one of the city's most famous landmarks."
   },
   {
     "category": "Places & Landmarks",
@@ -19711,18 +19381,8 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Sagrada Família",
-    "explanation": "A massive, unfinished Roman Catholic basilica in Barcelona designed by Antoni Gaudí, famous for its intricate and unique architecture."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Park Güell",
     "explanation": "A public park in Barcelona, Spain, filled with gardens and unique architectural elements designed by Antoni Gaudí."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Great Sphinx of Giza",
-    "explanation": "A massive limestone statue with the head of a human and the body of a lion, overlooking the Giza plateau in Egypt."
   },
   {
     "category": "Places & Landmarks",
@@ -19897,7 +19557,7 @@
   {
     "category": "Science & Nature",
     "word": "Gravity",
-    "explanation": "A fundamental interaction which causes mutual attraction between all things that have mass or energy, famously discovered by Isaac Newton."
+    "explanation": "A fundamental interaction that causes attraction between objects with mass or energy, described by Isaac Newton’s law of universal gravitation."
   },
   {
     "category": "Science & Nature",
@@ -19972,7 +19632,7 @@
   {
     "category": "Science & Nature",
     "word": "Dinosaur",
-    "explanation": "A diverse group of reptiles that were the dominant terrestrial vertebrates for over 160 million years before going extinct."
+    "explanation": "A diverse group of reptiles that dominated land ecosystems for over 160 million years; birds are their living descendants."
   },
   {
     "category": "Science & Nature",
@@ -20017,7 +19677,7 @@
   {
     "category": "Science & Nature",
     "word": "Owl",
-    "explanation": "A nocturnal bird of prey known for its large eyes, a flat face, and the ability to turn its head nearly 360 degrees."
+    "explanation": "A bird of prey known for its large eyes, flat face, and ability to turn its head up to about 270 degrees."
   },
   {
     "category": "Science & Nature",
@@ -20202,7 +19862,7 @@
   {
     "category": "Science & Nature",
     "word": "Cloud",
-    "explanation": "A visible mass of condensed water vapor floating in the atmosphere, typically high above the ground."
+    "explanation": "A visible mass of tiny water droplets or ice crystals suspended in the atmosphere."
   },
   {
     "category": "Science & Nature",
@@ -20217,7 +19877,7 @@
   {
     "category": "Science & Nature",
     "word": "Hail",
-    "explanation": "Pellets of frozen rain that fall in showers from cumulonimbus clouds."
+    "explanation": "Balls or lumps of ice that grow in thunderstorm clouds and fall to the ground."
   },
   {
     "category": "Science & Nature",
@@ -20482,7 +20142,7 @@
   {
     "category": "Science & Nature",
     "word": "Bee",
-    "explanation": "A stinging winged insect which collects nectar and pollen, produces wax and honey, and lives in large communities."
+    "explanation": "A winged insect that collects nectar and pollen and often helps pollinate flowering plants."
   },
   {
     "category": "Science & Nature",
@@ -20712,7 +20372,7 @@
   {
     "category": "Science & Nature",
     "word": "Penicillin",
-    "explanation": "The first antibiotic discovered by Alexander Fleming, used to treat bacterial infections."
+    "explanation": "An antibiotic discovered by Alexander Fleming and used to treat bacterial infections."
   },
   {
     "category": "Science & Nature",
@@ -20793,11 +20453,6 @@
     "category": "Science & Nature",
     "word": "Sugar",
     "explanation": "A sweet crystalline substance obtained from various plants, especially sugar cane and sugar beet."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "H2O",
-    "explanation": "The chemical formula for water, consisting of two hydrogen atoms and one oxygen atom."
   },
   {
     "category": "Science & Nature",
@@ -20886,11 +20541,6 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Clouds",
-    "explanation": "Visible masses of condensed water vapor floating in the atmosphere, typically high above the ground."
-  },
-  {
-    "category": "Science & Nature",
     "word": "Mist",
     "explanation": "A cloud of tiny water droplets suspended in the atmosphere at or near the earth's surface that limits visibility (but less so than fog)."
   },
@@ -20917,7 +20567,7 @@
   {
     "category": "Science & Nature",
     "word": "Meteor",
-    "explanation": "A small body of matter from outer space that enters the earth's atmosphere, becoming incandescent as a result of friction and appearing as a streak of light."
+    "explanation": "A streak of light produced when a piece of space debris enters Earth’s atmosphere and heats up."
   },
   {
     "category": "Science & Nature",
@@ -20977,7 +20627,7 @@
   {
     "category": "Science & Nature",
     "word": "Sunflower",
-    "explanation": "A tall plant with a large yellow flower head that produces edible seeds and faces toward the sun."
+    "explanation": "A tall plant with a large yellow flower head that produces edible seeds."
   },
   {
     "category": "Science & Nature",
@@ -21061,7 +20711,7 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Sabre-toothed Tiger",
+    "word": "Saber-toothed Tiger",
     "explanation": "An extinct large cat with massive, curved upper canine teeth."
   },
   {
@@ -21186,11 +20836,6 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Shooting Star",
-    "explanation": "A small piece of rock or dust from space that burns up as it enters the Earth's atmosphere, creating a streak of light."
-  },
-  {
-    "category": "Science & Nature",
     "word": "Carbon Dioxide",
     "explanation": "The gas that humans exhale and plants 'inhale' to make food; it is also a major greenhouse gas."
   },
@@ -21282,7 +20927,7 @@
   {
     "category": "Science & Nature",
     "word": "Cocoon",
-    "explanation": "A protective silk casing spun by a caterpillar before it transforms into a butterfly or moth."
+    "explanation": "A protective silk casing spun by the caterpillar of many moths before it becomes an adult."
   },
   {
     "category": "Science & Nature",
@@ -21318,11 +20963,6 @@
     "category": "Science & Nature",
     "word": "Stem",
     "explanation": "The main body or stalk of a plant or shrub."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "Seed",
-    "explanation": "The small object produced by a plant from which a new plant can grow."
   },
   {
     "category": "Science & Nature",
@@ -21381,18 +21021,8 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Hubble Telescope",
-    "explanation": "A famous space telescope that has provided some of the most detailed images of deep space."
-  },
-  {
-    "category": "Science & Nature",
     "word": "Renewable Energy",
     "explanation": "Energy from sources that are naturally replenished, like sunlight, wind, and water."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "Fossil Fuels",
-    "explanation": "Natural fuels like coal, oil, and gas that formed from the remains of ancient organisms."
   },
   {
     "category": "Science & Nature",
@@ -21482,7 +21112,7 @@
   {
     "category": "Science & Nature",
     "word": "Respiration",
-    "explanation": "The process by which living things exchange gases with the environment to produce energy."
+    "explanation": "The process of releasing energy from food in cells; the word can also refer to breathing and gas exchange."
   },
   {
     "category": "Science & Nature",
@@ -21528,11 +21158,6 @@
     "category": "Science & Nature",
     "word": "Bladder",
     "explanation": "The muscular sac that stores urine before it is excreted from the body."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "Nerve",
-    "explanation": "A bundle of fibers that transmits electrical impulses between the brain and the rest of the body."
   },
   {
     "category": "Science & Nature",
@@ -21801,11 +21426,6 @@
   },
   {
     "category": "Sports",
-    "word": "Climbing",
-    "explanation": "The activity of using one's hands, feet, or any other part of the body to ascend a steep topographical object, such as a rock face or an indoor wall."
-  },
-  {
-    "category": "Sports",
     "word": "Fishing",
     "explanation": "The activity of catching fish, either for food or as a sport, often using a rod, line, and hook."
   },
@@ -21887,7 +21507,7 @@
   {
     "category": "Sports",
     "word": "Referee",
-    "explanation": "An official of a high-ranking who is responsible for enforcing the rules of a sport during a match."
+    "explanation": "An official responsible for enforcing the rules of a sport during a game."
   },
   {
     "category": "Sports",
@@ -22337,7 +21957,7 @@
   {
     "category": "Sports",
     "word": "Paralympic Games",
-    "explanation": "A major international multi-sport event for athletes with physical disabilities, held immediately after the Olympic Games."
+    "explanation": "A major international multi-sport event for athletes with eligible physical, visual, or intellectual impairments."
   },
   {
     "category": "Sports",
@@ -22617,7 +22237,7 @@
   {
     "category": "Sports",
     "word": "Jackie Robinson",
-    "explanation": "The first African American to play in Major League Baseball, breaking the color barrier in 1947."
+    "explanation": "The baseball player who broke Major League Baseball’s modern color barrier when he joined the Brooklyn Dodgers in 1947."
   },
   {
     "category": "Sports",
@@ -22816,11 +22436,6 @@
   },
   {
     "category": "Sports",
-    "word": "Dribble",
-    "explanation": "The technique of bouncing a ball or using the feet to move it down the court or field."
-  },
-  {
-    "category": "Sports",
     "word": "Bicycle Kick",
     "explanation": "An acrobatic move in soccer where a player kicks the ball while in mid-air with their back to the goal."
   },
@@ -22828,11 +22443,6 @@
     "category": "Sports",
     "word": "Backhand",
     "explanation": "A stroke in racket sports like tennis where the back of the hand faces the direction of the hit."
-  },
-  {
-    "category": "Sports",
-    "word": "Hole-in-one",
-    "explanation": "In golf, hitting the ball from the tee directly into the cup with a single stroke."
   },
   {
     "category": "Sports",
@@ -22856,11 +22466,6 @@
   },
   {
     "category": "Sports",
-    "word": "Paralympics",
-    "explanation": "A major international multi-sport event involving athletes with a range of physical disabilities."
-  },
-  {
-    "category": "Sports",
     "word": "NASCAR",
     "explanation": "An American auto racing company known for stock-car racing on oval tracks."
   },
@@ -22873,11 +22478,6 @@
     "category": "Sports",
     "word": "Grand Prix",
     "explanation": "The term used for individual races on the Formula 1 calendar, such as the Monaco Grand Prix."
-  },
-  {
-    "category": "Sports",
-    "word": "Pele",
-    "explanation": "A Brazilian soccer legend often called 'The King,' who won three World Cups and scored over 1,000 goals."
   },
   {
     "category": "Sports",
@@ -23107,7 +22707,7 @@
   {
     "category": "Sports",
     "word": "Jimmy Butler",
-    "explanation": "The hard-working NBA star for the Miami Heat known for his 'Playoff Jimmy' performances."
+    "explanation": "An NBA star known for his time with the Miami Heat and his “Playoff Jimmy” performances."
   },
   {
     "category": "Sports",
@@ -23132,7 +22732,7 @@
   {
     "category": "Sports",
     "word": "Anthony Davis",
-    "explanation": "A star NBA big man for the Los Angeles Lakers, famous for his defensive dominance and 'unibrow.'"
+    "explanation": "An NBA star known for his defensive play, his time with the Los Angeles Lakers, and his unibrow."
   },
   {
     "category": "Sports",
@@ -23162,7 +22762,7 @@
   {
     "category": "Sports",
     "word": "Aaron Rodgers",
-    "explanation": "A veteran NFL quarterback for the New York Jets and one of the most talented passers in history."
+    "explanation": "An NFL quarterback known for his long career with the Green Bay Packers and his passing ability."
   },
   {
     "category": "Sports",

@@ -136,7 +136,7 @@
   },
   {
     "category": "The Arts & Literature",
-    "word": "Illiad",
+    "word": "Iliad",
     "explanation": "Homer's epic poem about the Trojan War and the hero Achilles."
   },
   {
@@ -302,7 +302,7 @@
   {
     "category": "The Arts & Literature",
     "word": "Haiku",
-    "explanation": "A traditional form of Japanese poetry consisting of three lines with a 5-7-5 syllable structure."
+    "explanation": "A short Japanese poetic form traditionally arranged in three phrases of 5, 7 and 5 sound units; English haiku are often written in three lines."
   },
   {
     "category": "The Arts & Literature",
@@ -512,7 +512,7 @@
   {
     "category": "The Arts & Literature",
     "word": "Sonata",
-    "explanation": "A long-lasting instrumental musical composition, usually of several movements, for one or two instruments."
+    "explanation": "An instrumental musical composition, usually in several movements, for one or two instruments."
   },
   {
     "category": "The Arts & Literature",
@@ -1111,11 +1111,6 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Microsoft Xbox",
-    "explanation": "A video gaming brand created by Microsoft that includes a series of consoles and the popular Game Pass service."
-  },
-  {
-    "category": "Brands & Companies",
     "word": "PlayStation",
     "explanation": "The world-famous video game console brand produced by Sony, known for its best-selling systems and exclusive games."
   },
@@ -1308,11 +1303,6 @@
     "category": "Brands & Companies",
     "word": "Cadbury",
     "explanation": "A British multinational confectionery company, the second largest in the world, famous for its Dairy Milk chocolate."
-  },
-  {
-    "category": "Brands & Companies",
-    "word": "Hansen's",
-    "explanation": "A company that began selling juice but became famous for creating the Monster Energy drink line."
   },
   {
     "category": "Brands & Companies",
@@ -1901,11 +1891,6 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Bitcoin",
-    "explanation": "The world's first and most famous cryptocurrency, a digital currency that operates independently of any central bank."
-  },
-  {
-    "category": "Brands & Companies",
     "word": "Robinhood",
     "explanation": "A financial services app that popularized commission-free trading of stocks and cryptocurrencies for individual investors."
   },
@@ -2026,11 +2011,6 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "X",
-    "explanation": "The social media platform formerly known as Twitter, known for its short-form posts and real-time news updates."
-  },
-  {
-    "category": "Brands & Companies",
     "word": "Mattel",
     "explanation": "A major American toy company famous for brands like Barbie, Hot Wheels, and Fisher-Price."
   },
@@ -2141,8 +2121,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Refrigerator",
-    "explanation": "A large appliance that uses electricity to keep food and drinks cold so they stay fresh for longer."
+    "word": "Fridge",
+    "explanation": "A large appliance that keeps food and drinks cold so they stay fresh for longer."
   },
   {
     "category": "Everyday Objects",
@@ -2188,11 +2168,6 @@
     "category": "Everyday Objects",
     "word": "Wallet",
     "explanation": "A small, flat folding case used for carrying paper money, credit cards, and identification."
-  },
-  {
-    "category": "Everyday Objects",
-    "word": "Wristwatch",
-    "explanation": "A small clock worn on a strap around the wrist to allow a person to check the time easily."
   },
   {
     "category": "Everyday Objects",
@@ -2396,8 +2371,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Trash Can",
-    "explanation": "A container for temporarily storing waste, typically made out of metal or plastic."
+    "word": "Bin",
+    "explanation": "A container for temporarily storing rubbish."
   },
   {
     "category": "Everyday Objects",
@@ -2446,8 +2421,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Wrench",
-    "explanation": "A tool used for gripping and turning nuts, bolts, and pipes."
+    "word": "Spanner",
+    "explanation": "A tool used for gripping and turning nuts and bolts."
   },
   {
     "category": "Everyday Objects",
@@ -2456,8 +2431,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Level",
-    "explanation": "A tool used to determine if a surface is perfectly horizontal or vertical."
+    "word": "Spirit Level",
+    "explanation": "A tool used to check whether a surface is horizontal or vertical."
   },
   {
     "category": "Everyday Objects",
@@ -2521,8 +2496,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Eraser",
-    "explanation": "A piece of soft rubber or plastic used to rub out something written in pencil."
+    "word": "Rubber",
+    "explanation": "A piece of soft rubber used to rub out pencil marks."
   },
   {
     "category": "Everyday Objects",
@@ -2638,11 +2613,6 @@
     "category": "Everyday Objects",
     "word": "Thermometer",
     "explanation": "An instrument for measuring and indicating temperature, typically used to check the weather or a person's body heat."
-  },
-  {
-    "category": "Everyday Objects",
-    "word": "Scale",
-    "explanation": "A device used to measure weight, often found in bathrooms or kitchens."
   },
   {
     "category": "Everyday Objects",
@@ -2786,11 +2756,6 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Purse",
-    "explanation": "A small bag used by women for carrying money and personal items like makeup and keys."
-  },
-  {
-    "category": "Everyday Objects",
     "word": "Handbag",
     "explanation": "A medium to large bag used for carrying everyday personal items, often with handles or a shoulder strap."
   },
@@ -2801,18 +2766,18 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Stroller",
-    "explanation": "A chair on wheels in which a baby or young child is pushed along."
+    "word": "Pushchair",
+    "explanation": "A wheeled chair in which a baby or young child is pushed along."
   },
   {
     "category": "Everyday Objects",
-    "word": "Pacifier",
-    "explanation": "A rubber or plastic nipple-shaped object given to a baby to suck on for comfort."
+    "word": "Dummy",
+    "explanation": "A rubber or plastic teat given to a baby to suck for comfort."
   },
   {
     "category": "Everyday Objects",
-    "word": "Diaper",
-    "explanation": "An absorbent garment worn by a baby or anyone who cannot use a toilet, designed to catch waste."
+    "word": "Nappy",
+    "explanation": "An absorbent garment worn by a baby or someone unable to use a toilet."
   },
   {
     "category": "Everyday Objects",
@@ -2846,8 +2811,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Sneakers",
-    "explanation": "Soft, comfortable shoes suitable for sports or casual wear."
+    "word": "Trainers",
+    "explanation": "Soft, comfortable shoes suitable for sport or casual wear."
   },
   {
     "category": "Everyday Objects",
@@ -2986,8 +2951,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Checkbook",
-    "explanation": "A book of forms used to pay for things directly from a bank account."
+    "word": "Cheque Book",
+    "explanation": "A book of forms used to make payments from a bank account."
   },
   {
     "category": "Everyday Objects",
@@ -3116,8 +3081,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Dish Towel",
-    "explanation": "A cloth used specifically for drying dishes and cleaning up messes in the kitchen."
+    "word": "Tea Towel",
+    "explanation": "A cloth used for drying dishes and utensils in the kitchen."
   },
   {
     "category": "Everyday Objects",
@@ -3181,18 +3146,18 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Ziploc Bag",
-    "explanation": "A brand of resealable plastic bag often used for storing food in the refrigerator."
+    "word": "Resealable Bag",
+    "explanation": "A plastic bag with a seal that can be opened and closed again, often used for storing food."
   },
   {
     "category": "Everyday Objects",
-    "word": "Aluminum Foil",
-    "explanation": "A thin, flexible sheet of metal used for wrapping food to keep it fresh or for cooking."
+    "word": "Aluminium Foil",
+    "explanation": "A thin, flexible sheet of metal used for wrapping food or cooking."
   },
   {
     "category": "Everyday Objects",
-    "word": "Plastic Wrap",
-    "explanation": "A thin, transparent plastic film that clings to surfaces, used for sealing food containers."
+    "word": "Cling Film",
+    "explanation": "A thin, transparent plastic film used to cover food and seal containers."
   },
   {
     "category": "Everyday Objects",
@@ -3201,8 +3166,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Bread Box",
-    "explanation": "A container designed to keep bread fresh by maintaining the right level of moisture."
+    "word": "Bread Bin",
+    "explanation": "A container used for storing bread and keeping it fresh."
   },
   {
     "category": "Everyday Objects",
@@ -3326,8 +3291,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Thumbtack",
-    "explanation": "A short pin with a large, flat head that can be pushed into a wall or board by hand."
+    "word": "Drawing Pin",
+    "explanation": "A short pin with a flat head that can be pushed into a board by hand."
   },
   {
     "category": "Everyday Objects",
@@ -3426,8 +3391,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Zipper",
-    "explanation": "A device consisting of two rows of metal or plastic teeth that can be pulled together to close a bag or garment."
+    "word": "Zip",
+    "explanation": "A fastener with two rows of teeth that are drawn together to close a bag or garment."
   },
   {
     "category": "Everyday Objects",
@@ -3446,8 +3411,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Clothespin",
-    "explanation": "A small clip used to attach wet laundry to a clothesline for drying."
+    "word": "Clothes Peg",
+    "explanation": "A small clip used to attach wet laundry to a washing line for drying."
   },
   {
     "category": "Everyday Objects",
@@ -3591,8 +3556,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Sconce",
-    "explanation": "A light fixture that is attached to a wall rather than a ceiling or a floor."
+    "word": "Wall Light",
+    "explanation": "A light fitting attached to a wall."
   },
   {
     "category": "Everyday Objects",
@@ -3691,8 +3656,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Cotton Swab",
-    "explanation": "A small stick with cotton at both ends, often used for cleaning or applying makeup."
+    "word": "Cotton Bud",
+    "explanation": "A small stick with cotton at one or both ends, used for cleaning or applying make-up."
   },
   {
     "category": "Everyday Objects",
@@ -3761,8 +3726,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Bobby Pin",
-    "explanation": "A small, double-pronged metal hair clip used to hold hair in place."
+    "word": "Hair Grip",
+    "explanation": "A small, double-pronged metal clip used to hold hair in place."
   },
   {
     "category": "Everyday Objects",
@@ -3771,13 +3736,13 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Curling Iron",
-    "explanation": "An electrical device with a heated barrel used to create curls in straight hair."
+    "word": "Curling Tongs",
+    "explanation": "An electrical device with a heated barrel used to curl hair."
   },
   {
     "category": "Everyday Objects",
-    "word": "Flat Iron",
-    "explanation": "An electrical tool with heated plates used to straighten curly or wavy hair."
+    "word": "Hair Straighteners",
+    "explanation": "An electrical tool with heated plates used to straighten hair."
   },
   {
     "category": "Everyday Objects",
@@ -3816,7 +3781,7 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Washcloth",
+    "word": "Flannel",
     "explanation": "A small square cloth used for washing the face or body."
   },
   {
@@ -3836,8 +3801,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Jump Rope",
-    "explanation": "A length of rope with handles at each end, swung over the head and under the feet for exercise."
+    "word": "Skipping Rope",
+    "explanation": "A rope with handles swung over the head and under the feet for exercise or play."
   },
   {
     "category": "Everyday Objects",
@@ -3871,13 +3836,13 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Grill",
-    "explanation": "A metal framework used for cooking food outdoors over an open fire or gas flame."
+    "word": "Barbecue",
+    "explanation": "An outdoor cooking appliance on which food is cooked over heat from charcoal or gas."
   },
   {
     "category": "Everyday Objects",
-    "word": "Cooler",
-    "explanation": "An insulated box used for keeping food and drinks cold while travelling or picnicking."
+    "word": "Cool Box",
+    "explanation": "An insulated box used to keep food and drinks cold while travelling or picnicking."
   },
   {
     "category": "Everyday Objects",
@@ -4016,8 +3981,8 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Sandbox",
-    "explanation": "A shallow container or area filled with sand for children to play in."
+    "word": "Sandpit",
+    "explanation": "An area or container filled with sand for children to play in."
   },
   {
     "category": "Everyday Objects",
@@ -5546,11 +5511,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Shaggy Rogers",
-    "explanation": "Scooby-Doo's best friend and fellow coward, known for his green shirt, messy hair, and enormous appetite. He is often the first to run from danger."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Fred Jones",
     "explanation": "The leader of the Mystery Inc. gang in 'Scooby-Doo,' known for driving the Mystery Machine and setting elaborate traps to catch villains."
   },
@@ -5583,11 +5543,6 @@
     "category": "Fictional Characters",
     "word": "Goofy",
     "explanation": "A tall, anthropomorphic dog who is one of Mickey Mouse's best friends. He is known for his clumsiness, his unique laugh, and his signature catchphrase 'Gawrsh!'"
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Popeye the Sailor",
-    "explanation": "A muscular sailor character known for eating spinach to gain superhuman strength. He is often seen protecting his girlfriend, Olive Oyl, from the villain Bluto."
   },
   {
     "category": "Fictional Characters",
@@ -5663,11 +5618,6 @@
     "category": "Fictional Characters",
     "word": "Garfield",
     "explanation": "A lazy, orange tabby cat known for his love of lasagna and his hatred of Mondays. He often teases his owner Jon and the dog Odie."
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Odyssey",
-    "explanation": "An ancient Greek epic poem attributed to Homer, centered on Odysseus's long journey home after the Trojan War."
   },
   {
     "category": "Fictional Characters",
@@ -6028,11 +5978,6 @@
     "category": "Fictional Characters",
     "word": "Michael Scott",
     "explanation": "The eccentric and often inappropriate Regional Manager of Dunder Mifflin in the US version of 'The Office.' He is known for his catchphrase 'That's what she said.'"
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Dwight",
-    "explanation": "A beet farmer and top salesman at Dunder Mifflin known for his intense personality and strict adherence to rules. He is the Assistant to the Regional Manager and a black belt in karate."
   },
   {
     "category": "Fictional Characters",
@@ -6451,11 +6396,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "The Hulk",
-    "explanation": "The alter ego of scientist Bruce Banner, who transforms into a giant, green, incredibly strong monster whenever he is overcome by rage."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Star-Lord",
     "explanation": "Peter Quill, the half-human leader of the Guardians of the Galaxy who is known for his love of 1970s and 80s music and his signature mask."
   },
@@ -6488,16 +6428,6 @@
     "category": "Fictional Characters",
     "word": "Falcon",
     "explanation": "Sam Wilson, a hero who uses a pair of mechanical wings to fly and later takes on the mantle of Captain America after Steve Rogers retires."
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Lord Voldemort",
-    "explanation": "The evilest wizard of all time who sought to achieve immortality and rule over the wizarding world, famously known as 'He-Who-Must-Not-Be-Named.'"
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Albus Dumbledore",
-    "explanation": "The wise and powerful headmaster of Hogwarts who served as a mentor to Harry Potter and led the fight against Voldemort."
   },
   {
     "category": "Fictional Characters",
@@ -6556,11 +6486,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Squidward Tentacles",
-    "explanation": "SpongeBob's grumpy neighbour who plays the clarinet and hates his job at the Krusty Krab."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Marge Simpson",
     "explanation": "The mother of the Simpson family who is known for her tall, blue hair and her raspy voice."
   },
@@ -6591,18 +6516,8 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "The Genie",
-    "explanation": "The magical blue being from the movie Aladdin who lives in a lamp and is voiced by Robin Williams."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Dwight Schrute",
     "explanation": "A top paper salesman and beet farmer in The Office who is obsessed with rules and authority."
-  },
-  {
-    "category": "Fictional Characters",
-    "word": "Pooh Bear",
-    "explanation": "An alternative name for Winnie the Pooh, the honey-loving bear from the Hundred Acre Wood."
   },
   {
     "category": "Fictional Characters",
@@ -6921,8 +6836,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Chips",
-    "explanation": "Thin slices of potato or corn that have been deep-fried or baked until crunchy. In the UK, these are more often called crisps."
+    "word": "Crisps",
+    "explanation": "Thin slices of potato or corn that have been fried or baked until crunchy, often eaten as a snack."
   },
   {
     "category": "Food & Drinks",
@@ -7146,8 +7061,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Pickle",
-    "explanation": "A cucumber that has been pickled in a brine, vinegar, or other solution and left to ferment for a period of time. It is often served as a side or on burgers."
+    "word": "Gherkin",
+    "explanation": "A small cucumber pickled in brine or vinegar, often served with burgers or sandwiches."
   },
   {
     "category": "Food & Drinks",
@@ -7191,8 +7106,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Soda",
-    "explanation": "A carbonated beverage that is typically sweetened and flavored. Popular examples include cola, lemon-lime, and root beer."
+    "word": "Fizzy Drink",
+    "explanation": "A carbonated drink, often sweetened and flavoured, such as cola or lemonade."
   },
   {
     "category": "Food & Drinks",
@@ -7268,11 +7183,6 @@
     "category": "Food & Drinks",
     "word": "Shrimp",
     "explanation": "Small, swimming crustaceans with long bodies that are a very popular type of seafood. They are often served boiled, fried, or in a cocktail."
-  },
-  {
-    "category": "Food & Drinks",
-    "word": "Potato Chips",
-    "explanation": "A thin slice of potato that has been deep fried or baked until crunchy, and then salted. In the UK, these are generally called crisps."
   },
   {
     "category": "Food & Drinks",
@@ -7506,11 +7416,6 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Tikka Masala",
-    "explanation": "A dish consisting of roasted marinated chicken chunks in a spiced sauce. The sauce is usually creamy and orange-colored due to the use of tomato and spices."
-  },
-  {
-    "category": "Food & Drinks",
     "word": "Peking Duck",
     "explanation": "A dish from Beijing that has been prepared since the imperial era. It is characterized by its thin, crisp skin and is traditionally served with pancakes and hoisin sauce."
   },
@@ -7651,11 +7556,6 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Onion Soup",
-    "explanation": "A type of soup usually based on meat stock and onions, and often served gratiné with croutons and cheese on top."
-  },
-  {
-    "category": "Food & Drinks",
     "word": "Minestrone",
     "explanation": "A thick soup of Italian origin made with vegetables, often with the addition of pasta or rice, sometimes both."
   },
@@ -7696,13 +7596,13 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Eggplant",
-    "explanation": "A delicate, tropical perennial plant often grown as a tender or half-hardy annual in temperate climates. It is known for its deep purple skin and spongy flesh."
+    "word": "Aubergine",
+    "explanation": "A vegetable with deep purple skin and soft, spongy flesh, used in many cooked dishes."
   },
   {
     "category": "Food & Drinks",
-    "word": "Zucchini",
-    "explanation": "A summer squash that can reach nearly a metre in length, but is usually harvested when still immature. It is often used in stir-fries and breads."
+    "word": "Courgette",
+    "explanation": "A summer squash usually harvested young, used in dishes such as stir-fries and pasta."
   },
   {
     "category": "Food & Drinks",
@@ -7787,7 +7687,7 @@
   {
     "category": "Food & Drinks",
     "word": "Pudding",
-    "explanation": "A sweet, creamy dessert similar to custard, often flavored with vanilla, chocolate, or butterscotch."
+    "explanation": "In Britain, a pudding can mean a dessert or a particular sweet or savoury dish, such as a steamed pudding."
   },
   {
     "category": "Food & Drinks",
@@ -7801,8 +7701,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Cotton Candy",
-    "explanation": "A spun sugar confection that resembles cotton, often sold at carnivals and fairs. It dissolves almost instantly in the mouth."
+    "word": "Candy Floss",
+    "explanation": "A spun sugar confection resembling cotton wool, often sold at fairs."
   },
   {
     "category": "Food & Drinks",
@@ -7968,11 +7868,6 @@
     "category": "Food & Drinks",
     "word": "Jambalaya",
     "explanation": "A popular dish of West African, French, and Spanish influence, consisting mainly of meat and vegetables mixed with rice, originating in Louisiana."
-  },
-  {
-    "category": "Food & Drinks",
-    "word": "Etouffee",
-    "explanation": "A dish found in Cajun and Creole cuisine of Louisiana, typically made with shellfish over rice, using a technique known as smothering."
   },
   {
     "category": "Food & Drinks",
@@ -8161,8 +8056,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Cilantro",
-    "explanation": "The leaves of the coriander plant, used as a fresh herb in Mexican and Asian cooking. Some people have a genetic trait that makes it taste like soap."
+    "word": "Coriander",
+    "explanation": "The leaves of the coriander plant, used as a fresh herb in many cuisines. Some people find that it tastes like soap."
   },
   {
     "category": "Food & Drinks",
@@ -8326,8 +8221,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Fish Sticks",
-    "explanation": "Processed seafood product made using a whitefish which has been battered or breaded. They are a common frozen food for children."
+    "word": "Fish Fingers",
+    "explanation": "Pieces of white fish coated in breadcrumbs or batter, commonly sold frozen."
   },
   {
     "category": "Food & Drinks",
@@ -8376,8 +8271,8 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Margarita Pizza",
-    "explanation": "A simple Italian pizza topped with tomatoes, sliced mozzarella, fresh basil, and extra-virgin olive oil, representing the colours of the Italian flag."
+    "word": "Margherita Pizza",
+    "explanation": "An Italian pizza typically topped with tomato, mozzarella and basil."
   },
   {
     "category": "Food & Drinks",
@@ -8571,8 +8466,8 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Clue",
-    "explanation": "A murder mystery board game where players must find out who killed Mr. Boddy, in which room, and with what weapon."
+    "word": "Cluedo",
+    "explanation": "A murder mystery board game where players work out who killed Dr Black, in which room and with which weapon."
   },
   {
     "category": "Games & Toys",
@@ -8721,8 +8616,8 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Checkers",
-    "explanation": "A strategy board game for two players which involves diagonal moves of uniform game pieces and mandatory captures by jumping over opponent pieces."
+    "word": "Draughts",
+    "explanation": "A two-player board game in which pieces move diagonally and capture opposing pieces by jumping over them."
   },
   {
     "category": "Games & Toys",
@@ -8841,8 +8736,8 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Foosball",
-    "explanation": "A tabletop version of football where players control miniature figures mounted on rotating bars."
+    "word": "Table Football",
+    "explanation": "A tabletop game in which players control miniature footballers mounted on rotating rods."
   },
   {
     "category": "Games & Toys",
@@ -9121,11 +9016,6 @@
   },
   {
     "category": "Games & Toys",
-    "word": "MUD",
-    "explanation": "Multi-User Dungeon; an early type of multiplayer real-time virtual world, usually text-based."
-  },
-  {
-    "category": "Games & Toys",
     "word": "Mod",
     "explanation": "Short for modification; an alteration by players or fans of a video game that changes how it looks or plays."
   },
@@ -9151,8 +9041,8 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Sega Genesis",
-    "explanation": "A 16-bit video game console that was the main rival to the Super Nintendo in the early 90s."
+    "word": "Sega Mega Drive",
+    "explanation": "Sega's 16-bit home games console, a major rival to the Super Nintendo in the early 1990s."
   },
   {
     "category": "Games & Toys",
@@ -9206,18 +9096,13 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Cue Stick",
-    "explanation": "The long, tapered wooden rod used to strike balls in games like pool or snooker."
+    "word": "Cue",
+    "explanation": "A long tapered stick used to strike the cue ball in games such as snooker and pool."
   },
   {
     "category": "Games & Toys",
     "word": "Game Boy Color",
     "explanation": "An upgraded version of the original Game Boy that featured a colour screen."
-  },
-  {
-    "category": "Games & Toys",
-    "word": "Tetrimino",
-    "explanation": "The official name for the geometric shapes that fall in the game of Tetris."
   },
   {
     "category": "Games & Toys",
@@ -9338,11 +9223,6 @@
     "category": "Games & Toys",
     "word": "Cloud Gaming",
     "explanation": "A type of online gaming that runs games on remote servers and streams them directly to a user's device."
-  },
-  {
-    "category": "Games & Toys",
-    "word": "Subscription Service",
-    "explanation": "A business model where a customer must pay a recurring price at regular intervals to access a service."
   },
   {
     "category": "Games & Toys",
@@ -9792,7 +9672,7 @@
   {
     "category": "General Knowledge",
     "word": "Optician",
-    "explanation": "A person qualified to prescribe and dispense glasses and contact lenses."
+    "explanation": "A professional who fits and supplies glasses or contact lenses, often working from a prescription."
   },
   {
     "category": "General Knowledge",
@@ -10121,8 +10001,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Gas Station",
-    "explanation": "An establishment beside a road selling fuel and oil for motor vehicles."
+    "word": "Petrol Station",
+    "explanation": "A place beside a road where fuel is sold for motor vehicles."
   },
   {
     "category": "General Knowledge",
@@ -10376,8 +10256,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Take it with a grain of salt",
-    "explanation": "An idiom meaning to not completely believe something that you are told."
+    "word": "Take it with a pinch of salt",
+    "explanation": "An idiom meaning not to believe something completely."
   },
   {
     "category": "General Knowledge",
@@ -10422,7 +10302,7 @@
   {
     "category": "General Knowledge",
     "word": "Leap Year",
-    "explanation": "A year, occurring once every four years, that has 366 days including February 29th."
+    "explanation": "A year with 366 days, including 29 February; leap years usually occur every four years."
   },
   {
     "category": "General Knowledge",
@@ -10726,11 +10606,6 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Journal",
-    "explanation": "A daily record of news and events of a personal nature; a diary."
-  },
-  {
-    "category": "General Knowledge",
     "word": "Checklist",
     "explanation": "A list of items required, things to be done, or points to be considered, used as a reminder."
   },
@@ -10761,8 +10636,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Band-Aid",
-    "explanation": "An adhesive bandage used for covering small cuts or wounds."
+    "word": "Plaster",
+    "explanation": "A small adhesive dressing used to cover a cut or wound."
   },
   {
     "category": "General Knowledge",
@@ -10816,13 +10691,13 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Sidewalk",
+    "word": "Pavement",
     "explanation": "A paved path for pedestrians at the side of a road."
   },
   {
     "category": "General Knowledge",
-    "word": "Crosswalk",
-    "explanation": "A marked part of a road where pedestrians have right of way to cross."
+    "word": "Pedestrian Crossing",
+    "explanation": "A marked place on a road where pedestrians can cross."
   },
   {
     "category": "General Knowledge",
@@ -10927,7 +10802,7 @@
   {
     "category": "General Knowledge",
     "word": "Cottage",
-    "explanation": "A small simple house, typically one near a lake or beach."
+    "explanation": "A small, typically traditional house, often in the countryside."
   },
   {
     "category": "General Knowledge",
@@ -10981,8 +10856,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Elevator",
-    "explanation": "A platform or compartment housed in a shaft for raising and lowering people or things to different levels."
+    "word": "Lift",
+    "explanation": "A compartment that carries people or goods between floors of a building."
   },
   {
     "category": "General Knowledge",
@@ -11101,8 +10976,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Thumb Tack",
-    "explanation": "A short pin with a large, flat head, used to fasten papers to a board or wall."
+    "word": "Drawing Pin",
+    "explanation": "A short pin with a broad flat head, used to fasten paper to a board or wall."
   },
   {
     "category": "General Knowledge",
@@ -11377,7 +11252,7 @@
   {
     "category": "General Knowledge",
     "word": "Mortgage",
-    "explanation": "A legal agreement by which a bank or other creditor lends money at interest in exchange for taking title of the debtor's property."
+    "explanation": "A loan used to buy property, secured against that property."
   },
   {
     "category": "General Knowledge",
@@ -11676,11 +11551,6 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Encipher",
-    "explanation": "To convert information into a code or cipher, typically to prevent unauthorized access."
-  },
-  {
-    "category": "General Knowledge",
     "word": "Database",
     "explanation": "A structured set of data held in a computer, especially one that is accessible in various ways."
   },
@@ -11771,8 +11641,8 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Resume",
-    "explanation": "A brief account of a person’s education, qualifications, and previous experience, typically sent with a job application."
+    "word": "CV",
+    "explanation": "A brief account of a person’s education, qualifications and work experience, typically sent with a job application."
   },
   {
     "category": "General Knowledge",
@@ -11827,7 +11697,7 @@
   {
     "category": "General Knowledge",
     "word": "Parliament",
-    "explanation": "The highest legislature in many countries, such as the UK, consisting of elected representatives."
+    "explanation": "The UK’s legislature, made up of the House of Commons, the House of Lords and the monarch."
   },
   {
     "category": "General Knowledge",
@@ -12986,16 +12856,6 @@
   },
   {
     "category": "History & Mythology",
-    "word": "Ferdinand Magellan",
-    "explanation": "A Portuguese explorer who organized the Spanish expedition that achieved the first circumnavigation of the Earth."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "Captain James Cook",
-    "explanation": "A British explorer who made three voyages to the Pacific Ocean, mapping Newfoundland and making the first recorded European contact with eastern Australia."
-  },
-  {
-    "category": "History & Mythology",
     "word": "Hernán Cortés",
     "explanation": "A Spanish Conquistador who led an expedition that caused the fall of the Aztec Empire and brought large portions of mainland Mexico under Spanish rule."
   },
@@ -13038,16 +12898,6 @@
     "category": "History & Mythology",
     "word": "Catherine the Great",
     "explanation": "The longest-ruling female leader of Russia, known for expanding the empire and overseeing a period of Russian enlightenment."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "Louis XIV",
-    "explanation": "Known as the 'Sun King,' he was the King of France who built the Palace of Versailles and symbolized absolute monarchy."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "King Tut",
-    "explanation": "The boy pharaoh of Ancient Egypt whose nearly intact tomb was discovered in 1922, sparking worldwide fascination."
   },
   {
     "category": "History & Mythology",
@@ -13102,7 +12952,7 @@
   {
     "category": "History & Mythology",
     "word": "Thomas Edison",
-    "explanation": "The American inventor of the light bulb, the phonograph, and the motion picture camera."
+    "explanation": "An American inventor whose team developed a practical incandescent light bulb and who invented the phonograph."
   },
   {
     "category": "History & Mythology",
@@ -13123,26 +12973,6 @@
     "category": "History & Mythology",
     "word": "Malala Yousafzai",
     "explanation": "A Pakistani activist for female education and the youngest-ever Nobel Prize laureate, who survived an assassination attempt by the Taliban."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The French Revolution",
-    "explanation": "A period of radical social and political change in France that ended the monarchy and led to the rise of Napoleon."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The Industrial Revolution",
-    "explanation": "The transition to new manufacturing processes in Europe and the US, moving from hand production to machines."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The Black Death",
-    "explanation": "A devastating global epidemic of bubonic plague that killed nearly half of Europe's population in the 14th century."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The Silk Road",
-    "explanation": "An ancient network of trade routes that connected the East and West, allowing for the exchange of goods and ideas."
   },
   {
     "category": "History & Mythology",
@@ -13291,11 +13121,6 @@
   },
   {
     "category": "History & Mythology",
-    "word": "Knights",
-    "explanation": "The armored warriors of medieval Europe who followed a code of chivalry and served lords or kings."
-  },
-  {
-    "category": "History & Mythology",
     "word": "Gladiators",
     "explanation": "Armed combatants who entertained Roman audiences in violent battles against other fighters or wild animals."
   },
@@ -13318,11 +13143,6 @@
     "category": "History & Mythology",
     "word": "Ancient Rome",
     "explanation": "The civilization that grew from a small town in Italy to become a massive empire that dominated the Mediterranean for centuries."
-  },
-  {
-    "category": "History & Mythology",
-    "word": "The Renaissance",
-    "explanation": "The 'rebirth' of European culture, art, and science that followed the Middle Ages, beginning in 14th-century Italy."
   },
   {
     "category": "History & Mythology",
@@ -14761,11 +14581,6 @@
   },
   {
     "category": "Movies & TV",
-    "word": "Reading Rainbow",
-    "explanation": "An educational children's series hosted by LeVar Burton, focused on encouraging children to read books through various field trips and book reviews."
-  },
-  {
-    "category": "Movies & TV",
     "word": "The Joy of Painting",
     "explanation": "An instructional TV show hosted by Bob Ross, who taught viewers how to paint landscapes using his signature 'wet-on-wet' technique and calm demeanor."
   },
@@ -15231,7 +15046,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "Zootopia",
+    "word": "Zootropolis",
     "explanation": "An animated mystery set in a city of anthropomorphic animals, where a rabbit police officer and a cynical con artist fox must work together."
   },
   {
@@ -15566,7 +15381,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "The Avengers",
+    "word": "Avengers Assemble",
     "explanation": "The 2012 film that brought together Iron Man, Captain America, Thor, and the Hulk for the first time to save New York from an alien invasion."
   },
   {
@@ -15673,11 +15488,6 @@
     "category": "Movies & TV",
     "word": "Two and a Half Men",
     "explanation": "A sitcom about a jingle writer whose life is disrupted when his brother and nephew move in with him."
-  },
-  {
-    "category": "Movies & TV",
-    "word": "Parks and Rec",
-    "explanation": "A shortened title for the comedy series 'Parks and Recreation,' following the public servants of Pawnee."
   },
   {
     "category": "Movies & TV",
@@ -16322,12 +16132,12 @@
   {
     "category": "Movies & TV",
     "word": "Screen Actors Guild",
-    "explanation": "An American labor union representing film and television performers, which also hosts its own prestigious awards show."
+    "explanation": "An American performers’ union that merged with AFTRA in 2012 to form SAG-AFTRA. Its name lives on in the Screen Actors Guild Awards."
   },
   {
     "category": "Movies & TV",
     "word": "Method Acting",
-    "explanation": "A technique where actors stay in character even when the cameras aren't rolling to achieve a more realistic performance."
+    "explanation": "An approach to acting in which performers draw on personal experiences and emotions to create a truthful character."
   },
   {
     "category": "Movies & TV",
@@ -16608,11 +16418,6 @@
     "category": "Movies & TV",
     "word": "Easter Egg",
     "explanation": "A hidden message, reference, or feature in a movie or TV show that is intended for fans to discover."
-  },
-  {
-    "category": "Movies & TV",
-    "word": "Met Gala",
-    "explanation": "An annual fundraising gala for the Metropolitan Museum of Art's Costume Institute, famous for its elaborate red carpet fashion."
   },
   {
     "category": "Movies & TV",
@@ -18526,11 +18331,6 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Vatican",
-    "explanation": "An independent city-state enclaved within Rome, Italy, which serves as the headquarters of the Roman Catholic Church and home to the Pope."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Times Square",
     "explanation": "A major commercial intersection, tourist destination, and entertainment centre in Midtown Manhattan, known for its bright neon signs and billboards."
   },
@@ -18666,7 +18466,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Mount Blanc",
+    "word": "Mont Blanc",
     "explanation": "The highest mountain in the Alps and Western Europe, located on the border between France and Italy."
   },
   {
@@ -18678,11 +18478,6 @@
     "category": "Places & Landmarks",
     "word": "Mount Rainier",
     "explanation": "A large active stratovolcano in the Cascade Range of the Pacific Northwest, located in Washington state, United States."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Louvre",
-    "explanation": "A historic monument in Paris, France, and the world's most-visited art museum, featuring a prominent glass pyramid entrance."
   },
   {
     "category": "Places & Landmarks",
@@ -18781,7 +18576,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Mount Table Mountain",
+    "word": "Table Mountain",
     "explanation": "A flat-topped mountain forming a prominent landmark overlooking the city of Cape Town in South Africa."
   },
   {
@@ -18791,7 +18586,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Mount Ben Nevis",
+    "word": "Ben Nevis",
     "explanation": "The highest mountain in the British Isles, located at the western end of the Grampian Mountains in Scotland."
   },
   {
@@ -19051,18 +18846,8 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Grand Canyon",
-    "explanation": "A massive, colorful canyon in Arizona, USA, carved by the Colorado River over millions of years."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Brandenburg Gate",
     "explanation": "An 18th-century neoclassical monument in Berlin, now a symbol of German unity and one of the city's most famous landmarks."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Forbidden City",
-    "explanation": "A former imperial palace complex in Beijing, China, which served as the home of emperors for nearly 500 years."
   },
   {
     "category": "Places & Landmarks",
@@ -19071,33 +18856,13 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Great Wall of China",
-    "explanation": "A thousands-of-miles-long ancient wall built to protect Chinese territory from nomadic tribes."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Vatican City",
     "explanation": "The smallest country in the world, located within Rome, which is the spiritual and administrative centre of the Roman Catholic Church."
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Taj Mahal",
-    "explanation": "A magnificent white marble mausoleum in Agra, India, built by Emperor Shah Jahan in memory of his favourite wife."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Colosseum",
-    "explanation": "A massive ancient amphitheater in Rome, Italy, used for gladiator battles and public shows."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Great Sphinx",
     "explanation": "A limestone statue of a mythical creature with the body of a lion and the head of a human, located on the Giza Plateau in Egypt."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Leaning Tower of Pisa",
-    "explanation": "A famous bell tower in Italy known for its unintended tilt, caused by an unstable foundation."
   },
   {
     "category": "Places & Landmarks",
@@ -19113,11 +18878,6 @@
     "category": "Places & Landmarks",
     "word": "The Amazon River",
     "explanation": "The largest river by discharge volume of water in the world, flowing through the South American rainforest."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "Sahara Desert",
-    "explanation": "The largest hot desert in the world, covering most of North Africa with its vast sand dunes."
   },
   {
     "category": "Places & Landmarks",
@@ -19181,16 +18941,6 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Great Barrier Reef",
-    "explanation": "The largest coral reef in the world, located off the coast of Australia and visible from space."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Grand Canal",
-    "explanation": "The main waterway in Venice, Italy, which snakelike through the city and is lined with historic palaces and travelled by gondolas."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Red Sea",
     "explanation": "A seawater inlet of the Indian Ocean, lying between Africa and Asia, famous for its world-class diving and coral reefs."
   },
@@ -19216,23 +18966,8 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Etna",
-    "explanation": "An active stratovolcano on the east coast of Sicily, Italy, and one of the most active volcanoes in the world."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Danube River",
     "explanation": "The second-longest river in Europe, flowing through ten countries including Germany, Austria, Hungary, and Romania."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Rhine River",
-    "explanation": "A major European river that flows from the Swiss Alps through Germany and the Netherlands to the North Sea."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Thames River",
-    "explanation": "The longest river entirely in England, flowing through southern England and notably through the centre of London."
   },
   {
     "category": "Places & Landmarks",
@@ -19251,28 +18986,13 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Mediterranean",
-    "explanation": "A large sea almost completely enclosed by land, connecting Europe, Africa, and Asia, famous for its warm climate and ancient civilizations."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Arctic Circle",
     "explanation": "One of the five major circles of latitude that mark maps of the Earth, north of which the sun does not set on the summer solstice."
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Sahara Desert",
-    "explanation": "The largest hot desert in the world, covering most of North Africa and known for its vast sand dunes and extreme heat."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Great Lakes",
     "explanation": "A series of five interconnected freshwater lakes on the Canada–United States border, consisting of Superior, Michigan, Huron, Erie, and Ontario."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Nile River",
-    "explanation": "Historically considered the longest river in the world, flowing through northeastern Africa and serving as the lifeblood of ancient Egypt."
   },
   {
     "category": "Places & Landmarks",
@@ -19393,11 +19113,6 @@
     "category": "Places & Landmarks",
     "word": "The Hamptons",
     "explanation": "A string of seaside communities on eastern Long Island, New York, which are a popular summer destination for affluent residents of New York City."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Vatican City",
-    "explanation": "The smallest independent state in the world, located within the city of Rome, and the headquarters of the Roman Catholic Church."
   },
   {
     "category": "Places & Landmarks",
@@ -19601,71 +19316,6 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Eiffel Tower",
-    "explanation": "The iconic iron lattice tower on the Champ de Mars in Paris, which is one of the most visited paid monuments in the world."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Statue of Liberty",
-    "explanation": "A colossal copper statue on Liberty Island in New York Harbor, a gift from France symbolizing freedom and democracy."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Pyramids of Giza",
-    "explanation": "Ancient royal tombs in Egypt, including the Great Pyramid, which is the only surviving wonder of the ancient world."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Sydney Opera House",
-    "explanation": "A multi-venue performing arts centre in Sydney, Australia, famous for its unique sail-like shell design."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Empire State Building",
-    "explanation": "A world-famous Art Deco skyscraper in New York City, once the tallest building in the world and a symbol of the city."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Golden Gate Bridge",
-    "explanation": "A world-famous suspension bridge spanning the strait connecting San Francisco Bay and the Pacific Ocean."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Louvre Museum",
-    "explanation": "The world's largest art museum and a historic monument in Paris, home to the Mona Lisa and thousands of other masterpieces."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "Notre-Dame de Paris",
-    "explanation": "A historic Catholic cathedral on the eastern half of the Île de la Cité in Paris, considered one of the finest examples of French Gothic architecture."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Burj Khalifa",
-    "explanation": "A skyscraper in Dubai that is the tallest structure and building in the world, standing at a total height of 829.8 metres."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Acropolis",
-    "explanation": "An ancient citadel located on a rocky outcrop above the city of Athens, Greece, containing the remains of several ancient buildings like the Parthenon."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Hollywood Sign",
-    "explanation": "A famous landmark and cultural icon located on Mount Lee in the Santa Monica Mountains overlooking Hollywood in Los Angeles."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Galapagos Islands",
-    "explanation": "A volcanic archipelago in the Pacific Ocean, famous for its unique animal species which helped inspire Charles Darwin's theory of evolution."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Amazon Rainforest",
-    "explanation": "The world's largest tropical rainforest, located in South America and known for its unparalleled biodiversity and importance to the global climate."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "The Blue Mosque",
     "explanation": "A historic mosque in Istanbul, Turkey, famous for its blue tilework and its six distinctive minarets."
   },
@@ -19688,11 +19338,6 @@
     "category": "Places & Landmarks",
     "word": "The Berlin Wall",
     "explanation": "A concrete barrier that physically and ideologically divided Berlin from 1961 to 1989, becoming a symbol of the Cold War."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Brandenburg Gate",
-    "explanation": "An 18th-century neoclassical monument in Berlin, now a symbol of German unity and one of the city's most famous landmarks."
   },
   {
     "category": "Places & Landmarks",
@@ -19721,18 +19366,8 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "The Sagrada Família",
-    "explanation": "A massive, unfinished Roman Catholic basilica in Barcelona designed by Antoni Gaudí, famous for its intricate and unique architecture."
-  },
-  {
-    "category": "Places & Landmarks",
     "word": "Park Güell",
     "explanation": "A public park in Barcelona, Spain, filled with gardens and unique architectural elements designed by Antoni Gaudí."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Great Sphinx of Giza",
-    "explanation": "A massive limestone statue with the head of a human and the body of a lion, overlooking the Giza plateau in Egypt."
   },
   {
     "category": "Places & Landmarks",
@@ -19897,7 +19532,7 @@
   {
     "category": "Science & Nature",
     "word": "Gravity",
-    "explanation": "A fundamental interaction which causes mutual attraction between all things that have mass or energy, famously discovered by Isaac Newton."
+    "explanation": "A fundamental interaction which causes mutual attraction between things that have mass or energy, described by Isaac Newton’s law of universal gravitation."
   },
   {
     "category": "Science & Nature",
@@ -19942,7 +19577,7 @@
   {
     "category": "Science & Nature",
     "word": "Virus",
-    "explanation": "A submicroscopic infectious agent that replicates only inside the living cells of an organism, such as the flu or COVID-19."
+    "explanation": "A microscopic infectious agent that replicates only inside the living cells of an organism, such as the influenza virus or coronavirus SARS-CoV-2."
   },
   {
     "category": "Science & Nature",
@@ -19972,7 +19607,7 @@
   {
     "category": "Science & Nature",
     "word": "Dinosaur",
-    "explanation": "A diverse group of reptiles that were the dominant terrestrial vertebrates for over 160 million years before going extinct."
+    "explanation": "A diverse group of reptiles that dominated terrestrial ecosystems for over 160 million years. Birds are the surviving dinosaurs."
   },
   {
     "category": "Science & Nature",
@@ -20017,7 +19652,7 @@
   {
     "category": "Science & Nature",
     "word": "Owl",
-    "explanation": "A nocturnal bird of prey known for its large eyes, a flat face, and the ability to turn its head nearly 360 degrees."
+    "explanation": "A bird of prey known for its large eyes, flat face and ability to turn its head up to about 270 degrees."
   },
   {
     "category": "Science & Nature",
@@ -20091,8 +19726,8 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Ladybug",
-    "explanation": "A small, round beetle with a red or orange shell and black spots, often considered a symbol of good luck."
+    "word": "Ladybird",
+    "explanation": "A small, round beetle with a red or orange wing case and black spots, often considered a symbol of good luck."
   },
   {
     "category": "Science & Nature",
@@ -20202,7 +19837,7 @@
   {
     "category": "Science & Nature",
     "word": "Cloud",
-    "explanation": "A visible mass of condensed water vapor floating in the atmosphere, typically high above the ground."
+    "explanation": "A visible mass of tiny water droplets or ice crystals suspended in the atmosphere."
   },
   {
     "category": "Science & Nature",
@@ -20482,7 +20117,7 @@
   {
     "category": "Science & Nature",
     "word": "Bee",
-    "explanation": "A stinging winged insect which collects nectar and pollen, produces wax and honey, and lives in large communities."
+    "explanation": "A flying insect that collects nectar and pollen and plays an important role in pollination; some species produce honey."
   },
   {
     "category": "Science & Nature",
@@ -20712,7 +20347,7 @@
   {
     "category": "Science & Nature",
     "word": "Penicillin",
-    "explanation": "The first antibiotic discovered by Alexander Fleming, used to treat bacterial infections."
+    "explanation": "An antibiotic discovered by Alexander Fleming and one of the first to be widely used to treat bacterial infections."
   },
   {
     "category": "Science & Nature",
@@ -20756,8 +20391,8 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Aluminum",
-    "explanation": "A lightweight, silvery-white metal used for soda cans and foil."
+    "word": "Aluminium",
+    "explanation": "A lightweight, silvery-white metal used for drinks cans and foil."
   },
   {
     "category": "Science & Nature",
@@ -20793,11 +20428,6 @@
     "category": "Science & Nature",
     "word": "Sugar",
     "explanation": "A sweet crystalline substance obtained from various plants, especially sugar cane and sugar beet."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "H2O",
-    "explanation": "The chemical formula for water, consisting of two hydrogen atoms and one oxygen atom."
   },
   {
     "category": "Science & Nature",
@@ -20877,17 +20507,12 @@
   {
     "category": "Science & Nature",
     "word": "Extinction",
-    "explanation": "The state or process of a species, family, or larger group being or becoming extinct, like the dinosaurs."
+    "explanation": "The state or process of a species, family or larger group dying out, like the non-avian dinosaurs."
   },
   {
     "category": "Science & Nature",
     "word": "Tundra",
     "explanation": "A vast, flat, treeless Arctic region of Europe, Asia, and North America in which the subsoil is permanently frozen."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "Clouds",
-    "explanation": "Visible masses of condensed water vapor floating in the atmosphere, typically high above the ground."
   },
   {
     "category": "Science & Nature",
@@ -21186,11 +20811,6 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Shooting Star",
-    "explanation": "A small piece of rock or dust from space that burns up as it enters the Earth's atmosphere, creating a streak of light."
-  },
-  {
-    "category": "Science & Nature",
     "word": "Carbon Dioxide",
     "explanation": "The gas that humans exhale and plants 'inhale' to make food; it is also a major greenhouse gas."
   },
@@ -21321,11 +20941,6 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Seed",
-    "explanation": "The small object produced by a plant from which a new plant can grow."
-  },
-  {
-    "category": "Science & Nature",
     "word": "Element",
     "explanation": "A pure substance made of only one type of atom, listed on the Periodic Table."
   },
@@ -21381,18 +20996,8 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Hubble Telescope",
-    "explanation": "A famous space telescope that has provided some of the most detailed images of deep space."
-  },
-  {
-    "category": "Science & Nature",
     "word": "Renewable Energy",
     "explanation": "Energy from sources that are naturally replenished, like sunlight, wind, and water."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "Fossil Fuels",
-    "explanation": "Natural fuels like coal, oil, and gas that formed from the remains of ancient organisms."
   },
   {
     "category": "Science & Nature",
@@ -21476,13 +21081,13 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Fertilization",
+    "word": "Fertilisation",
     "explanation": "The process of joining male and female reproductive cells to produce a new organism."
   },
   {
     "category": "Science & Nature",
     "word": "Respiration",
-    "explanation": "The process by which living things exchange gases with the environment to produce energy."
+    "explanation": "The process by which cells release energy from nutrients, often using oxygen."
   },
   {
     "category": "Science & Nature",
@@ -21528,11 +21133,6 @@
     "category": "Science & Nature",
     "word": "Bladder",
     "explanation": "The muscular sac that stores urine before it is excreted from the body."
-  },
-  {
-    "category": "Science & Nature",
-    "word": "Nerve",
-    "explanation": "A bundle of fibers that transmits electrical impulses between the brain and the rest of the body."
   },
   {
     "category": "Science & Nature",
@@ -21882,7 +21482,7 @@
   {
     "category": "Sports",
     "word": "Referee",
-    "explanation": "An official of a high-ranking who is responsible for enforcing the rules of a sport during a match."
+    "explanation": "An official responsible for enforcing the rules of a sport during a match."
   },
   {
     "category": "Sports",
@@ -22221,8 +21821,8 @@
   },
   {
     "category": "Sports",
-    "word": "Offsides",
-    "explanation": "A rule in several sports, like football and hockey, that prevents players from gaining an unfair advantage by being too close to the opponent's goal."
+    "word": "Offside",
+    "explanation": "A rule in sports such as football that restricts an attacking player’s position when the ball is played."
   },
   {
     "category": "Sports",
@@ -22711,11 +22311,6 @@
   },
   {
     "category": "Sports",
-    "word": "Rock Climbing",
-    "explanation": "A sport where people use their hands and feet to ascend steep rock formations or indoor walls."
-  },
-  {
-    "category": "Sports",
     "word": "Hiking",
     "explanation": "A popular outdoor activity that involves walking long distances in natural environments like mountains or forests."
   },
@@ -22811,11 +22406,6 @@
   },
   {
     "category": "Sports",
-    "word": "Dribble",
-    "explanation": "The technique of bouncing a ball or using the feet to move it down the court or field."
-  },
-  {
-    "category": "Sports",
     "word": "Bicycle Kick",
     "explanation": "An acrobatic move in football where a player kicks the ball while in mid-air with their back to the goal."
   },
@@ -22823,11 +22413,6 @@
     "category": "Sports",
     "word": "Backhand",
     "explanation": "A stroke in racket sports like tennis where the back of the hand faces the direction of the hit."
-  },
-  {
-    "category": "Sports",
-    "word": "Hole-in-one",
-    "explanation": "In golf, hitting the ball from the tee directly into the cup with a single stroke."
   },
   {
     "category": "Sports",
@@ -22851,11 +22436,6 @@
   },
   {
     "category": "Sports",
-    "word": "Paralympics",
-    "explanation": "A major international multi-sport event involving athletes with a range of physical disabilities."
-  },
-  {
-    "category": "Sports",
     "word": "NASCAR",
     "explanation": "An American auto racing company known for stock-car racing on oval tracks."
   },
@@ -22868,11 +22448,6 @@
     "category": "Sports",
     "word": "Grand Prix",
     "explanation": "The term used for individual races on the Formula 1 calendar, such as the Monaco Grand Prix."
-  },
-  {
-    "category": "Sports",
-    "word": "Pele",
-    "explanation": "A Brazilian football legend often called 'The King,' who won three World Cups and scored over 1,000 goals."
   },
   {
     "category": "Sports",
@@ -23366,7 +22941,7 @@
   },
   {
     "category": "Sports",
-    "word": "Sebastien Vettel",
+    "word": "Sebastian Vettel",
     "explanation": "A former German Formula 1 champion who won four consecutive world titles with Red Bull."
   },
   {

@@ -111,11 +111,6 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Prullenbak",
-    "explanation": "Een bak waarin je afval en rotzooi weggooit."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
     "word": "Deurbel",
     "explanation": "De knop naast de voordeur waar bezoek op drukt om te laten weten dat ze er zijn."
   },
@@ -372,7 +367,7 @@
   {
     "category": "Alledaagse Voorwerpen",
     "word": "Paracetamol",
-    "explanation": "De meest gebruikte pijnstiller in Nederland voor hoofdpijn of koorts."
+    "explanation": "Een pijnstiller en koortsverlagend geneesmiddel."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -477,7 +472,7 @@
   {
     "category": "Alledaagse Voorwerpen",
     "word": "Piercing",
-    "explanation": "Een sieraad dat door de huid op andere plekken dan het oorlelletje zit."
+    "explanation": "Een sieraad dat door een aangebracht gaatje in de huid wordt gedragen."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -681,8 +676,8 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Pinautomaat",
-    "explanation": "Een apparaat aan de muur waar je contant geld uit haalt."
+    "word": "Geldautomaat",
+    "explanation": "Een apparaat waar je contant geld kunt afhalen."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -990,7 +985,7 @@
     "explanation": "Een potlood met een gekleurde stift om mee te tekenen."
   },
   {
-    "category": "Alledaallse Voorwerpen",
+    "category": "Alledaagse Voorwerpen",
     "word": "Viltstift",
     "explanation": "Een pen met een zachte punt van vilt die veel inkt afgeeft."
   },
@@ -1036,11 +1031,6 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Rolbandmaat",
-    "explanation": "Een meetlint in een houder dat zichzelf weer oprolt."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
     "word": "Klauwhamer",
     "explanation": "Een hamer met een gespleten achterkant om spijkers uit het hout te trekken."
   },
@@ -1078,11 +1068,6 @@
     "category": "Alledaagse Voorwerpen",
     "word": "Engelse sleutel",
     "explanation": "Een moersleutel met een bek die je groter of kleiner kunt draaien."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
-    "word": "Bahco",
-    "explanation": "De populaire merknaam voor een verstelbare moersleutel."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -1611,8 +1596,8 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Bokserbrief",
-    "explanation": "Een strakke herenonderbroek met pijpjes."
+    "word": "Boxershort",
+    "explanation": "Een strakke of losse onderbroek met korte pijpjes."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -1781,8 +1766,8 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Wielrenfiets",
-    "explanation": "Een hele lichte fiets met dunne bandjes en een krom stuur."
+    "word": "Racefiets",
+    "explanation": "Een lichte fiets met dunne banden en een gebogen stuur."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -1797,7 +1782,7 @@
   {
     "category": "Alledaagse Voorwerpen",
     "word": "Ventiel",
-    "explanation": "Het dopje op de band waar de pomp op wordt aangesloten."
+    "explanation": "Het onderdeel van een fietsband waarop je de pomp aansluit om lucht in de band te brengen."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -1866,8 +1851,8 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Kentekenplaat",
-    "explanation": "De gele plaat op de auto met letters en cijfers."
+    "word": "Nummerplaat",
+    "explanation": "De plaat met letters en cijfers waarmee een voertuig wordt geïdentificeerd."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -2041,8 +2026,8 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Kentekenbewijs",
-    "explanation": "Het officiële document (tegenwoordig een pasje) dat bij een voertuig hoort."
+    "word": "Inschrijvingsbewijs",
+    "explanation": "Het officiële document dat de inschrijving van een voertuig bevestigt."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -2235,11 +2220,6 @@
     "explanation": "De bak in de keuken voor al je afval."
   },
   {
-    "category": "Alledaagse Voorwerpen",
-    "word": "Lucifer",
-    "explanation": "Een houten stokje met een kopje dat je aanstrijkt."
-  },
-  {
     "category": "Boeken & Literatuur",
     "word": "J.K. Rowling",
     "explanation": "De Britse schrijfster die wereldberoemd werd met de Harry Potter-serie."
@@ -2262,7 +2242,7 @@
   {
     "category": "Boeken & Literatuur",
     "word": "Max Havelaar",
-    "explanation": "De belangrijkste roman uit de Nederlandse literatuur, geschreven door Multatuli over de koffieveilingen."
+    "explanation": "Roman van Multatuli die de koloniale uitbuiting in Nederlands-Indië aanklaagt."
   },
   {
     "category": "Boeken & Literatuur",
@@ -2487,7 +2467,7 @@
   {
     "category": "Boeken & Literatuur",
     "word": "Homeros",
-    "explanation": "De blinde Griekse dichter uit de oudheid."
+    "explanation": "De Griekse dichter aan wie de Ilias en de Odyssee traditioneel worden toegeschreven."
   },
   {
     "category": "Boeken & Literatuur",
@@ -2513,11 +2493,6 @@
     "category": "Boeken & Literatuur",
     "word": "Oliver Twist",
     "explanation": "Het verhaal over een weesjongen in het arme Londen die in een dievenbende belandt."
-  },
-  {
-    "category": "Boeken & Literatuur",
-    "word": "Ebenezar Scrooge",
-    "explanation": "De gierige vrek uit 'A Christmas Carol' die wordt bezocht door drie geesten."
   },
   {
     "category": "Boeken & Literatuur",
@@ -2591,7 +2566,7 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Beststeller",
+    "word": "Bestseller",
     "explanation": "Een boek dat extreem goed wordt verkocht."
   },
   {
@@ -2727,7 +2702,7 @@
   {
     "category": "Boeken & Literatuur",
     "word": "Les Misérables",
-    "explanation": "Het meesterwerk van Victor Hugo over Jean Valjean en de Franse revolutie."
+    "explanation": "De roman van Victor Hugo over onder anderen Jean Valjean, tegen de achtergrond van het negentiende-eeuwse Frankrijk en de Juniopstand van 1832."
   },
   {
     "category": "Boeken & Literatuur",
@@ -2898,11 +2873,6 @@
     "category": "Boeken & Literatuur",
     "word": "Georges Simenon",
     "explanation": "De ontzettend productieve Belgische schrijver van de Maigret-boeken."
-  },
-  {
-    "category": "Boeken & Literatuur",
-    "word": "Iemand anders",
-    "explanation": "Een andere persoon; niet jijzelf of degene over wie je het eerder had."
   },
   {
     "category": "Boeken & Literatuur",
@@ -3346,8 +3316,8 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Metapfoor",
-    "explanation": "Een vorm van beeldspraak waarbij je iets vergelijkt zonder 'als' te gebruiken (bijv. 'hij is een beer')."
+    "word": "Metafoor",
+    "explanation": "Een vorm van beeldspraak waarbij je iets vergelijkt zonder “als” te gebruiken (bijv. “hij is een beer”)."
   },
   {
     "category": "Boeken & Literatuur",
@@ -3461,11 +3431,6 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Zeven zussen",
-    "explanation": "De populaire reeks van Lucinda Riley."
-  },
-  {
-    "category": "Boeken & Literatuur",
     "word": "Suzanne Collins",
     "explanation": "Schrijfster van 'The Hunger Games'."
   },
@@ -3536,11 +3501,6 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "W.F. Hermans",
-    "explanation": "Schrijver van 'Nooit meer slapen'."
-  },
-  {
-    "category": "Boeken & Literatuur",
     "word": "Nooit meer slapen",
     "explanation": "Boek van Hermans over een geoloog in Noorwegen."
   },
@@ -3583,11 +3543,6 @@
     "category": "Boeken & Literatuur",
     "word": "Heer Bommel",
     "explanation": "De beer van stand die vaak in de problemen komt door zijn eigen onhandigheid."
-  },
-  {
-    "category": "Boeken & Literatuur",
-    "word": "Joost mag het weten",
-    "explanation": "Uitdrukking die betekent dat niemand het weet of dat je het zelf ook niet weet."
   },
   {
     "category": "Boeken & Literatuur",
@@ -3812,7 +3767,7 @@
   {
     "category": "Dieren & Natuur",
     "word": "Konijn",
-    "explanation": "Een langorig knaagdier dat graag worteltjes eet en bekendstaat om zijn snelle voortplanting."
+    "explanation": "Een langorig haasachtig dier dat bekendstaat om zijn snelle voortplanting."
   },
   {
     "category": "Dieren & Natuur",
@@ -4091,11 +4046,6 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Berkenboom",
-    "explanation": "Een boom die heel herkenbaar is aan zijn witte schors."
-  },
-  {
-    "category": "Dieren & Natuur",
     "word": "Treurwilg",
     "explanation": "Een boom met lange hangende takken die vaak aan de waterkant staat."
   },
@@ -4122,7 +4072,7 @@
   {
     "category": "Dieren & Natuur",
     "word": "Zonnebloem",
-    "explanation": "Een hele grote gele bloem die altijd met zijn kop naar de zon draait."
+    "explanation": "Een grote gele bloem die bekendstaat om haar zaden en hoge steel."
   },
   {
     "category": "Dieren & Natuur",
@@ -4321,11 +4271,6 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Meteoor",
-    "explanation": "Ook wel een vallende ster genoemd, een stukje ruimtepuin dat verbrandt in de atmosfeer."
-  },
-  {
-    "category": "Dieren & Natuur",
     "word": "Komeet",
     "explanation": "Een hemellichaam van ijs en stof dat een lange staart krijgt als het dicht bij de zon komt."
   },
@@ -4392,7 +4337,7 @@
   {
     "category": "Dieren & Natuur",
     "word": "Zoogdier",
-    "explanation": "Een warmbloedig dier dat levende jongen baart en ze voedt met moedermelk."
+    "explanation": "Een warmbloedig dier dat zijn jongen voedt met melk."
   },
   {
     "category": "Dieren & Natuur",
@@ -4406,13 +4351,8 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Interactie",
-    "explanation": "Wisselwerking waarbij twee of meer mensen, dieren of dingen elkaar beinvloeden."
-  },
-  {
-    "category": "Dieren & Natuur",
     "word": "Evolutie",
-    "explanation": "Het proces waarbij soorten veranderen over een hele lange periode, bedacht door Darwin."
+    "explanation": "Het proces waarbij erfelijke eigenschappen van populaties over generaties veranderen."
   },
   {
     "category": "Dieren & Natuur",
@@ -4676,11 +4616,6 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Tarantula",
-    "explanation": "Een grote, behaarde spin die vaak als huisdier wordt gehouden in een terrarium."
-  },
-  {
-    "category": "Dieren & Natuur",
     "word": "Anemoon",
     "explanation": "Een kleurrijk zeediertje dat op een plant lijkt en waarin clownvissen (zoals Nemo) graag schuilen."
   },
@@ -4917,7 +4852,7 @@
   {
     "category": "Dieren & Natuur",
     "word": "Muggenlarve",
-    "explanation": "Het eerste levensstadium van een mug, levend in stilstaand water."
+    "explanation": "Het larvenstadium van een mug, dat in water leeft."
   },
   {
     "category": "Dieren & Natuur",
@@ -4928,11 +4863,6 @@
     "category": "Dieren & Natuur",
     "word": "Cocon",
     "explanation": "Het spinsel waarin een rups verandert in een vlinder."
-  },
-  {
-    "category": "Dieren & Natuur",
-    "word": "Poppenkast",
-    "explanation": "Een voorstelling met handpoppen, of figuurlijk: een chaotisch gedoe."
   },
   {
     "category": "Dieren & Natuur",
@@ -5048,11 +4978,6 @@
     "category": "Dieren & Natuur",
     "word": "Korstmos",
     "explanation": "Een samenlevingsvorm van een alg en een schimmel, vaak te zien op stenen en bomen."
-  },
-  {
-    "category": "Dieren & Natuur",
-    "word": "Zwam",
-    "explanation": "Een andere naam voor een paddenstoel of schimmel."
   },
   {
     "category": "Dieren & Natuur",
@@ -5268,11 +5193,6 @@
     "category": "Dieren & Natuur",
     "word": "Oase",
     "explanation": "Een vruchtbare plek met water in het midden van de woestijn."
-  },
-  {
-    "category": "Dieren & Natuur",
-    "word": "Duin",
-    "explanation": "Een heuvel van door de wind opgeblazen zand."
   },
   {
     "category": "Dieren & Natuur",
@@ -6122,7 +6042,7 @@
   {
     "category": "Eten & Drinken",
     "word": "Biologisch",
-    "explanation": "Eten dat geproduceerd is zonder kunstmest of chemische bestrijdingsmiddelen."
+    "explanation": "Voedsel dat volgens biologische productieregels wordt geteeld of gehouden, met beperkingen op onder meer meststoffen en bestrijdingsmiddelen."
   },
   {
     "category": "Eten & Drinken",
@@ -6496,11 +6416,6 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Gin-Tonic",
-    "explanation": "Een populaire mixdrank met gin en bitter water, vaak geserveerd met komkommer of jeneverbessen."
-  },
-  {
-    "category": "Eten & Drinken",
     "word": "Smoothie Bowl",
     "explanation": "Een dikke smoothie in een kom, gedecoreerd met fruit, noten en zaden."
   },
@@ -6551,11 +6466,6 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Döner",
-    "explanation": "Geroosterd vlees aan een verticaal spit, geserveerd in een Turks broodje."
-  },
-  {
-    "category": "Eten & Drinken",
     "word": "Pita",
     "explanation": "Een plat rond broodje met een opening erin ('zakje'), vaak gevuld met shoarma of falafel."
   },
@@ -6598,11 +6508,6 @@
     "category": "Eten & Drinken",
     "word": "Pekingeend",
     "explanation": "Een beroemd Chinees gerecht waarbij de eend een zeer krokante huid heeft."
-  },
-  {
-    "category": "Eten & Drinken",
-    "word": "Spring Roll",
-    "explanation": "De Engelse naam voor een loempia, vaak de ongefrituurde Vietnamese variant."
   },
   {
     "category": "Eten & Drinken",
@@ -6701,11 +6606,6 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Krentenbaard",
-    "explanation": "Een besmettelijke huidinfectie (impetigo) met jeukende plekjes en korstjes, vaak bij kinderen."
-  },
-  {
-    "category": "Eten & Drinken",
     "word": "Knäckebröd",
     "explanation": "Hard en bros platbrood uit Scandinavië."
   },
@@ -6737,7 +6637,7 @@
   {
     "category": "Eten & Drinken",
     "word": "Zuurdesem",
-    "explanation": "Brood dat gebakken is met een natuurlijk rijsmiddel in plaats van gist."
+    "explanation": "Een mengsel van meel en water met wilde gisten en melkzuurbacteriën dat als rijsmiddel voor brood wordt gebruikt."
   },
   {
     "category": "Eten & Drinken",
@@ -6777,7 +6677,7 @@
   {
     "category": "Eten & Drinken",
     "word": "Kikkertjes",
-    "explanation": "Kleine kikkers; het woord wordt ook gebruikt voor snoepjes of chocolaatjes in kikker-vorm."
+    "explanation": "Snoepjes of chocolaatjes in de vorm van een kikker."
   },
   {
     "category": "Eten & Drinken",
@@ -6803,11 +6703,6 @@
     "category": "Eten & Drinken",
     "word": "Gado Gado",
     "explanation": "Een Indonesisch groentegerecht met pindasaus en ei."
-  },
-  {
-    "category": "Eten & Drinken",
-    "word": "Sajoer Lodeh",
-    "explanation": "Een mild Indonesisch groentegerecht in kokosmelk."
   },
   {
     "category": "Eten & Drinken",
@@ -6857,7 +6752,7 @@
   {
     "category": "Eten & Drinken",
     "word": "Kaasschaaf",
-    "explanation": "Een typisch Nederlandse uitvinding om dunne plakjes van een blok kaas te snijden."
+    "explanation": "Een in Noorwegen uitgevonden hulpmiddel om dunne plakjes van een blok kaas te snijden."
   },
   {
     "category": "Eten & Drinken",
@@ -7402,7 +7297,7 @@
   {
     "category": "Films & Series",
     "word": "Oppenheimer",
-    "explanation": "Een biografische film van Christopher Nolan over de uitvinder van de atoombom."
+    "explanation": "Een biografische film van Christopher Nolan over natuurkundige J. Robert Oppenheimer, die de ontwikkeling van de eerste atoombommen leidde."
   },
   {
     "category": "Films & Series",
@@ -7548,11 +7443,6 @@
     "category": "Films & Series",
     "word": "Top Gun",
     "explanation": "Een actiefilm over straaljagerpiloten, met Tom Cruise als de waaghals 'Maverick'."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Spiderman",
-    "explanation": "De superheld die door een radioactieve spin wordt gebeten en sindsdien tegen muren kan opklimmen."
   },
   {
     "category": "Films & Series",
@@ -7758,11 +7648,6 @@
     "category": "Films & Series",
     "word": "Bambi",
     "explanation": "Een ontroerende Disneyfilm over een jong hertje dat opgroeit in het bos."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Cinderella",
-    "explanation": "Het sprookje over Assepoester die haar glazen muiltje verliest op het bal."
   },
   {
     "category": "Films & Series",
@@ -8441,11 +8326,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "Money Heist",
-    "explanation": "De internationale naam voor La Casa de Papel, over de overval in Madrid."
-  },
-  {
-    "category": "Films & Series",
     "word": "After Life",
     "explanation": "De serie van Ricky Gervais over een man die probeert om te gaan met de dood van zijn vrouw."
   },
@@ -9071,11 +8951,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "The Joker",
-    "explanation": "De film over hoe Arthur Fleck verandert in de aartsvijand van Batman."
-  },
-  {
-    "category": "Films & Series",
     "word": "Black Widow",
     "explanation": "De Marvel-film over de Russische spionne Natasha Romanoff."
   },
@@ -9601,16 +9476,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "Terug naar de Kust",
-    "explanation": "Thriller naar het boek van Saskia Noort."
-  },
-  {
-    "category": "Films & Series",
-    "word": "De Eetclub",
-    "explanation": "Film naar de bekende thriller van Saskia Noort."
-  },
-  {
-    "category": "Films & Series",
     "word": "Moordwijven",
     "explanation": "Zwarte komedie van Dick Maas over rijke dames die een moord beramen."
   },
@@ -9643,16 +9508,6 @@
     "category": "Films & Series",
     "word": "Pietje Bell",
     "explanation": "Film over de ondeugende jongen die de krant op stelten zet."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Brief voor de Koning",
-    "explanation": "Verfilming van de bekende ridderroman van Tonke Dragt."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Kruistocht in Spijkerbroek",
-    "explanation": "Film over een jongen die via een tijdmachine in de middeleeuwse kinderkruistocht belandt."
   },
   {
     "category": "Films & Series",
@@ -9696,11 +9551,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "Dit was het Nieuws",
-    "explanation": "Satirisch nieuwsprogramma met teamcaptains Jan Jaap van der Wal en Peter Pannekoek."
-  },
-  {
-    "category": "Films & Series",
     "word": "Plakshot",
     "explanation": "Satirisch programma van Roel Maalderink waarin hij de media en straatinterviews aanpakt."
   },
@@ -9708,11 +9558,6 @@
     "category": "Films & Series",
     "word": "Media Inside",
     "explanation": "Programma waarin Gijs Groenteman en Marcel van Roosmalen de mediaweek doornemen."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Twee voor Twaalf",
-    "explanation": "Quiz waarbij kandidaten woorden moeten raden met behulp van antwoorden."
   },
   {
     "category": "Films & Series",
@@ -9803,11 +9648,6 @@
     "category": "Films & Series",
     "word": "Ferry: De Serie",
     "explanation": "Het vervolg op de film over Ferry Bouman."
-  },
-  {
-    "category": "Films & Series",
-    "word": "High Tides",
-    "explanation": "De internationale titel voor de serie Knokke Off."
   },
   {
     "category": "Films & Series",
@@ -10191,11 +10031,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "Rubeus Hagrid",
-    "explanation": "De reusachtige jachtopziener op Zweinstein die Harry ophaalt uit de mensenwereld."
-  },
-  {
-    "category": "Films & Series",
     "word": "Joaquin Phoenix",
     "explanation": "Intense acteur bekend van Gladiator, Walk the Line en Joker."
   },
@@ -10246,11 +10081,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "The Rock",
-    "explanation": "De bijnaam van acteur en ex-worstelaar Dwayne Johnson."
-  },
-  {
-    "category": "Films & Series",
     "word": "Barry Hay",
     "explanation": "De zanger van Golden Earring die ook een rol speelde in de Nederlandse filmgeschiedenis."
   },
@@ -10273,11 +10103,6 @@
     "category": "Films & Series",
     "word": "Al Pacino",
     "explanation": "Acteur legendarisch om zijn rollen in The Godfather en Scarface."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Snape",
-    "explanation": "De achternaam van Severus, de leraar van Harry Potter."
   },
   {
     "category": "Films & Series",
@@ -10398,11 +10223,6 @@
     "category": "Films & Series",
     "word": "Erica Meiland",
     "explanation": "De zakelijke vrouw van Martien uit de serie Chateau Meiland."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Spongebob",
-    "explanation": "De gele spons die in een ananas diep in de zee woont."
   },
   {
     "category": "Films & Series",
@@ -10601,11 +10421,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "Rocky Balboa",
-    "explanation": "De bokser uit Philadelphia die altijd blijft doorvechten, een iconische rol van Sylvester Stallone."
-  },
-  {
-    "category": "Films & Series",
     "word": "Ross Geller",
     "explanation": "De paleontoloog uit de serie Friends, bekend om zijn drie scheidingen en zijn liefde voor Rachel."
   },
@@ -10671,11 +10486,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "Robert De Niro",
-    "explanation": "Een van de grootste acteurs aller tijden, bekend van The Godfather en Taxi Driver."
-  },
-  {
-    "category": "Films & Series",
     "word": "Ryan Reynolds",
     "explanation": "De grappige acteur achter Deadpool en eigenaar van de voetbalclub Wrexham."
   },
@@ -10683,11 +10493,6 @@
     "category": "Films & Series",
     "word": "Emma Stone",
     "explanation": "Oscarwinnares bekend van La La Land en Poor Things."
-  },
-  {
-    "category": "Films & Series",
-    "word": "Dwayne 'The Rock' Johnson",
-    "explanation": "De best betaalde actieheld ter wereld, oorspronkelijk een professioneel worstelaar."
   },
   {
     "category": "Films & Series",
@@ -10866,11 +10671,6 @@
   },
   {
     "category": "Films & Series",
-    "word": "Severus Snape",
-    "explanation": "De mysterieuze leraar Toverdranken die Harry Potter lijkt te haten."
-  },
-  {
-    "category": "Films & Series",
     "word": "Hagrid",
     "explanation": "De halfreus die de sleutels bewaart op Zweinstein en dol is op monsters."
   },
@@ -10928,11 +10728,6 @@
     "category": "Films & Series",
     "word": "Superman",
     "explanation": "De man van staal die alleen zwak is voor kryptoniet."
-  },
-  {
-    "category": "Films & Series",
-    "word": "The Hulk",
-    "explanation": "De wetenschapper Bruce Banner die in een groen monster verandert als hij boos wordt."
   },
   {
     "category": "Films & Series",
@@ -11216,11 +11011,6 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Vlooienmarkt",
-    "explanation": "Een markt waar tweedehands spullen en curiosa worden verkocht."
-  },
-  {
-    "category": "Games & Speelgoed",
     "word": "Tollen",
     "explanation": "Een kegelvormig voorwerp dat je heel hard laat ronddraaien op een punt."
   },
@@ -11432,7 +11222,7 @@
   {
     "category": "Games & Speelgoed",
     "word": "Loot box",
-    "explanation": "Een virtuele schatkist in een game waarvan je niet weet wat erin zit totdat je hem koopt."
+    "explanation": "Een virtuele schatkist in een game met een vooraf onbekende inhoud, die je kunt verdienen of kopen."
   },
   {
     "category": "Games & Speelgoed",
@@ -11531,11 +11321,6 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Skeelers",
-    "explanation": "De Nederlandse naam voor inline skates."
-  },
-  {
-    "category": "Games & Speelgoed",
     "word": "Driewieler",
     "explanation": "De eerste fiets voor een klein kind met drie wielen tegen het omvallen."
   },
@@ -11558,11 +11343,6 @@
     "category": "Games & Speelgoed",
     "word": "Drone",
     "explanation": "Een onbemand luchtvaartuigje met vier propellers en vaak een camera."
-  },
-  {
-    "category": "Games & Speelgoed",
-    "word": "Sloopkogel",
-    "explanation": "Een zware stalen bol aan een kraan die wordt gebruikt om gebouwen te slopen."
   },
   {
     "category": "Games & Speelgoed",
@@ -11642,7 +11422,7 @@
   {
     "category": "Games & Speelgoed",
     "word": "30 Seconds",
-    "explanation": "Hét spel waar we nu de begrippen voor maken; razendsnel begrippen omschrijven."
+    "explanation": "Een gezelschapsspel waarbij je binnen 30 seconden zoveel mogelijk begrippen voor je teamgenoten omschrijft."
   },
   {
     "category": "Games & Speelgoed",
@@ -11677,7 +11457,7 @@
   {
     "category": "Games & Speelgoed",
     "word": "Stef Stuntpiloot",
-    "explanation": "Kinderspel waarbij een batterij-aangedreven piloot in een vliegtuigje rondjes draait en je jouw munten moet beschermen."
+    "explanation": "Kinderspel waarbij een vliegtuigje rondjes draait en spelers hun kippen beschermen door het vliegtuigje weg te slaan."
   },
   {
     "category": "Games & Speelgoed",
@@ -11723,11 +11503,6 @@
     "category": "Games & Speelgoed",
     "word": "Woordzoeker",
     "explanation": "Een raster vol letters waarin je verborgen woorden moet wegstrepen."
-  },
-  {
-    "category": "Games & Speelgoed",
-    "word": "Rubiks Cube",
-    "explanation": "De bekende draaikubus met gekleurde vlakken die je weer per zijde op één kleur probeert te krijgen."
   },
   {
     "category": "Games & Speelgoed",
@@ -11877,7 +11652,7 @@
   {
     "category": "Games & Speelgoed",
     "word": "Sinterklaas-cadeau",
-    "explanation": "Een pakje dat je op 5 december krijgt."
+    "explanation": "Een cadeautje dat kinderen rond het feest van Sinterklaas op 6 december krijgen."
   },
   {
     "category": "Games & Speelgoed",
@@ -11922,7 +11697,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Franse Revolutie",
-    "explanation": "De historische omwenteling in 1789 waarbij de monarchie werd afgeschaft (Vrijheid, Gelijkheid, Broederschap)."
+    "explanation": "De Franse Revolutie begon in 1789; in 1792 werd de monarchie afgeschaft."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12027,7 +11802,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Joe Biden",
-    "explanation": "De president van de VS die Barack Obama opvolgde als vice-president en later zelf president werd."
+    "explanation": "De Amerikaanse politicus was vicepresident onder Barack Obama en later president van de Verenigde Staten."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12083,11 +11858,6 @@
     "category": "Geschiedenis & Politiek",
     "word": "Marshallplan",
     "explanation": "De Amerikaanse financiële steun voor de wederopbouw van Europa na 1945."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Maagdenhuisbezetting",
-    "explanation": "De bekende studentenopstand in Amsterdam in 1969."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12196,11 +11966,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Verenigde Oost-Indische Compagnie",
-    "explanation": "De volledige naam van de VOC."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Eerste Wereldoorlog",
     "explanation": "De 'Grote Oorlog' van 1914 tot 1918."
   },
@@ -12232,7 +11997,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Romeinse Rijk",
-    "explanation": "Het enorme rijk dat rond het begin van de jaartelling heel Europa en Noord-Afrika beheerste."
+    "explanation": "Het Romeinse Rijk beheerste grote delen van Europa, Noord-Afrika en het Midden-Oosten."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12272,7 +12037,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Afschaffing van de slavernij",
-    "explanation": "Keti Koti, de viering van de verbreking van de ketenen (1 juli)."
+    "explanation": "De beëindiging van slavernij vond op verschillende plaatsen en tijdstippen plaats; Keti Koti herdenkt de afschaffing in de voormalige Nederlandse koloniën."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12368,11 +12133,6 @@
     "category": "Geschiedenis & Politiek",
     "word": "Abdicatie",
     "explanation": "Wanneer een vorst officieel afstand doet van de troon."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Balkenende-norm",
-    "explanation": "De regel die bepaalt hoeveel iemand in de publieke sector maximaal mag verdienen."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12532,7 +12292,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Impeachment",
-    "explanation": "De procedure in de VS om een president uit zijn ambt te ontzetten."
+    "explanation": "De Amerikaanse procedure waarbij het Huis van Afgevaardigden een functionaris formeel aanklaagt; de Senaat beslist daarna over veroordeling en mogelijke afzetting."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12622,7 +12382,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Paus Franciscus",
-    "explanation": "Het huidige hoofd van de Katholieke Kerk."
+    "explanation": "De Argentijnse paus die van 2013 tot zijn overlijden in 2025 hoofd van de Katholieke Kerk was."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12696,11 +12456,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "ChristenUnie",
-    "explanation": "Een christelijke partij die vaak deelnam aan coalities en waarden als 'zorg' en 'gezin' centraal stelt."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "SP",
     "explanation": "De Socialistische Partij, herkenbaar aan de rode tomaat in hun logo."
   },
@@ -12717,7 +12472,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "N-VA",
-    "explanation": "De Vlaams-nationalistische partij geleid door Bart De Wever."
+    "explanation": "De Vlaams-nationalistische politieke partij van onder anderen Bart De Wever."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12742,7 +12497,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Bart De Wever",
-    "explanation": "De invloedrijke partijvoorzitter van N-VA en burgemeester van Antwerpen."
+    "explanation": "De N-VA-politicus was burgemeester van Antwerpen en werd in 2025 eerste minister van België."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12862,7 +12617,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Olaf Scholz",
-    "explanation": "De huidige bondskanselier van Duitsland (sinds 2021)."
+    "explanation": "De Duitse politicus was van 2021 tot 2025 bondskanselier."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -12933,16 +12688,6 @@
     "category": "Geschiedenis & Politiek",
     "word": "Sigrid Kaag",
     "explanation": "Voormalig leider van D66 en minister van Financiën, nu werkzaam voor de VN."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Marjolein Faber",
-    "explanation": "De omstreden minister van Asiel en Migratie in het kabinet-Schoof."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Mona Keijzer",
-    "explanation": "Politicus die overstapte van het CDA naar BBB en minister werd in 2024."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13177,7 +12922,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Senaat",
-    "explanation": "Een andere naam voor de Eerste Kamer in veel landen, waaronder Nederland en de VS."
+    "explanation": "Een parlementaire kamer, onder meer in België en de Verenigde Staten."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13237,7 +12982,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Anarchie",
-    "explanation": "Een toestand waarin niemand de macht heeft en er geen wetten zijn."
+    "explanation": "Een toestand zonder centraal staatsgezag; het begrip kan ook verwijzen naar een samenleving zonder opgelegd gezag."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13296,18 +13041,8 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Henri Bontenbal",
-    "explanation": "De leider van het CDA die de partij na het vertrek van Hoekstra moest vernieuwen."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Rob Jetten",
     "explanation": "De leider van D66, in het kabinet-Rutte IV verantwoordelijk voor Klimaat en Energie."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Esther Ouwehand",
-    "explanation": "Het boegbeeld van de Partij voor de Dieren."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13346,11 +13081,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "De IJzeren Dame",
-    "explanation": "De bijnaam van Margaret Thatcher, de eerste vrouwelijke premier van Groot-Brittannië."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Glasnost",
     "explanation": "De term van Gorbatsjov voor politieke openheid in de Sovjet-Unie."
   },
@@ -13376,23 +13106,13 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "De Verlichting",
-    "explanation": "De periode waarin verstand en wetenschap belangrijker werden dan geloof en traditie."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Absolutisme",
     "explanation": "Een regeringsvorm waarbij de vorst alle macht heeft en aan niemand verantwoording schuldig is."
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": " Guillotine",
+    "word": "Guillotine",
     "explanation": "Het beruchte onthoofdingswerktuig uit de Franse Revolutie."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "De Verenigde Naties",
-    "explanation": "De wereldwijde organisatie (VN) die streeft naar vrede en mensenrechten."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13451,11 +13171,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Commissaris van de Koning",
-    "explanation": "De hoogste bestuurder van een provincie."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Mensenrechten",
     "explanation": "De universele rechten die voor ieder mens ter wereld gelden."
   },
@@ -13486,7 +13201,7 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Privatising",
+    "word": "Privatisering",
     "explanation": "Het verkopen van overheidstaken of overheidsbedrijven aan de commerciële markt."
   },
   {
@@ -13511,11 +13226,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "De Industriële Revolutie",
-    "explanation": "De periode van de opkomst van machines en fabrieken in de 19e eeuw."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Slavernijverleden",
     "explanation": "Het gedeelte van de geschiedenis waarover Nederland officieel excuses heeft aangeboden."
   },
@@ -13523,11 +13233,6 @@
     "category": "Geschiedenis & Politiek",
     "word": "Keti Koti",
     "explanation": "Het jaarlijkse feest (1 juli) ter viering van de afschaffing van de slavernij."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Coalitieakkoord",
-    "explanation": "De afspraken tussen partijen die samen gaan regeren."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13551,13 +13256,8 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Ministerie van Algemene Zaken",
-    "explanation": "Het ministerie van de premier."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Sociale Zekerheid",
-    "explanation": "Het stelsel van uitkeringen voor mensen die niet kunnen werken."
+    "explanation": "Het stelsel van bescherming tegen onder meer ziekte, werkloosheid en ouderdom, met uitkeringen en andere voorzieningen."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13593,11 +13293,6 @@
     "category": "Geschiedenis & Politiek",
     "word": "Secretaris-Generaal van de VN",
     "explanation": "De hoogste ambtenaar van de Verenigde Naties."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Veto-recht",
-    "explanation": "Het recht van de vijf permanente leden van de Veiligheidsraad om een besluit tegen te houden."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13697,7 +13392,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Faciliteitengemeente",
-    "explanation": "Een gemeente aan de taalgrens in België waar inwoners in hun eigen taal geholpen moeten worden."
+    "explanation": "Een Belgische gemeente waar bepaalde taalfaciliteiten gelden voor inwoners die een andere landstaal spreken."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13741,18 +13436,8 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Balthasar Gerards",
-    "explanation": "De man die Willem van Oranje vermoordde in Delft."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Prins Maurits",
     "explanation": "De zoon van Willem van Oranje en een briljant militair leider."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Frederik Hendrik",
-    "explanation": "De 'Stedenbedwinger', stadhouder tijdens de bloeitijd van de Gouden Eeuw."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13763,11 +13448,6 @@
     "category": "Geschiedenis & Politiek",
     "word": "AIVD",
     "explanation": "De Algemene Inlichtingen- en Veiligheidsdienst van Nederland."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "MIVD",
-    "explanation": "De militaire inlichtingendienst van Nederland."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -13787,7 +13467,7 @@
   {
     "category": "Geschiedenis & Politiek",
     "word": "Parlementaire enquête",
-    "explanation": "Het zwaarste onderzoeksmiddel van de Tweede Kamer."
+    "explanation": "Een parlementair onderzoek waarbij een volksvertegenwoordiging over bijzondere onderzoeksbevoegdheden beschikt."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -14246,11 +13926,6 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "LinkedIn-cursus",
-    "explanation": "Een cursus over LinkedIn, bijvoorbeeld voor netwerken, profilering of social selling."
-  },
-  {
-    "category": "Internet & Lifestyle",
     "word": "Workation",
     "explanation": "Een combinatie van werken en vakantie vieren op een mooie plek."
   },
@@ -14371,11 +14046,6 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "SaaS",
-    "explanation": "Software as a Service; programma's waar je een maandelijks bedrag voor betaalt in plaats van ze te kopen."
-  },
-  {
-    "category": "Internet & Lifestyle",
     "word": "Subscription",
     "explanation": "Een abonnement op een dienst zoals Spotify, Netflix of een app."
   },
@@ -14426,11 +14096,6 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Thought leader",
-    "explanation": "Iemand die wordt gezien als een expert en autoriteit in een bepaald vakgebied."
-  },
-  {
-    "category": "Internet & Lifestyle",
     "word": "Start-up",
     "explanation": "Een jong, innovatief bedrijf dat snel wil groeien, vaak in de tech-sector."
   },
@@ -14443,11 +14108,6 @@
     "category": "Internet & Lifestyle",
     "word": "Pitch",
     "explanation": "Een korte presentatie (vaak maar een paar minuten) om een idee of bedrijf te verkopen."
-  },
-  {
-    "category": "Internet & Lifestyle",
-    "word": "Angel investor",
-    "explanation": "Een rijk persoon die eigen geld investeert in een veelbelovende start-up."
   },
   {
     "category": "Internet & Lifestyle",
@@ -14591,11 +14251,6 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Mobile first",
-    "explanation": "Een strategie waarbij een website eerst wordt ontworpen voor de smartphone."
-  },
-  {
-    "category": "Internet & Lifestyle",
     "word": "App Store",
     "explanation": "De plek waar je nieuwe applicaties downloadt voor je iPhone."
   },
@@ -14683,11 +14338,6 @@
     "category": "Internet & Lifestyle",
     "word": "Checkout",
     "explanation": "De laatste stap in een webwinkel waar je betaalt en je adres invult."
-  },
-  {
-    "category": "Internet & Lifestyle",
-    "word": "Payment gateway",
-    "explanation": "De techniek of dienst die een online betaling veilig verwerkt tussen klant, webshop en bank."
   },
   {
     "category": "Internet & Lifestyle",
@@ -14846,11 +14496,6 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Ezelsbruggetje",
-    "explanation": "Een geheugensteuntje dat helpt om iets makkelijker te onthouden."
-  },
-  {
-    "category": "Kunst & Architectuur",
     "word": "Stilleven",
     "explanation": "Een schilderij van levenloze objecten, zoals een schaal met fruit of bloemen."
   },
@@ -14991,11 +14636,6 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Rembrandtpark",
-    "explanation": "Een groot stadspark in Amsterdam-West, genoemd naar Rembrandt."
-  },
-  {
-    "category": "Kunst & Architectuur",
     "word": "Frida Kahlo",
     "explanation": "Mexicaanse kunstenares bekend om haar aangrijpende zelfportretten en doorlopende wenkbrauwen."
   },
@@ -15056,8 +14696,8 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Panorammesdag",
-    "explanation": "Waarschijnlijk een verbastering van Panorama Mesdag: een cilindervormig schilderij in Den Haag."
+    "word": "Panorama Mesdag",
+    "explanation": "Een cilindervormig schilderij van Hendrik Willem Mesdag in Den Haag."
   },
   {
     "category": "Kunst & Architectuur",
@@ -15073,11 +14713,6 @@
     "category": "Kunst & Architectuur",
     "word": "David van Michelangelo",
     "explanation": "Het reusachtige marmeren beeld van de Bijbelse held in Florence."
-  },
-  {
-    "category": "Kunst & Architectuur",
-    "word": "Hof van Eden",
-    "explanation": "Bijbelse naam voor het paradijs waar Adam en Eva volgens Genesis leefden."
   },
   {
     "category": "Kunst & Architectuur",
@@ -15226,8 +14861,8 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Forbidden City",
-    "explanation": "De Verboden Stad; het voormalige Chinese keizerlijke paleis in Peking."
+    "word": "Verboden Stad",
+    "explanation": "Het voormalige Chinese keizerlijke paleis in Peking."
   },
   {
     "category": "Kunst & Architectuur",
@@ -15256,18 +14891,13 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Berlage",
-    "explanation": "Nederlands architect."
-  },
-  {
-    "category": "Kunst & Architectuur",
     "word": "Station Antwerpen-Centraal",
     "explanation": "Een van de mooiste treinstations ter wereld, een mix van stijlen."
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Statue of Liberty",
-    "explanation": "Het Vrijheidsbeeld; een geschenk van Frankrijk aan de Verenigde Staten."
+    "word": "Vrijheidsbeeld",
+    "explanation": "Het beroemde standbeeld in New York, een geschenk van Frankrijk aan de Verenigde Staten."
   },
   {
     "category": "Kunst & Architectuur",
@@ -15307,7 +14937,7 @@
   {
     "category": "Kunst & Architectuur",
     "word": "Hermitage",
-    "explanation": "Een reusachtig museum in Sint-Petersburg met een Nederlandse dependance in Amsterdam."
+    "explanation": "Een reusachtig kunstmuseum in Sint-Petersburg."
   },
   {
     "category": "Kunst & Architectuur",
@@ -16196,11 +15826,6 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Lego",
-    "explanation": "Speelgoedfabrikant die ook diverse pretparken (Legoland) heeft."
-  },
-  {
-    "category": "Merken & Bedrijven",
     "word": "Mattel",
     "explanation": "Amerikaans speelgoedbedrijf achter Barbie en Hot Wheels."
   },
@@ -16373,11 +15998,6 @@
     "category": "Merken & Bedrijven",
     "word": "Talpa",
     "explanation": "Het mediabedrijf van John de Mol, eigenaar van o.a. SBS6 en Radio 538."
-  },
-  {
-    "category": "Merken & Bedrijven",
-    "word": "Persgroep",
-    "explanation": "Vlaams mediabedrijf (nu DPG Media) dat eigenaar is van vele kranten en zenders in de Benelux."
   },
   {
     "category": "Merken & Bedrijven",
@@ -16661,11 +16281,6 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Ikea",
-    "explanation": "Zweedse woonwinkel waar je door een showroom loopt en je meubels in het magazijn ophaalt."
-  },
-  {
-    "category": "Merken & Bedrijven",
     "word": "Leen Bakker",
     "explanation": "Nederlandse winkelketen voor meubels en woninginrichting."
   },
@@ -16817,7 +16432,7 @@
   {
     "category": "Merken & Bedrijven",
     "word": "Elmex",
-    "explanation": "Tandpastamerk in de oranje (voor kinderen) en rode verpakking."
+    "explanation": "Een tandpastamerk, bekend van de oranje verpakkingen en producten voor gebitsverzorging."
   },
   {
     "category": "Merken & Bedrijven",
@@ -16883,11 +16498,6 @@
     "category": "Merken & Bedrijven",
     "word": "De Ruijter",
     "explanation": "Merk bekend van de 'koninklijke' broodversiering zoals muisjes en vlokken."
-  },
-  {
-    "category": "Merken & Bedrijven",
-    "word": "Hagelslag",
-    "explanation": "Typisch Nederlands broodbeleg waar het merk Venz groot mee is geworden."
   },
   {
     "category": "Merken & Bedrijven",
@@ -17022,7 +16632,7 @@
   {
     "category": "Merken & Bedrijven",
     "word": "Rivella",
-    "explanation": "Nederlandse frisdrank op basis van melkwei, bekend van de slogan 'Een beetje vreemd, maar wel lekker'."
+    "explanation": "Zwitserse frisdrank op basis van melkwei, bekend van de slogan ‘Een beetje vreemd, maar wel lekker’."
   },
   {
     "category": "Merken & Bedrijven",
@@ -17188,11 +16798,6 @@
     "category": "Merken & Bedrijven",
     "word": "Damen Shipyards",
     "explanation": "Nederlandse scheepsbouwer die wereldwijd opereert."
-  },
-  {
-    "category": "Merken & Bedrijven",
-    "word": "Vroon",
-    "explanation": "Nederlandse rederij."
   },
   {
     "category": "Merken & Bedrijven",
@@ -17413,11 +17018,6 @@
     "category": "Merken & Bedrijven",
     "word": "Fletcher Hotels",
     "explanation": "De grootste hotelketen van Nederland met meer dan 100 vestigingen."
-  },
-  {
-    "category": "Merken & Bedrijven",
-    "word": "Pampamesmes",
-    "explanation": "Geen gangbare Nederlandse term; waarschijnlijk een typefout of woordgrap."
   },
   {
     "category": "Merken & Bedrijven",
@@ -17766,11 +17366,6 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "X",
-    "explanation": "De nieuwe naam van het sociale medium Twitter, eigendom van Elon Musk."
-  },
-  {
-    "category": "Merken & Bedrijven",
     "word": "Meta",
     "explanation": "Het moederbedrijf van Facebook, Instagram en WhatsApp."
   },
@@ -17833,11 +17428,6 @@
     "category": "Merken & Bedrijven",
     "word": "Schoonenberg",
     "explanation": "Grote specialist op het gebied van hooroplossingen."
-  },
-  {
-    "category": "Merken & Bedrijven",
-    "word": "Tandartsland",
-    "explanation": "Informele, niet-standaard term voor een land of markt met veel tandartszorg."
   },
   {
     "category": "Merken & Bedrijven",
@@ -17941,11 +17531,6 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Sinn",
-    "explanation": "Duits horlogemerk voor professionals."
-  },
-  {
-    "category": "Merken & Bedrijven",
     "word": "Breitling",
     "explanation": "Luxe horlogemerk dat vooral geassocieerd wordt met de luchtvaart."
   },
@@ -17973,11 +17558,6 @@
     "category": "Merken & Bedrijven",
     "word": "Flexa Strak in de Lak",
     "explanation": "Een specifieke populaire productlijn van Flexa."
-  },
-  {
-    "category": "Merken & Bedrijven",
-    "word": "Gamma Eigen Merk",
-    "explanation": "De budgetlijn van de bouwmarkt Gamma."
   },
   {
     "category": "Merken & Bedrijven",
@@ -18177,7 +17757,7 @@
   {
     "category": "Merken & Bedrijven",
     "word": "Radio 2",
-    "explanation": "Publieke radiozender, in Nederland beroemd om de Top 2000."
+    "explanation": "De Vlaamse publieke radiozender van de VRT, met muziek, nieuws en regionale programma’s."
   },
   {
     "category": "Merken & Bedrijven",
@@ -18417,7 +17997,7 @@
   {
     "category": "Muziek & Wereldsterren",
     "word": "Angèle",
-    "explanation": "Vlaamse popster die zowel in België als Frankrijk (en daarbuiten) enorme hits scoort."
+    "explanation": "Belgische popster die zowel in België als Frankrijk en daarbuiten enorme hits scoort."
   },
   {
     "category": "Muziek & Wereldsterren",
@@ -18742,7 +18322,7 @@
   {
     "category": "Muziek & Wereldsterren",
     "word": "Phil Collins",
-    "explanation": "Zanger en drummer, zowel solo als met Genesis bekend van 'In the Air Tonight'."
+    "explanation": "Zanger en drummer, bekend van zijn solohit 'In the Air Tonight' en als lid van Genesis."
   },
   {
     "category": "Muziek & Wereldsterren",
@@ -19202,7 +18782,7 @@
   {
     "category": "Muziek & Wereldsterren",
     "word": "Nederpop",
-    "explanation": "De verzamelnaam voor popmuziek gezongen in de Nederlandse taal."
+    "explanation": "Verzamelnaam voor popmuziek uit Nederland, zowel Nederlandstalig als anderstalig."
   },
   {
     "category": "Muziek & Wereldsterren",
@@ -19422,7 +19002,7 @@
   {
     "category": "Muziek & Wereldsterren",
     "word": "Koning Liefde",
-    "explanation": "Een van de bekendste nummers van de Belgische band Tourist LeMC."
+    "explanation": "Een bekend nummer van de Belgische artiest Tourist LeMC."
   },
   {
     "category": "Muziek & Wereldsterren",
@@ -19467,7 +19047,7 @@
   {
     "category": "Muziek & Wereldsterren",
     "word": "Afrobeat",
-    "explanation": "Een genre dat West-Afrikaanse muziek mixt met jazz en funk, populair gemaakt door Burna Boy."
+    "explanation": "Een West-Afrikaans muziekgenre dat traditionele ritmes combineert met onder meer jazz en funk, bekend door Fela Kuti."
   },
   {
     "category": "Muziek & Wereldsterren",
@@ -20046,11 +19626,6 @@
   },
   {
     "category": "Muziek & Wereldsterren",
-    "word": "Stil in mij",
-    "explanation": "Een van de meest gewaardeerde Nederlandstalige popnummers ooit, van de band Van Dik Hout."
-  },
-  {
-    "category": "Muziek & Wereldsterren",
     "word": "Bee Gees",
     "explanation": "De broers Gibb die de jaren '70 domineerden met hun hoge stemmen en de soundtrack van 'Saturday Night Fever'."
   },
@@ -20182,7 +19757,7 @@
   {
     "category": "Plekken & Bezienswaardigheden",
     "word": "Venetië",
-    "explanation": "De Italiaanse stad die volledig op water is gebouwd en bekendstaat om zijn gondels."
+    "explanation": "De Italiaanse stad is gebouwd op eilanden en staat bekend om haar kanalen en gondels."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -20391,7 +19966,7 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Louver",
+    "word": "Louvre",
     "explanation": "Het grootste museum ter wereld in Parijs, waar de Mona Lisa hangt."
   },
   {
@@ -20447,7 +20022,7 @@
   {
     "category": "Plekken & Bezienswaardigheden",
     "word": "Thailand",
-    "explanation": "Zuid-Aziatisch land bekend als het 'Land van de Glimlach' en zijn witte stranden."
+    "explanation": "Zuidoost-Aziatisch land bekend als het 'Land van de Glimlach' en om zijn witte stranden."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -20561,11 +20136,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Het Loo",
-    "explanation": "Een voormalig koninklijk paleis in Apeldoorn met prachtige tuinen."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Hunebedden",
     "explanation": "Prehistorische steengraven in de provincie Drenthe."
   },
@@ -20622,12 +20192,12 @@
   {
     "category": "Plekken & Bezienswaardigheden",
     "word": "Istanbul",
-    "explanation": "De enige stad ter wereld die op twee continenten ligt (Europa en Azië)."
+    "explanation": "Een stad die op twee continenten ligt: Europa en Azië."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
     "word": "Hagia Sophia",
-    "explanation": "Een voormalige kathedraal en moskee in Istanbul, een meesterwerk van architectuur."
+    "explanation": "Een voormalige kathedraal in Istanbul die tegenwoordig als moskee wordt gebruikt."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -20836,11 +20406,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Olifanten",
-    "explanation": "Dieren die je vaak op safari ziet in Afrika."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Serengeti",
     "explanation": "Een enorme savanne in Oost-Afrika, bekend om de grote trek van gnoes en zebra's."
   },
@@ -20916,11 +20481,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Mount Kennedy",
-    "explanation": "Beroemde berg in Canada."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "De Rocky Mountains",
     "explanation": "Een grote bergketen in het westen van Noord-Amerika."
   },
@@ -20933,16 +20493,6 @@
     "category": "Plekken & Bezienswaardigheden",
     "word": "Milford Sound",
     "explanation": "Een prachtig fjord in het zuidwesten van Nieuw-Zeeland."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Fuji",
-    "explanation": "De heilige berg van de Japanners."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Ayers Rock",
-    "explanation": "De oude naam voor de heilige rots Uluru in Australië."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -20997,7 +20547,7 @@
   {
     "category": "Plekken & Bezienswaardigheden",
     "word": "Maastricht",
-    "explanation": "De meest zuidelijke stad van Nederland, bekend om het Vrijthof en de bourgondische sfeer."
+    "explanation": "Een stad in het zuiden van Nederland, bekend om het Vrijthof en de bourgondische sfeer."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21221,11 +20771,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Marrakesh",
-    "explanation": "De magische 'rode stad' van Marokko met zijn drukke soeks en paleizen."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Atlasgebergte",
     "explanation": "Een hooggebergte in Noord-Afrika dat zich uitstrekt over Marokko, Algerije en Tunesië."
   },
@@ -21233,11 +20778,6 @@
     "category": "Plekken & Bezienswaardigheden",
     "word": "Kaap de Goede Hoop",
     "explanation": "Het legendarische zuidwestelijke puntje van Afrika, nabij Kaapstad."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Kilimanjaro",
-    "explanation": "De hoogste berg van Afrika, een slapende vulkaan in Tanzania."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21251,28 +20791,8 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Klaagmuur",
-    "explanation": "De heilige joodse plek in Jeruzalem waar mensen briefjes met gebeden achterlaten."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Ganges",
-    "explanation": "De heiligste rivier van India, waarin hindoes zich spiritueel reinigen."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Phuket",
     "explanation": "Het grootste en populairste vakantie-eiland van Thailand."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Grote Muur",
-    "explanation": "De enorme verdedigingslinie van duizenden kilometers lang in het noorden van China."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Verboden Stad",
-    "explanation": "Het enorme paleiscomplex in Peking waar vroeger de Chinese keizers woonden."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21293,11 +20813,6 @@
     "category": "Plekken & Bezienswaardigheden",
     "word": "Hawaï",
     "explanation": "De 50e staat van de VS, een eilandengroep in de Stille Oceaan bekend om surfen en vulkanen."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Andes",
-    "explanation": "De langste bergketen ter wereld, die langs de hele westkust van Zuid-Amerika loopt."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21356,8 +20871,8 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Cappelle Sestina",
-    "explanation": "De Sixtijnse Kapel in het Vaticaan, beroemd om de beschilderde plafonds van Michelangelo."
+    "word": "Sixtijnse Kapel",
+    "explanation": "De Sixtijnse Kapel in het Vaticaan, beroemd om het plafond van Michelangelo."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21421,11 +20936,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Noordzee",
-    "explanation": "De zee die grenst aan de kust van Nederland, België en het Verenigd Koninkrijk."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Oostzee",
     "explanation": "De zee tussen Scandinavië, de Baltische staten en Duitsland."
   },
@@ -21443,11 +20953,6 @@
     "category": "Plekken & Bezienswaardigheden",
     "word": "Himalaya",
     "explanation": "De hoogste bergketen ter wereld, gelegen in Azië."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Sahara",
-    "explanation": "De grootste warme woestijn ter wereld, die bijna heel Noord-Afrika bedekt."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21506,11 +21011,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "IJsselmeer",
-    "explanation": "Het grote meer in het midden van Nederland, voorheen de Zuiderzee."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Markermeer",
     "explanation": "Het meer tussen Noord-Holland en Flevoland."
   },
@@ -21532,7 +21032,7 @@
   {
     "category": "Plekken & Bezienswaardigheden",
     "word": "Limburgse Heuvels",
-    "explanation": "Het enige stukje Nederland dat niet plat is, rondom het Drielandenpunt."
+    "explanation": "Een heuvelachtig landschap in Nederlands Zuid-Limburg, rond onder meer het Drielandenpunt."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21891,11 +21391,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "De Pyreneeën",
-    "explanation": "De bergketen die de natuurlijke grens vormt tussen Frankrijk en Spanje."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "IJslandse Geisers",
     "explanation": "Natuurlijke warmwaterbronnen die periodiek water en stoom hoog de lucht in spuiten."
   },
@@ -21957,7 +21452,7 @@
   {
     "category": "Plekken & Bezienswaardigheden",
     "word": "China",
-    "explanation": "Het land met de meeste inwoners ter wereld en een duizenden jaren oude cultuur."
+    "explanation": "Een zeer groot land in Oost-Azië met een duizenden jaren oude cultuur."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21968,16 +21463,6 @@
     "category": "Plekken & Bezienswaardigheden",
     "word": "Argentinië",
     "explanation": "Het land van de tango en voetballegende Messi."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "De Biesbosch",
-    "explanation": "Een waterrijk natuurgebied op de grens van Zuid-Holland en Brabant."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "De Ardennen",
-    "explanation": "Een bosrijk laaggebergte in het oosten van België."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -22036,11 +21521,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "De Veluwezoom",
-    "explanation": "Een heuvelachtig gebied bij Rheden met prachtige heidevelden."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "De Oosterscheldekering",
     "explanation": "Het grootste bouwwerk van de Deltawerken in Zeeland."
   },
@@ -22051,18 +21531,8 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "De Afsluitdijk",
-    "explanation": "De dijk die de Zuiderzee veranderde in het IJsselmeer."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "De Zeelandbrug",
     "explanation": "Een lange verkeersbrug over de Oosterschelde."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Dom van Utrecht",
-    "explanation": "De hoogste kerktoren van Nederland."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -22166,11 +21636,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Het Muiderslot",
-    "explanation": "Kasteel in Muiden waar vroeger de dichter P.C. Hooft woonde."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Het Torentje",
     "explanation": "De werkkamer van de minister-president van Nederland in Den Haag."
   },
@@ -22242,7 +21707,7 @@
   {
     "category": "Sport & Sporters",
     "word": "Lewis Hamilton",
-    "explanation": "Britse Formule 1-coureur met zeven wereldtitels, rijdend voor Mercedes (en straks Ferrari)."
+    "explanation": "Britse Formule 1-coureur die zeven wereldtitels won en onder meer voor Mercedes en Ferrari reed."
   },
   {
     "category": "Sport & Sporters",
@@ -22312,7 +21777,7 @@
   {
     "category": "Sport & Sporters",
     "word": "Lieke Martens",
-    "explanation": "Een van de bekendste Nederlandse voetbalsters, die wereldkampioen werd en voor FC Barcelona speelde."
+    "explanation": "Nederlandse voetbalster die met Oranje Europees kampioen werd en voor FC Barcelona speelde."
   },
   {
     "category": "Sport & Sporters",
@@ -22866,8 +22331,8 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Kanu",
-    "explanation": "Sport waarbij men zich voortbeweegt in een kleine boot met een peddel."
+    "word": "Kanoën",
+    "explanation": "Sport waarbij men zich met een peddel in een kano voortbeweegt."
   },
   {
     "category": "Sport & Sporters",
@@ -22938,11 +22403,6 @@
     "category": "Sport & Sporters",
     "word": "Inworp",
     "explanation": "De manier waarop een bal weer in het spel wordt gebracht als deze over de zijlijn is gegaan."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Hatrick",
-    "explanation": "Wanneer een speler drie doelpunten scoort in één wedstrijd."
   },
   {
     "category": "Sport & Sporters",
@@ -23041,11 +22501,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Finishfoto",
-    "explanation": "Een foto die wordt gebruikt om bij een nipte aankomst de winnaar te bepalen."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Podium",
     "explanation": "De plek waar de nummers 1, 2 en 3 hun medailles in ontvangst nemen."
   },
@@ -23138,21 +22593,6 @@
     "category": "Sport & Sporters",
     "word": "Tourwinnaar",
     "explanation": "De winnaar van het eindklassement van de Ronde van Frankrijk."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Gele trui",
-    "explanation": "Trui gedragen door de leider in de Tour de France."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Groene trui",
-    "explanation": "Trui voor de beste sprinter."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Bolletjestrui",
-    "explanation": "Trui voor de beste klimmer."
   },
   {
     "category": "Sport & Sporters",
@@ -23531,11 +22971,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Strijkstok",
-    "explanation": "De stok met paardenhaar waarmee je viool, alt of cello bespeelt."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Finishlijn",
     "explanation": "De streep waar een wedstrijd eindigt en de winnaar wordt bepaald."
   },
@@ -23601,8 +23036,8 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Klap schaats",
-    "explanation": "De schaats waarbij de ijzer loskomt van de hiel, wat zorgde voor een revolutie in het langebaanschaatsen."
+    "word": "Klapschaats",
+    "explanation": "Een schaats met een scharnierend ijzer dat bij de afzet loskomt van de hiel."
   },
   {
     "category": "Sport & Sporters",
@@ -23696,11 +23131,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Wicket",
-    "explanation": "De paaltjes bij cricket die de werper probeert omver te gooien."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Touchdown",
     "explanation": "De belangrijkste manier om punten te scoren bij American Football."
   },
@@ -23708,16 +23138,6 @@
     "category": "Sport & Sporters",
     "word": "Quarterback",
     "explanation": "De belangrijkste speler in een American Football-team die de lijnen uitzet."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Rugby Union",
-    "explanation": "De meest gespeelde variant van rugby met 15 spelers per team."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Try",
-    "explanation": "Het scoren van punten bij rugby door de bal in het gebied van de tegenstander op de grond te drukken."
   },
   {
     "category": "Sport & Sporters",
@@ -23738,11 +23158,6 @@
     "category": "Sport & Sporters",
     "word": "Padelracket",
     "explanation": "Het dichte racket met gaten erin dat gebruikt wordt bij padel."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Koopgoot",
-    "explanation": "Bijnaam van de Beurstraverse, de bekende winkelpassage in het centrum van Rotterdam."
   },
   {
     "category": "Sport & Sporters",
@@ -23816,11 +23231,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Lage Landen",
-    "explanation": "Historische benaming voor Nederland, Belgie en Luxemburg."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Sportgala",
     "explanation": "Een jaarlijks evenement waarbij de beste sporters van het jaar worden gekozen."
   },
@@ -23852,7 +23262,7 @@
   {
     "category": "Sport & Sporters",
     "word": "Oranje Leeuwinnen",
-    "explanation": "De bijnaam van het nationale vrouwentelevisieteam van Nederland."
+    "explanation": "De bijnaam van het nationale vrouwenvoetbalteam van Nederland."
   },
   {
     "category": "Sport & Sporters",
@@ -23873,11 +23283,6 @@
     "category": "Sport & Sporters",
     "word": "TeamNL",
     "explanation": "De overkoepelende naam voor de Nederlandse topsporters die uitkomen op grote toernooien."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Fanfare",
-    "explanation": "Een orkest met vooral koperblazers en slagwerk; ook de muziekstijl die daarbij hoort."
   },
   {
     "category": "Sport & Sporters",
@@ -23966,18 +23371,13 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Catennacio",
-    "explanation": "De Italiaanse speelstijl die bekendstaat om een extreem sterke verdediging."
+    "word": "Catenaccio",
+    "explanation": "De Italiaanse voetbalstijl die bekendstaat om een sterke verdediging."
   },
   {
     "category": "Sport & Sporters",
     "word": "Tiki-taka",
     "explanation": "De speelstijl met veel korte passes, groot gemaakt door FC Barcelona onder Guardiola."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Sperwer",
-    "explanation": "Een kleine roofvogel uit de havikachtigen, snel en wendbaar in de jacht."
   },
   {
     "category": "Sport & Sporters",
@@ -24013,11 +23413,6 @@
     "category": "Sport & Sporters",
     "word": "Veldloop",
     "explanation": "Een hardloopwedstrijd over onverhard terrein, zoals door bossen en velden."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Triathlon",
-    "explanation": "Een loodzware sportcombinatie van zwemmen, fietsen en hardlopen."
   },
   {
     "category": "Sport & Sporters",
@@ -24121,21 +23516,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Via Gladiola",
-    "explanation": "De feestelijke finishstraat van de Nijmeegse Vierdaagse."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Zevenheuvelenloop",
-    "explanation": "Een bekende hardloopwedstrijd van 15 kilometer in de omgeving van Nijmegen."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Dam tot Damloop",
-    "explanation": "Een populaire hardloopwedstrijd tussen Amsterdam en Zaandam."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Antwerp 10 Miles",
     "explanation": "Het grootste loopevenement van Vlaanderen."
   },
@@ -24223,11 +23603,6 @@
     "category": "Sport & Sporters",
     "word": "Rinus Michels",
     "explanation": "De 'Generaal', de man achter het Totaalvoetbal en de coach van het winnende Oranje in 1988."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Guardiola",
-    "explanation": "Pep, de Spaanse toptrainer van Manchester City die bekendstaat om zijn tactische innovaties."
   },
   {
     "category": "Sport & Sporters",
@@ -24351,11 +23726,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "T-stuk",
-    "explanation": "Het houten of plastic pinnetje waar een golfbal op wordt gelegd bij de afslag (de 'tee')."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Harpoen",
     "explanation": "Een werpspeer die wordt gebruikt bij het speervissen onder water."
   },
@@ -24381,11 +23751,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Waza-ari",
-    "explanation": "Een half punt in het judo; twee van deze scores betekenen een overwinning."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Knock-out (KO)",
     "explanation": "Wanneer een bokser door een klap niet meer binnen tien seconden kan opstaan."
   },
@@ -24401,16 +23766,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Dodemansrit",
-    "explanation": "Een wielerterm voor een rit die onder zeer zware omstandigheden wordt verreden."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "A-status",
-    "explanation": "De status die Nederlandse topsporters krijgen van het NOC*NSF, wat recht geeft op een vergoeding."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "NOC*NSF",
     "explanation": "De koepelorganisatie voor de sport in Nederland, gevestigd op Papendal."
   },
@@ -24423,11 +23778,6 @@
     "category": "Sport & Sporters",
     "word": "Tour de France Femmes",
     "explanation": "De officiële Ronde van Frankrijk voor vrouwen, die in 2024 in Rotterdam startte."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "La Course",
-    "explanation": "De voormalige eendaagse wielerwedstrijd voor vrouwen tijdens de Tour de France."
   },
   {
     "category": "Sport & Sporters",
@@ -24451,11 +23801,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Rabona",
-    "explanation": "Een voetbaltechniek waarbij de bal achter het standbeen langs wordt getrapt."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Omhaal",
     "explanation": "Een acrobatische manier om de bal in de lucht te trappen terwijl je achterover duikt."
   },
@@ -24463,11 +23808,6 @@
     "category": "Sport & Sporters",
     "word": "Cruijff-draai",
     "explanation": "De beroemde beweging waarbij Johan Cruijff zijn tegenstander het bos in stuurde door de bal achter zijn standbeen langs te kappen."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Zidane-pirouette",
-    "explanation": "De truc waarbij een voetballer over de bal draait om een tegenstander te passeren."
   },
   {
     "category": "Sport & Sporters",
@@ -24491,18 +23831,8 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Valstrik",
-    "explanation": "Een verborgen strik of list om iemand of iets te vangen."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Ghelamco Arena",
     "explanation": "Het moderne stadion van de Belgische club AA Gent."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Jan Louwers Stadion",
-    "explanation": "Het stadion van FC Eindhoven."
   },
   {
     "category": "Sport & Sporters",
@@ -24533,11 +23863,6 @@
     "category": "Sport & Sporters",
     "word": "Croky Cup",
     "explanation": "De commerciële naam voor de Beker van België."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "De Zilveren vloot",
-    "explanation": "Verwijzing naar de Spaanse zilvervloot die Piet Hein in 1628 buitmaakte."
   },
   {
     "category": "Sport & Sporters",
@@ -24726,11 +24051,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Zinedine Zidane",
-    "explanation": "Franse legende bekend om zijn elegantie, twee goals in de WK-finale '98 en zijn kopstoot in 2006."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "David Beckham",
     "explanation": "Engelse stijlicoon bekend om zijn fantastische vrije trappen en zijn tijd bij Manchester United."
   },
@@ -24796,11 +24116,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Hat-trick",
-    "explanation": "Wanneer een speler drie doelpunten maakt in één wedstrijd."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "Europa League",
     "explanation": "De competitie onder de Champions League waar teams als Ajax en Feyenoord vaak in spelen."
   },
@@ -24851,11 +24166,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Stadion de Kuip",
-    "explanation": "De bijnaam voor het iconische stadion van Feyenoord in Rotterdam."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "EK 2024",
     "explanation": "Het Europees Kampioenschap voetbal dat in de zomer van 2024 in Duitsland werd gehouden."
   },
@@ -24871,11 +24181,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Tattoo-voetballer",
-    "explanation": "Informele aanduiding voor een voetballer met opvallend veel tatoeages."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "De Muur",
     "explanation": "Een muur of afscheiding; in sport vaak de rij verdedigers bij een vrije trap."
   },
@@ -24886,28 +24191,13 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Corner vlag",
+    "word": "Cornervlag",
     "explanation": "De vlag op de hoek van het veld waar de hoekschop wordt genomen."
   },
   {
     "category": "Sport & Sporters",
     "word": "Kopbal",
     "explanation": "Een doelpunt of pass die met het hoofd wordt gemaakt."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Assistent-scheidsrechter",
-    "explanation": "De officiële naam voor de grensrechter."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Strafschop",
-    "explanation": "De Nederlandse naam voor een penalty."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Extra tijd",
-    "explanation": "De paar minuten die aan het eind van elke helft worden bijgeteld."
   },
   {
     "category": "Sport & Sporters",
@@ -24953,11 +24243,6 @@
     "category": "Sport & Sporters",
     "word": "Transfervrij",
     "explanation": "Wanneer een speler zonder afkoopsom naar een andere club kan omdat zijn contract afloopt."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Matahari",
-    "explanation": "Artiestennaam van Margaretha Zelle, de Nederlandse danseres en vermeende spionne Mata Hari."
   },
   {
     "category": "Sport & Sporters",
@@ -25018,11 +24303,6 @@
     "category": "Sport & Sporters",
     "word": "Daley Blind",
     "explanation": "De zoon van Danny Blind, een slimme verdediger die na Ajax bij Bayern en Girona ging spelen."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Doke Schmidt",
-    "explanation": "Nederlandse profvoetballer die als verdediger onder meer voor sc Heerenveen speelde."
   },
   {
     "category": "Sport & Sporters",
@@ -25626,11 +24906,6 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Het spits afbijten",
-    "explanation": "Als eerste aan iets moeilijks of nieuws beginnen."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
     "word": "Met de deur in huis vallen",
     "explanation": "Meteen over het belangrijkste onderwerp beginnen zonder inleiding."
   },
@@ -25708,11 +24983,6 @@
     "category": "Spreekwoorden & Gezegden",
     "word": "Liefde maakt blind",
     "explanation": "Als je verliefd bent, zie je de fouten van de ander niet meer."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
-    "word": "Lulut",
-    "explanation": "Geen gangbaar Nederlands woord; meestal een eigennaam."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -25806,8 +25076,8 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Bot vangst",
-    "explanation": "Verkeerde spelling van 'botvangst': een afwijzing of vergeefse poging."
+    "word": "Bot vangen",
+    "explanation": "Een afwijzing krijgen of zonder succes proberen iets te bereiken."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -25857,12 +25127,12 @@
   {
     "category": "Spreekwoorden & Gezegden",
     "word": "Je hand in het vuur steken voor iemand",
-    "explanation": "Eruit durven gaan dat iemand volkomen betrouwbaar is."
+    "explanation": "Er vast van overtuigd zijn dat iemand betrouwbaar is."
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Bakstenen in de maag hebben",
-    "explanation": "Vlaams gezegde voor de drang van veel Belgen om een eigen huis te bouwen."
+    "word": "Een baksteen in de maag hebben",
+    "explanation": "De sterke wens hebben om een eigen huis te bouwen of te bezitten."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -25936,11 +25206,6 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Een vliegende kiep",
-    "explanation": "Iemand die op verschillende posities inzetbaar is, vaak in het voetbal."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
     "word": "Met twee maten meten",
     "explanation": "Dezelfde fout bij de één zwaarder bestraffen dan bij de ander."
   },
@@ -25963,11 +25228,6 @@
     "category": "Spreekwoorden & Gezegden",
     "word": "Wie de schoen past, trekke hem aan",
     "explanation": "Als je je aangesproken voelt door kritiek, zal het wel op jou slaan."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
-    "word": "Kappen met die onzin",
-    "explanation": "Ophouden met die flauwekul."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -26073,11 +25333,6 @@
     "category": "Spreekwoorden & Gezegden",
     "word": "Een vinger in de pap hebben",
     "explanation": "Invloed hebben op een beslissing of gang van zaken."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
-    "word": "De bloemetjes buiten zetten",
-    "explanation": "Lekker gaan feesten."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -26261,11 +25516,6 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "De handdoek in de ring werpen",
-    "explanation": "Opgeven."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
     "word": "Het hoofd boven water houden",
     "explanation": "Financieel net kunnen overleven."
   },
@@ -26333,11 +25583,6 @@
     "category": "Spreekwoorden & Gezegden",
     "word": "Het loopt als een trein",
     "explanation": "Het gaat heel erg goed en vlot."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
-    "word": "Onder de duim houden",
-    "explanation": "Controleren."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -26411,8 +25656,8 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Iemand in de kaart kijken",
-    "explanation": "Iemands geheime plannen doorzien."
+    "word": "Iemand in de kaarten kijken",
+    "explanation": "Ontdekken wat iemands plannen of bedoelingen zijn."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -26433,10 +25678,5 @@
     "category": "Spreekwoorden & Gezegden",
     "word": "Iemand de zak geven",
     "explanation": "Iemand ontslaan."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
-    "word": "Een vliegende kiep zijn",
-    "explanation": "Overal inzetbaar zijn."
   }
 ]
