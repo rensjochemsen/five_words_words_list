@@ -1,7 +1,7 @@
 [
   {
     "category": "90's & 00's Nostalgie",
-    "word": "MSN Messenger",
+    "word": "MSN",
     "explanation": "Hét chatprogramma van de jaren '00 waar je je naam veranderde in songteksten en 'nudges' stuurde om aandacht te trekken."
   },
   {
@@ -311,11 +311,6 @@
   },
   {
     "category": "90's & 00's Nostalgie",
-    "word": "Blueband verzamelalbums",
-    "explanation": "De boeken die je volplakte met plaatjes van dieren of de ruimte die je bij de boter kreeg."
-  },
-  {
-    "category": "90's & 00's Nostalgie",
     "word": "Wuppies",
     "explanation": "De pluizige beestjes met plakoogjes van de Albert Heijn tijdens het WK 2006."
   },
@@ -368,11 +363,6 @@
     "category": "90's & 00's Nostalgie",
     "word": "Inbelverbinding",
     "explanation": "Internetten via de telefoonlijn waardoor je niet bereikbaar was voor gesprekken."
-  },
-  {
-    "category": "90's & 00's Nostalgie",
-    "word": "Tamagotchi kerkhof",
-    "explanation": "De plek waar je digitale huisdier eindigde als je hem een weekend was vergeten."
   },
   {
     "category": "90's & 00's Nostalgie",
@@ -756,7 +746,7 @@
   },
   {
     "category": "Nintendo",
-    "word": "Super Nintendo (SNES)",
+    "word": "Super Nintendo",
     "explanation": "De 16-bit opvolger van de NES, beroemd om games als Super Mario World en F-Zero."
   },
   {
@@ -1011,11 +1001,6 @@
   },
   {
     "category": "Anderlecht",
-    "word": "RSCA",
-    "explanation": "De afkorting die supporters en media gebruiken voor RSC Anderlecht."
-  },
-  {
-    "category": "Anderlecht",
     "word": "Sporting",
     "explanation": "De bijnaam waarmee veel supporters simpelweg naar Anderlecht verwijzen."
   },
@@ -1036,7 +1021,7 @@
   },
   {
     "category": "Anderlecht",
-    "word": "Constant Vanden Stockstadion",
+    "word": "Vanden Stockstadion",
     "explanation": "De vroegere naam van het stadion van Anderlecht, genoemd naar de legendarische voorzitter."
   },
   {
@@ -1068,11 +1053,6 @@
     "category": "Anderlecht",
     "word": "Recordkampioen",
     "explanation": "Anderlecht wordt zo genoemd omdat het de meeste landstitels van Belgie heeft."
-  },
-  {
-    "category": "Anderlecht",
-    "word": "34 landstitels",
-    "explanation": "Het aantal Belgische titels waarmee Anderlecht recordhouder is."
   },
   {
     "category": "Anderlecht",
@@ -1326,7 +1306,7 @@
   },
   {
     "category": "Econometrie",
-    "word": "Kleinste kwadratenmethode",
+    "word": "OLS",
     "explanation": "OLS (Ordinary Least Squares); de techniek om de som van de kwadraten van de residuen te minimaliseren om een lijn te fitten."
   },
   {
@@ -1431,7 +1411,7 @@
   },
   {
     "category": "Econometrie",
-    "word": "Bayesiaanse",
+    "word": "Bayes",
     "explanation": "Een tak van de econometrie waarbij voorkennis (priors) wordt gecombineerd met nieuwe data."
   },
   {
@@ -1446,12 +1426,12 @@
   },
   {
     "category": "Econometrie",
-    "word": "Dummy variabele",
+    "word": "Dummy",
     "explanation": "Een variabele die alleen de waarden 0 of 1 kan aannemen om kwalitatieve kenmerken aan te duiden."
   },
   {
     "category": "Econometrie",
-    "word": "Lasso regressie",
+    "word": "Lasso",
     "explanation": "Een methode die variabelenselectie doet door een straf (penalty) op de grootte van de coëfficiënten te zetten."
   },
   {
@@ -1701,7 +1681,7 @@
   },
   {
     "category": "Game of Thrones",
-    "word": "Eddard Stark",
+    "word": "Ned Stark",
     "explanation": "Ned; het morele kompas van de serie wiens onverwachte onthoofding de oorlog ontketende."
   },
   {

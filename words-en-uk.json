@@ -26,7 +26,7 @@
   },
   {
     "category": "The Arts & Literature",
-    "word": "Pablo Picasso",
+    "word": "Picasso",
     "explanation": "The Spanish artist who co-founded the Cubist movement and is one of the most influential painters of the 20th century."
   },
   {
@@ -76,7 +76,7 @@
   },
   {
     "category": "The Arts & Literature",
-    "word": "The Chronicles of Narnia",
+    "word": "Narnia",
     "explanation": "C.S. Lewis's series of fantasy novels about children who enter a magical world through a wardrobe."
   },
   {
@@ -138,11 +138,6 @@
     "category": "The Arts & Literature",
     "word": "Iliad",
     "explanation": "Homer's epic poem about the Trojan War and the hero Achilles."
-  },
-  {
-    "category": "The Arts & Literature",
-    "word": "The Diary of a Young Girl",
-    "explanation": "The published journal of Anne Frank, written while she was in hiding from the Nazis in Amsterdam."
   },
   {
     "category": "The Arts & Literature",
@@ -586,7 +581,7 @@
   },
   {
     "category": "The Arts & Literature",
-    "word": "Metropolitan Museum of Art",
+    "word": "The Met",
     "explanation": "Commonly known as 'The Met,' it is the largest art museum in the United States, located in New York City."
   },
   {
@@ -606,11 +601,6 @@
   },
   {
     "category": "The Arts & Literature",
-    "word": "The Museum of Modern Art",
-    "explanation": "Commonly known as MoMA, it is an art museum in Midtown Manhattan, New York City, often identified as the most influential museum of modern art in the world."
-  },
-  {
-    "category": "The Arts & Literature",
     "word": "Tate Modern",
     "explanation": "A modern art gallery located in London, it is Britain's national gallery of international modern art."
   },
@@ -626,12 +616,12 @@
   },
   {
     "category": "The Arts & Literature",
-    "word": "The Grammy Awards",
+    "word": "The Grammys",
     "explanation": "Awards presented by the Recording Academy to recognize achievements in the music industry."
   },
   {
     "category": "The Arts & Literature",
-    "word": "The Tony Awards",
+    "word": "The Tonys",
     "explanation": "Awards that recognize excellence in live Broadway theatre."
   },
   {
@@ -658,11 +648,6 @@
     "category": "The Arts & Literature",
     "word": "Masterpiece",
     "explanation": "A work of outstanding artistry, skill, or workmanship."
-  },
-  {
-    "category": "The Arts & Literature",
-    "word": "Potboiler",
-    "explanation": "A book, painting, or other creative work produced solely to make the author or artist a profit."
   },
   {
     "category": "The Arts & Literature",
@@ -896,7 +881,7 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Mercedes-Benz",
+    "word": "Mercedes",
     "explanation": "A luxury automotive brand from Germany known for its three-pointed star logo and high-end sedans."
   },
   {
@@ -1151,7 +1136,7 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "General Electric",
+    "word": "GE",
     "explanation": "An American conglomerate that operates in aviation, power, and renewable energy, once led by the famous Jack Welch."
   },
   {
@@ -1336,7 +1321,7 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Tiffany & Co.",
+    "word": "Tiffany",
     "explanation": "A luxury American jewelry retailer famous for its diamond rings and its signature 'Tiffany Blue' boxes."
   },
   {
@@ -1536,7 +1521,7 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Electronic Arts",
+    "word": "EA",
     "explanation": "Also known as EA, a leading video game company famous for its sports games like 'FIFA' and 'Madden NFL.'"
   },
   {
@@ -1626,13 +1611,8 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "General Motors",
+    "word": "GM",
     "explanation": "Also known as GM, a massive American automaker that owns brands like Chevrolet, GMC, and Cadillac."
-  },
-  {
-    "category": "Brands & Companies",
-    "word": "Volkswagen Group",
-    "explanation": "One of the world's largest automakers, owning brands like Audi, Bentley, Porsche, and Lamborghini."
   },
   {
     "category": "Brands & Companies",
@@ -1656,7 +1636,7 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Delta Air Lines",
+    "word": "Delta",
     "explanation": "A major American airline and one of the world's oldest airlines in operation."
   },
   {
@@ -1776,7 +1756,7 @@
   },
   {
     "category": "Brands & Companies",
-    "word": "Columbia Sportswear",
+    "word": "Columbia",
     "explanation": "An American company that manufactures and distributes outerwear and sportswear, known for its practical outdoor gear."
   },
   {
@@ -2101,7 +2081,7 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Remote Control",
+    "word": "Remote",
     "explanation": "A handheld device used to operate equipment, such as a television or stereo, from a distance."
   },
   {
@@ -2566,7 +2546,7 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Television",
+    "word": "TV",
     "explanation": "A device with a screen used for receiving and watching broadcast signals of moving images and sound."
   },
   {
@@ -2693,11 +2673,6 @@
     "category": "Everyday Objects",
     "word": "Blinds",
     "explanation": "A window covering made of slats of fabric, wood, or metal that can be adjusted to let in light."
-  },
-  {
-    "category": "Everyday Objects",
-    "word": "Wastebasket",
-    "explanation": "A small bin for paper and other light waste, often used in offices or bedrooms."
   },
   {
     "category": "Everyday Objects",
@@ -3146,7 +3121,7 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Resealable Bag",
+    "word": "Ziplock Bag",
     "explanation": "A plastic bag with a seal that can be opened and closed again, often used for storing food."
   },
   {
@@ -3526,11 +3501,6 @@
   },
   {
     "category": "Everyday Objects",
-    "word": "Ottoman",
-    "explanation": "A low upholstered seat without a back or arms, often used as a footstool."
-  },
-  {
-    "category": "Everyday Objects",
     "word": "Footstool",
     "explanation": "A low piece of furniture used for resting one's feet on while sitting."
   },
@@ -3578,11 +3548,6 @@
     "category": "Everyday Objects",
     "word": "Doorbell",
     "explanation": "A button outside a house that makes a sound inside to alert people that someone is at the door."
-  },
-  {
-    "category": "Everyday Objects",
-    "word": "Knocker",
-    "explanation": "A hinged metal plate attached to a front door, used for hitting against a metal plate to get attention."
   },
   {
     "category": "Everyday Objects",
@@ -4051,7 +4016,7 @@
   },
   {
     "category": "Famous People",
-    "word": "Diana, Princess of Wales",
+    "word": "Princess Diana",
     "explanation": "The first wife of King Charles III and the mother of Princes William and Harry. She was beloved for her humanitarian work and was often referred to as 'The People's Princess.'"
   },
   {
@@ -4481,7 +4446,7 @@
   },
   {
     "category": "Famous People",
-    "word": "Grigori Rasputin",
+    "word": "Rasputin",
     "explanation": "A Russian mystic and self-proclaimed holy man who befriended the family of Nicholas II. He gained considerable influence in late Imperial Russia before his assassination."
   },
   {
@@ -4671,17 +4636,17 @@
   },
   {
     "category": "Famous People",
-    "word": "Charles III",
+    "word": "King Charles",
     "explanation": "He succeeded his mother, Queen Elizabeth II, in 2022 as King of the United Kingdom and other Commonwealth realms. He has long been associated with environmental and conservation causes."
   },
   {
     "category": "Famous People",
-    "word": "William, Prince of Wales",
+    "word": "Prince William",
     "explanation": "The heir apparent to the British throne and the eldest son of King Charles III and Princess Diana. He is involved in numerous charitable organizations, particularly those focused on mental health."
   },
   {
     "category": "Famous People",
-    "word": "Catherine, Princess of Wales",
+    "word": "Kate Middleton",
     "explanation": "Commonly known as Kate Middleton, she is the wife of Prince William. She is a prominent figure in the British Royal Family and is known for her work in early childhood development."
   },
   {
@@ -5011,11 +4976,6 @@
   },
   {
     "category": "Famous People",
-    "word": "Fred Rogers",
-    "explanation": "An American television host and Presbyterian minister known as the creator and host of 'Mister Rogers' Neighborhood.' He was famous for his kindness and his focus on children's emotional health."
-  },
-  {
-    "category": "Famous People",
     "word": "Anthony Bourdain",
     "explanation": "An American celebrity chef and travel documentarian who hosted 'No Reservations' and 'Parts Unknown.' He was celebrated for his storytelling and his exploration of international culture through food."
   },
@@ -5116,7 +5076,7 @@
   },
   {
     "category": "Famous People",
-    "word": "James Cook",
+    "word": "Captain Cook",
     "explanation": "A British explorer and captain in the Royal Navy who made three voyages to the Pacific Ocean. He is famous for his detailed maps of Newfoundland and for being the first European to contact the eastern coastline of Australia."
   },
   {
@@ -5641,11 +5601,6 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Mary Shelley",
-    "explanation": "Not a fictional character: Mary Shelley was an English author best known for writing 'Frankenstein.'"
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Ebenezer Scrooge",
     "explanation": "The miserly protagonist of Charles Dickens' 'A Christmas Carol' who is transformed into a kinder man after being visited by three ghosts on Christmas Eve."
   },
@@ -5781,17 +5736,12 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Dorothy Gale",
-    "explanation": "The young girl from Kansas who is transported to the magical Land of Oz. She is famous for her blue gingham dress and her ruby slippers."
-  },
-  {
-    "category": "Fictional Characters",
     "word": "Scarecrow",
     "explanation": "One of Dorothy's companions in 'The Wizard of Oz' who is in search of a brain. He is made of straw and is a loyal friend to Dorothy."
   },
   {
     "category": "Fictional Characters",
-    "word": "Tin Woodman",
+    "word": "Tin Man",
     "explanation": "A companion of Dorothy in 'The Wizard of Oz' who is in search of a heart. He is made entirely of tin and must be oiled to keep from rusting."
   },
   {
@@ -6341,7 +6291,7 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Arthur Read",
+    "word": "Arthur",
     "explanation": "An anthropomorphic aardvark who is the main character of a popular children's book and TV series, exploring themes of family and school life."
   },
   {
@@ -6406,7 +6356,7 @@
   },
   {
     "category": "Fictional Characters",
-    "word": "Drax the Destroyer",
+    "word": "Drax",
     "explanation": "A physically imposing member of the Guardians of the Galaxy who takes everything literally and seeks revenge for the death of his family."
   },
   {
@@ -6956,7 +6906,7 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Macaroni and Cheese",
+    "word": "Macaroni Cheese",
     "explanation": "A dish of cooked macaroni pasta and a cheese sauce, most commonly cheddar. It is a popular comfort food in many English-speaking countries."
   },
   {
@@ -7656,7 +7606,7 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Ice Cream Sundae",
+    "word": "Sundae",
     "explanation": "A dessert that typically consists of one or more scoops of ice cream topped with sauce or syrup and other toppings like sprinkles, whipped cream, or a cherry."
   },
   {
@@ -8136,7 +8086,7 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Haribo Goldbears",
+    "word": "Haribo",
     "explanation": "The original gummy bear candy, known for its chewy texture and various fruit flavours. The brand is a global leader in gelatin-based sweets."
   },
   {
@@ -8366,7 +8316,7 @@
   },
   {
     "category": "Food & Drinks",
-    "word": "Spaghetti Carbonara",
+    "word": "Carbonara",
     "explanation": "An Italian pasta dish from Rome made with eggs, hard cheese, cured pork, and black pepper."
   },
   {
@@ -8456,7 +8406,7 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Grand Theft Auto",
+    "word": "GTA",
     "explanation": "A controversial and highly successful open-world video game series known for crime, driving, and its 'V' installment."
   },
   {
@@ -9111,11 +9061,6 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Tabletop Game",
-    "explanation": "A broad category of games that includes board games, card games, and dice games played on a flat surface."
-  },
-  {
-    "category": "Games & Toys",
     "word": "Card Game",
     "explanation": "Any game using playing cards as the primary device with which the game is played."
   },
@@ -9128,11 +9073,6 @@
     "category": "Games & Toys",
     "word": "First-person Shooter",
     "explanation": "A video game genre centered on weapon-based combat through a first-person perspective."
-  },
-  {
-    "category": "Games & Toys",
-    "word": "Real-time Strategy",
-    "explanation": "A subgenre of strategy video games where the action in the game is continuous and players make decisions simultaneously."
   },
   {
     "category": "Games & Toys",
@@ -9226,11 +9166,6 @@
   },
   {
     "category": "Games & Toys",
-    "word": "Cross-platform",
-    "explanation": "A term used to describe a video game that can be played on multiple different devices or consoles."
-  },
-  {
-    "category": "Games & Toys",
     "word": "YouTube Gaming",
     "explanation": "A section of YouTube focused specifically on gaming content and live streams."
   },
@@ -9243,11 +9178,6 @@
     "category": "Games & Toys",
     "word": "Epic Games Store",
     "explanation": "A digital video game storefront operated by Epic Games."
-  },
-  {
-    "category": "Games & Toys",
-    "word": "GOG.com",
-    "explanation": "A digital distribution platform for video games and films, operated by CD Projekt."
   },
   {
     "category": "Games & Toys",
@@ -9276,7 +9206,7 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Police Officer",
+    "word": "Cop",
     "explanation": "A law enforcement officer who maintains public order and safety, protects people and property, and investigates crimes."
   },
   {
@@ -9766,7 +9696,7 @@
   },
   {
     "category": "General Knowledge",
-    "word": "School Principal",
+    "word": "Headteacher",
     "explanation": "The head of a school, responsible for its management and direction."
   },
   {
@@ -9798,11 +9728,6 @@
     "category": "General Knowledge",
     "word": "Diplomat",
     "explanation": "An official representing a country abroad."
-  },
-  {
-    "category": "General Knowledge",
-    "word": "Clergy",
-    "explanation": "The body of all people ordained for religious duties, especially in the Christian Church."
   },
   {
     "category": "General Knowledge",
@@ -10173,11 +10098,6 @@
     "category": "General Knowledge",
     "word": "Baking",
     "explanation": "The process of cooking food by dry heat, typically in an oven."
-  },
-  {
-    "category": "General Knowledge",
-    "word": "Collecting Antiques",
-    "explanation": "The hobby of seeking out and buying old objects such as furniture or art for their value or beauty."
   },
   {
     "category": "General Knowledge",
@@ -10561,7 +10481,7 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Flash Drive",
+    "word": "USB Stick",
     "explanation": "A small electronic device containing flash memory that is used for storing data or transferring it to or from a computer."
   },
   {
@@ -10658,11 +10578,6 @@
     "category": "General Knowledge",
     "word": "Matchstick",
     "explanation": "A short, slender piece of wood or cardboard tipped with a chemical substance which produces fire by friction."
-  },
-  {
-    "category": "General Knowledge",
-    "word": "Microwave Oven",
-    "explanation": "An oven that uses microwaves to cook or heat food."
   },
   {
     "category": "General Knowledge",
@@ -10783,11 +10698,6 @@
     "category": "General Knowledge",
     "word": "Skyscraper",
     "explanation": "A very tall building of many stories."
-  },
-  {
-    "category": "General Knowledge",
-    "word": "Apartment Complex",
-    "explanation": "A building or group of buildings containing many separate apartments."
   },
   {
     "category": "General Knowledge",
@@ -12001,11 +11911,6 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Wrap your head around something",
-    "explanation": "An idiom meaning to understand something complicated."
-  },
-  {
-    "category": "General Knowledge",
     "word": "Your guess is as good as mine",
     "explanation": "An idiom meaning I have no idea."
   },
@@ -12021,7 +11926,7 @@
   },
   {
     "category": "General Knowledge",
-    "word": "Action speaks louder than words",
+    "word": "Actions speak louder than words",
     "explanation": "A proverb meaning that what you do is more significant than what you say."
   },
   {
@@ -12131,7 +12036,7 @@
   },
   {
     "category": "History & Mythology",
-    "word": "Martin Luther King Jr.",
+    "word": "Martin Luther King",
     "explanation": "An American Baptist minister and activist who became the most visible spokesperson and leader in the civil rights movement."
   },
   {
@@ -12836,11 +12741,6 @@
   },
   {
     "category": "History & Mythology",
-    "word": "Great Sphinx",
-    "explanation": "A limestone statue of a reclining sphinx, a mythical creature with the body of a lion and the head of a human, located in Giza, Egypt."
-  },
-  {
-    "category": "History & Mythology",
     "word": "Liberty Bell",
     "explanation": "An iconic symbol of American independence, located in Philadelphia, Pennsylvania, famous for the crack in its side."
   },
@@ -13426,7 +13326,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "SpongeBob SquarePants",
+    "word": "SpongeBob",
     "explanation": "A long-running children's cartoon following the adventures of a cheerful yellow sponge who lives in a pineapple under the sea in the city of Bikini Bottom."
   },
   {
@@ -13476,7 +13376,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "E.T. the Extra-Terrestrial",
+    "word": "E.T.",
     "explanation": "A Steven Spielberg classic about a young boy who befriends a gentle alien stranded on Earth and tries to help him return to his home planet."
   },
   {
@@ -13816,7 +13716,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "Indiana Jones and the Raiders of the Lost Ark",
+    "word": "Raiders of the Lost Ark",
     "explanation": "The first film in the Indiana Jones series, where the archaeologist must find the Ark of the Covenant before it falls into the hands of the Nazis."
   },
   {
@@ -14003,11 +13903,6 @@
     "category": "Movies & TV",
     "word": "Law & Order",
     "explanation": "A long-running crime drama that follows the investigation of a crime by the police and the subsequent prosecution of the defendant by the district attorney."
-  },
-  {
-    "category": "Movies & TV",
-    "word": "CSI: Crime Scene Investigation",
-    "explanation": "A crime drama that follows a team of forensic investigators who use physical evidence to solve murders in Las Vegas."
   },
   {
     "category": "Movies & TV",
@@ -15246,7 +15141,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "Anchorman: The Legend of Ron Burgundy",
+    "word": "Anchorman",
     "explanation": "A comedy about a top-rated news anchor in the 1970s who clashes with a new female co-anchor."
   },
   {
@@ -15258,11 +15153,6 @@
     "category": "Movies & TV",
     "word": "Dumb and Dumber",
     "explanation": "A slapstick comedy about two well-meaning but incredibly dim-witted friends who travel across the country to return a briefcase."
-  },
-  {
-    "category": "Movies & TV",
-    "word": "Ace Ventura: Pet Detective",
-    "explanation": "A comedy starring Jim Carrey as a goofy detective who specializes in finding missing animals, specifically the kidnapped mascot of the Miami Dolphins."
   },
   {
     "category": "Movies & TV",
@@ -15651,7 +15541,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "Dwayne 'The Rock' Johnson",
+    "word": "The Rock",
     "explanation": "A former professional wrestler who became one of the highest-paid movie stars in the world, known for 'Jumanji' and 'Fast & Furious.'"
   },
   {
@@ -16026,7 +15916,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "The Emmy Awards",
+    "word": "The Emmys",
     "explanation": "The primary awards ceremony celebrating excellence in the television industry."
   },
   {
@@ -16106,7 +15996,7 @@
   },
   {
     "category": "Movies & TV",
-    "word": "Amazon Prime Video",
+    "word": "Amazon prime",
     "explanation": "A streaming service included with an Amazon Prime membership, featuring originals like 'The Boys' and 'The Marvelous Mrs. Maisel.'"
   },
   {
@@ -16821,7 +16711,7 @@
   },
   {
     "category": "Music",
-    "word": "Notorious B.I.G.",
+    "word": "Biggie",
     "explanation": "Also known as Biggie Smalls, a massive figure in 90s East Coast hip-hop famous for 'Juicy' and 'Big Poppa.'"
   },
   {
@@ -18206,7 +18096,7 @@
   },
   {
     "category": "Music",
-    "word": "Glastonbury Festival",
+    "word": "Glastonbury",
     "explanation": "The huge music and arts festival in Somerset, famous for muddy fields, giant crowds, and headline Pyramid Stage performances."
   },
   {
@@ -18311,7 +18201,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Louvre Museum",
+    "word": "Louvre",
     "explanation": "The world's largest art museum and a historic monument in Paris, France, home to the Mona Lisa and the Venus de Milo."
   },
   {
@@ -18886,7 +18776,7 @@
   },
   {
     "category": "Places & Landmarks",
-    "word": "Great Pyramids of Giza",
+    "word": "Great Pyramids",
     "explanation": "Ancient royal tombs located in Egypt, including the Great Pyramid, which is one of the Seven Wonders of the Ancient World."
   },
   {
@@ -19353,11 +19243,6 @@
     "category": "Places & Landmarks",
     "word": "The Sistine Chapel",
     "explanation": "A chapel in the Apostolic Palace in Vatican City, famous for its ceiling painted by Michelangelo and for hosting the papal conclave."
-  },
-  {
-    "category": "Places & Landmarks",
-    "word": "The Guggenheim Museum Bilbao",
-    "explanation": "A museum of modern and contemporary art in Bilbao, Spain, famous for its innovative titanium-clad architecture designed by Frank Gehry."
   },
   {
     "category": "Places & Landmarks",
@@ -20371,7 +20256,7 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Carbohydrates",
+    "word": "Carbs",
     "explanation": "Large group of organic compounds occurring in foods and living tissues and including sugars, starch, and cellulose."
   },
   {
@@ -20486,11 +20371,6 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Solar Energy",
-    "explanation": "Radiant light and heat from the Sun that is harnessed using a range of technologies such as solar power to generate electricity."
-  },
-  {
-    "category": "Science & Nature",
     "word": "Wind Turbine",
     "explanation": "A device that converts the kinetic energy of wind into electrical energy."
   },
@@ -20556,7 +20436,7 @@
   },
   {
     "category": "Science & Nature",
-    "word": "Hubble Space Telescope",
+    "word": "Hubble Telescope",
     "explanation": "A space telescope that was launched into low Earth orbit in 1990 and remains in operation, taking iconic images of deep space."
   },
   {
@@ -21145,11 +21025,6 @@
     "explanation": "The shaggy long-haired cattle breed from Scotland, instantly recognisable by its horns and fringe."
   },
   {
-    "category": "Science & Nature",
-    "word": "English Oak",
-    "explanation": "A large long-lived oak tree native to much of Britain and strongly associated with the English countryside."
-  },
-  {
     "category": "Sports",
     "word": "Football",
     "explanation": "The world's most popular sport, played between two teams of eleven players with a spherical ball on a rectangular field with a goal at each end."
@@ -21346,11 +21221,6 @@
   },
   {
     "category": "Sports",
-    "word": "Equestrian",
-    "explanation": "Sports related to horse riding, including disciplines such as dressage, show jumping, and eventing."
-  },
-  {
-    "category": "Sports",
     "word": "Horse Racing",
     "explanation": "An equestrian performance sport, typically involving two or more horses ridden by jockeys over a set distance for competition."
   },
@@ -21433,11 +21303,6 @@
     "category": "Sports",
     "word": "CrossFit",
     "explanation": "A branded fitness regimen that involves constantly varied functional movements performed at high intensity."
-  },
-  {
-    "category": "Sports",
-    "word": "Soccer Ball",
-    "explanation": "A spherical ball used in the sport of football, typically featuring a black-and-white pentagonal pattern."
   },
   {
     "category": "Sports",
@@ -21636,7 +21501,7 @@
   },
   {
     "category": "Sports",
-    "word": "Liverpool FC",
+    "word": "Liverpool",
     "explanation": "A historic English football club famous for its 'You'll Never Walk Alone' anthem and its passionate fan base."
   },
   {
@@ -21951,7 +21816,7 @@
   },
   {
     "category": "Sports",
-    "word": "Wembley Stadium",
+    "word": "Wembley",
     "explanation": "The iconic national stadium of England, known for hosting major football matches and its famous arch."
   },
   {

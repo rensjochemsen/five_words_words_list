@@ -41,11 +41,6 @@
   },
   {
     "category": "90's & 00's Nostalgia",
-    "word": "Dial-up modem",
-    "explanation": "The noisy box that screamed before connecting you to the internet."
-  },
-  {
-    "category": "90's & 00's Nostalgia",
     "word": "Nickelodeon",
     "explanation": "The kids' TV channel behind slime, cartoons, and after-school obsession."
   },
@@ -221,7 +216,7 @@
   },
   {
     "category": "90's & 00's Nostalgia",
-    "word": "Jansport backpack",
+    "word": "JanSport",
     "explanation": "The backpack brand that felt like it was in every middle and high school hallway."
   },
   {
@@ -256,7 +251,7 @@
   },
   {
     "category": "90's & 00's Nostalgia",
-    "word": "SpongeBob SquarePants",
+    "word": "SpongeBob",
     "explanation": "The wildly quotable cartoon sponge who ruled 2000s kids TV."
   },
   {
@@ -366,11 +361,6 @@
   },
   {
     "category": "90's & 00's Nostalgia",
-    "word": "Dial-up internet",
-    "explanation": "The era when using the internet tied up the phone line."
-  },
-  {
-    "category": "90's & 00's Nostalgia",
     "word": "Neopets",
     "explanation": "The virtual pet website that turned feeding digital creatures into a daily routine."
   },
@@ -386,7 +376,7 @@
   },
   {
     "category": "Econometrics",
-    "word": "Least squares method",
+    "word": "OLS",
     "explanation": "The standard fitting method that minimizes the squared residuals, usually referred to as OLS."
   },
   {
@@ -511,7 +501,7 @@
   },
   {
     "category": "Econometrics",
-    "word": "Lasso regression",
+    "word": "Lasso",
     "explanation": "A regression method that shrinks coefficients and can set some of them exactly to zero."
   },
   {
@@ -761,7 +751,7 @@
   },
   {
     "category": "Game of Thrones",
-    "word": "Eddard Stark",
+    "word": "Ned Stark",
     "explanation": "Ned Stark, the honorable lord whose execution kicked off the war."
   },
   {
@@ -3546,7 +3536,7 @@
   },
   {
     "category": "Nintendo",
-    "word": "Super Nintendo (SNES)",
+    "word": "Super Nintendo",
     "explanation": "Nintendo's classic 16-bit console, home to many of its most beloved games."
   },
   {

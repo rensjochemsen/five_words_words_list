@@ -246,7 +246,7 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "USB-stick",
+    "word": "USB",
     "explanation": "Een klein opslagmedium voor computerbestanden."
   },
   {
@@ -268,11 +268,6 @@
     "category": "Alledaagse Voorwerpen",
     "word": "Ventilator",
     "explanation": "Een apparaat met draaiende bladen dat voor verkoeling zorgt door lucht te blazen."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
-    "word": "Radiator",
-    "explanation": "De metalen plaat aan de muur die warm wordt door het cv-water."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -323,11 +318,6 @@
     "category": "Alledaagse Voorwerpen",
     "word": "Douchekop",
     "explanation": "Het uiteinde van de slang waar het water uit komt in de douche."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
-    "word": "Zeepdispenser",
-    "explanation": "Een pompje waar vloeibare handzeep uit komt."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -1026,11 +1016,6 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Push-pin",
-    "explanation": "Een variant van de punaise met een gekleurd plastic greepje."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
     "word": "Stanley-mes",
     "explanation": "Een uitschuifbaar, zeer scherp mes voor klusjes."
   },
@@ -1526,7 +1511,7 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Personenweegschaal",
+    "word": "Weegschaal",
     "explanation": "Een apparaat in de badkamer waar je op gaat staan om je gewicht te zien."
   },
   {
@@ -1538,11 +1523,6 @@
     "category": "Alledaagse Voorwerpen",
     "word": "Kruik",
     "explanation": "Een metalen of rubberen fles die je vult met heet water tegen kou of buikpijn."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
-    "word": "Kersenzak",
-    "explanation": "Een kussentje gevuld met kersenpitten dat je opwarmt in de magnetron."
   },
   {
     "category": "Alledaagse Voorwerpen",
@@ -1761,7 +1741,7 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Wielrenfiets",
+    "word": "Racefiets",
     "explanation": "Een hele lichte fiets met dunne bandjes en een krom stuur."
   },
   {
@@ -1966,11 +1946,6 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Kledingroller",
-    "explanation": "Een rolletje met plakpapier om pluisjes en haren van je zwarte kleding te verwijderen."
-  },
-  {
-    "category": "Alledaagse Voorwerpen",
     "word": "Kledinghanger",
     "explanation": "Een voorwerp van hout, metaal of plastic waar je een jas of blouse aan ophangt in de kast."
   },
@@ -2111,7 +2086,7 @@
   },
   {
     "category": "Alledaagse Voorwerpen",
-    "word": "Waslap",
+    "word": "Washandje",
     "explanation": "Een klein doekje waar je je hand in steekt om jezelf te wassen."
   },
   {
@@ -2431,11 +2406,6 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Ilias en Odyssee",
-    "explanation": "De twee grote epische gedichten uit de Griekse oudheid, toegeschreven aan Homeros."
-  },
-  {
-    "category": "Boeken & Literatuur",
     "word": "Homeros",
     "explanation": "De blinde Griekse dichter uit de oudheid."
   },
@@ -2566,7 +2536,7 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Libris Literatuur Prijs",
+    "word": "Librisprijs",
     "explanation": "Een van de belangrijkste prijzen voor Nederlandstalige literatuur."
   },
   {
@@ -2776,7 +2746,7 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Gollum / Smeagol",
+    "word": "Gollum",
     "explanation": "Het wezen dat geobsedeerd is door de ring en 'My precious' zegt."
   },
   {
@@ -3211,11 +3181,6 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Leesplankje van Hoogeveen",
-    "explanation": "Aap, Noot, Mies... de manier waarop generaties Nederlanders leerden lezen."
-  },
-  {
-    "category": "Boeken & Literatuur",
     "word": "Het Gouden Penseel",
     "explanation": "De prijs voor de best geïllustreerde kinderboeken van het jaar."
   },
@@ -3251,7 +3216,7 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Protagonist",
+    "word": "Hoofdpersoon",
     "explanation": "De hoofdrolspeler of de 'held' van een boek."
   },
   {
@@ -3283,11 +3248,6 @@
     "category": "Boeken & Literatuur",
     "word": "Non-fictie",
     "explanation": "Boeken die gebaseerd zijn op de werkelijkheid, zoals informatieboeken of biografieën."
-  },
-  {
-    "category": "Boeken & Literatuur",
-    "word": "Eponiem",
-    "explanation": "Een woord dat is afgeleid van de naam van een persoon, zoals 'braille' of 'diesel'."
   },
   {
     "category": "Boeken & Literatuur",
@@ -3351,11 +3311,6 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Stripverhaal",
-    "explanation": "Een verhaal verteld in tekeningen met tekst in tekstballonnetjes."
-  },
-  {
-    "category": "Boeken & Literatuur",
     "word": "Manga",
     "explanation": "De Japanse vorm van het stripboek."
   },
@@ -3386,7 +3341,7 @@
   },
   {
     "category": "Boeken & Literatuur",
-    "word": "Opgedragen aan",
+    "word": "Opdracht",
     "explanation": "De zin voorin een boek waarmee de schrijver het werk eert aan een geliefde of vriend."
   },
   {
@@ -3563,11 +3518,6 @@
     "category": "Boeken & Literatuur",
     "word": "Memoires",
     "explanation": "De herinneringen van een bekend persoon aan zijn of haar eigen leven."
-  },
-  {
-    "category": "Boeken & Literatuur",
-    "word": "Omnibus",
-    "explanation": "Een dik boek waarin meerdere boeken van dezelfde schrijver of over hetzelfde onderwerp zijn gebundeld."
   },
   {
     "category": "Dieren & Natuur",
@@ -4701,11 +4651,6 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Mimicry",
-    "explanation": "Het verschijnsel waarbij een dier lijkt op een ander (vaak gevaarlijker) dier om vijanden af te schrikken."
-  },
-  {
-    "category": "Dieren & Natuur",
     "word": "Biodiversiteit",
     "explanation": "De verscheidenheid aan verschillende soorten planten en dieren in een gebied."
   },
@@ -4743,11 +4688,6 @@
     "category": "Dieren & Natuur",
     "word": "Vinnen",
     "explanation": "De uitsteeksels aan het lichaam van een vis die helpen bij het zwemmen en sturen."
-  },
-  {
-    "category": "Dieren & Natuur",
-    "word": "Slagpennen",
-    "explanation": "De grote, sterke veren aan de vleugels van een vogel die nodig zijn om te vliegen."
   },
   {
     "category": "Dieren & Natuur",
@@ -4966,11 +4906,6 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Mycelium",
-    "explanation": "Het netwerk van schimmeldraden onder de grond."
-  },
-  {
-    "category": "Dieren & Natuur",
     "word": "Vingerhoedskruid",
     "explanation": "Een hoge plant met klokvormige paarse of witte bloemen, erg giftig."
   },
@@ -5111,11 +5046,6 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Löss",
-    "explanation": "Een vruchtbare windafzetting die je vooral in Zuid-Limburg vindt."
-  },
-  {
-    "category": "Dieren & Natuur",
     "word": "Ijsberg",
     "explanation": "Een groot stuk landijs dat in zee is afgebroken en drijft."
   },
@@ -5221,7 +5151,7 @@
   },
   {
     "category": "Dieren & Natuur",
-    "word": "Richter-schaal",
+    "word": "Schaal van Richter",
     "explanation": "De schaal waarop de kracht van een aardbeving wordt gemeten."
   },
   {
@@ -5246,7 +5176,7 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Stamppot Boerenkool",
+    "word": "Boerenkool",
     "explanation": "Een typisch Nederlands wintergerecht van gestampte aardappels en kool, vaak met rookworst."
   },
   {
@@ -5326,7 +5256,7 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Pasta Carbonara",
+    "word": "Carbonara",
     "explanation": "Italiaans pastagerecht met een saus op basis van eieren, kaas, spek en zwarte peper."
   },
   {
@@ -5346,7 +5276,7 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Baguette",
+    "word": "Stokbrood",
     "explanation": "Het bekende lange, Franse stokbrood."
   },
   {
@@ -5461,7 +5391,7 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Parmigiano Reggiano",
+    "word": "Parmezaanse kaas",
     "explanation": "De echte Italiaanse Parmezaanse kaas die vaak over de pasta wordt geraspt."
   },
   {
@@ -6221,7 +6151,7 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Bami Goreng",
+    "word": "Bami",
     "explanation": "Indonesisch gerecht van gebakken noedels."
   },
   {
@@ -6551,11 +6481,6 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Profiteroles",
-    "explanation": "Kleine gevulde soesjes die vaak met chocoladesaus worden geserveerd."
-  },
-  {
-    "category": "Eten & Drinken",
     "word": "Baklava",
     "explanation": "Een heel zoet Turks/Arabisch gebakje van filodeeg, noten en honing."
   },
@@ -6726,7 +6651,7 @@
   },
   {
     "category": "Eten & Drinken",
-    "word": "Nespresso-apparaat",
+    "word": "Nespresso",
     "explanation": "Een koffiemachine die werkt met de bekende aluminium capsules."
   },
   {
@@ -7466,7 +7391,7 @@
   },
   {
     "category": "Films & Series",
-    "word": "Home Alone 2: Lost in New York",
+    "word": "Home Alone 2",
     "explanation": "Het vervolg waarin Kevin per ongeluk op een vliegtuig naar New York stapt."
   },
   {
@@ -8166,17 +8091,12 @@
   },
   {
     "category": "Films & Series",
-    "word": "The Hunger Games: The Ballad of Songbirds & Snakes",
-    "explanation": "De prequel-film over de jonge jaren van president Snow."
-  },
-  {
-    "category": "Films & Series",
     "word": "Wonka",
     "explanation": "De film uit 2023 over de jonge jaren van de chocolademaker, gespeeld door Timothée Chalamet."
   },
   {
     "category": "Films & Series",
-    "word": "Dune: Part Two",
+    "word": "Dune 2",
     "explanation": "Het scifi-vervolg uit 2024 waarin Paul Atreides wraak zweert op de woestijnplaneet Arrakis."
   },
   {
@@ -8251,7 +8171,7 @@
   },
   {
     "category": "Films & Series",
-    "word": "Goede Tijden, Slechte Tijden",
+    "word": "GTST",
     "explanation": "De langstlopende Nederlandse soapserie, die zich afspeelt in het fictieve Meerdijk."
   },
   {
@@ -8336,7 +8256,7 @@
   },
   {
     "category": "Films & Series",
-    "word": "SpongeBob SquarePants",
+    "word": "SpongeBob",
     "explanation": "Een gele spons die in een ananas diep in de zee woont."
   },
   {
@@ -8871,7 +8791,7 @@
   },
   {
     "category": "Films & Series",
-    "word": "Glass Onion: A Knives Out Mystery",
+    "word": "Glass Onion",
     "explanation": "De Netflix-hit over detective Benoit Blanc die een mysterie oplost op een privé-eiland."
   },
   {
@@ -10181,7 +10101,7 @@
   },
   {
     "category": "Films & Series",
-    "word": "Thomas Shelby",
+    "word": "Tommy Shelby",
     "explanation": "De leider van de Peaky Blinders, gespeeld door Cillian Murphy."
   },
   {
@@ -11106,7 +11026,7 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Grand Theft Auto (GTA)",
+    "word": "GTA",
     "explanation": "Een 'open world' game bekend om de vrijheid, snelle auto's en criminele missies."
   },
   {
@@ -11181,7 +11101,7 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Rubik's Cube",
+    "word": "Rubiks kubus",
     "explanation": "De beroemde draaikubus met zes verschillende kleuren die je weer op de juiste plek moet krijgen."
   },
   {
@@ -11256,7 +11176,7 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Hula-hoop",
+    "word": "Hoepel",
     "explanation": "Een grote ring die je om je middel laat draaien door met je heupen te bewegen."
   },
   {
@@ -11386,12 +11306,12 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "The Legend of Zelda",
+    "word": "Zelda",
     "explanation": "Spelreeks over de held Link die het koninkrijk Hyrule moet redden."
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Sonic the Hedgehog",
+    "word": "Sonic",
     "explanation": "De blauwe egel van SEGA die razendsnel door levels rent en ringen verzamelt."
   },
   {
@@ -11611,11 +11531,6 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Radiografisch bestuurbaar",
-    "explanation": "Speelgoed (zoals een auto of drone) dat je op afstand bedient met een zender."
-  },
-  {
-    "category": "Games & Speelgoed",
     "word": "Drone",
     "explanation": "Een onbemand luchtvaartuigje met vier propellers en vaak een camera."
   },
@@ -11711,7 +11626,7 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Wie is de Mol? (Bordspel)",
+    "word": "Wie is de mol?",
     "explanation": "Bordspel gebaseerd op het bekende tv-programma."
   },
   {
@@ -11896,12 +11811,7 @@
   },
   {
     "category": "Games & Speelgoed",
-    "word": "Arcade",
-    "explanation": "Een hal vol met grote spelcomputers waar je vroeger een muntje in moest gooien."
-  },
-  {
-    "category": "Games & Speelgoed",
-    "word": "Pinball",
+    "word": "Flipperkast",
     "explanation": "Een flipperkast waarbij je een balletje met flippers in het spel moet houden."
   },
   {
@@ -11991,7 +11901,7 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Maarten Luther King",
+    "word": "Martin Luther King",
     "explanation": "De Amerikaanse burgerrechtenactivist bekend van zijn 'I have a dream'-toespraak."
   },
   {
@@ -12186,11 +12096,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Mikhail Gorbatsjov",
-    "explanation": "De laatste leider van de Sovjet-Unie, bekend van Glasnost en Perestrojka."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Margaret Thatcher",
     "explanation": "De 'Iron Lady', de eerste vrouwelijke premier van het Verenigd Koninkrijk."
   },
@@ -12211,7 +12116,7 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Christopher Columbus",
+    "word": "Columbus",
     "explanation": "De ontdekkingsreiziger die in 1492 Amerika 'ontdekte'."
   },
   {
@@ -12621,7 +12526,7 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Watergate-schandaal",
+    "word": "Watergate",
     "explanation": "Het schandaal dat leidde tot het aftreden van de Amerikaanse president Richard Nixon."
   },
   {
@@ -12961,11 +12866,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Henry VIII",
-    "explanation": "De Engelse koning die zes vrouwen had en de Anglicaanse kerk stichtte."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Elizabeth I",
     "explanation": "De 'Virgin Queen' van Engeland uit de 16e eeuw, waaronder de Spaanse Armada werd verslagen."
   },
@@ -13291,11 +13191,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Marshallhulp",
-    "explanation": "De economische steun van de VS aan Europa na de Tweede Wereldoorlog."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Tibet",
     "explanation": "De regio in de Himalaya die door China wordt bestuurd en waar de Dalai Lama vandaan komt."
   },
@@ -13351,7 +13246,7 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Moammar al-Qadhafi",
+    "word": "Khadaffi",
     "explanation": "De excentrieke dictator van Libië die in 2011 ten val werd gebracht."
   },
   {
@@ -13411,7 +13306,7 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Amnistie",
+    "word": "Amnestie",
     "explanation": "Een algemene kwijtschelding van straf voor een groep personen."
   },
   {
@@ -13606,11 +13501,6 @@
   },
   {
     "category": "Geschiedenis & Politiek",
-    "word": "Navo-bondgenoot",
-    "explanation": "Een land dat lid is van de NAVO en belooft andere leden te helpen bij een aanval."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
     "word": "Populisme",
     "explanation": "Een politieke stijl waarbij de 'gewone burger' wordt afgezet tegen de 'corrupte elite'."
   },
@@ -13783,11 +13673,6 @@
     "category": "Geschiedenis & Politiek",
     "word": "AOW",
     "explanation": "Het basispensioen voor iedere Nederlander vanaf de pensioengerechtigde leeftijd."
-  },
-  {
-    "category": "Geschiedenis & Politiek",
-    "word": "Lidmaatschap van de EU",
-    "explanation": "Het feit dat Nederland en België deel uitmaken van de Europese Unie."
   },
   {
     "category": "Geschiedenis & Politiek",
@@ -14261,7 +14146,7 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Algorithm",
+    "word": "Algoritme",
     "explanation": "De computerformule die bepaalt welke video's of berichten jij op je tijdlijn te zien krijgt."
   },
   {
@@ -14351,23 +14236,13 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Plant mom / dad",
-    "explanation": "Iemand die heel veel kamerplanten heeft en deze met veel liefde verzorgt."
-  },
-  {
-    "category": "Internet & Lifestyle",
-    "word": "Oat milk",
+    "word": "Havermelk",
     "explanation": "Havermelk; de populairste plantaardige vervanger voor koemelk in de koffie."
   },
   {
     "category": "Internet & Lifestyle",
     "word": "Avocado toast",
     "explanation": "Geroosterd brood belegd met avocado, bekend als populair ontbijt- en brunchgerecht."
-  },
-  {
-    "category": "Internet & Lifestyle",
-    "word": "Stanley Cup",
-    "explanation": "In deze context: de grote herbruikbare drinkbeker van Stanley die een socialmediahype werd."
   },
   {
     "category": "Internet & Lifestyle",
@@ -14486,7 +14361,7 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Two-factor authentication",
+    "word": "Tweestapsverificatie",
     "explanation": "Een extra beveiligingsstap waarbij je naast je wachtwoord ook een code op je telefoon nodig hebt."
   },
   {
@@ -14556,12 +14431,7 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "The Cloud",
-    "explanation": "De verzamelnaam voor opslag en diensten die via internet toegankelijk zijn."
-  },
-  {
-    "category": "Internet & Lifestyle",
-    "word": "Subscription",
+    "word": "Abonnement",
     "explanation": "Een abonnement op een dienst zoals Spotify, Netflix of een app."
   },
   {
@@ -14571,7 +14441,7 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Newsletter",
+    "word": "Nieuwsbrief",
     "explanation": "Een e-mail die je periodiek ontvangt van een persoon of bedrijf met updates."
   },
   {
@@ -14641,7 +14511,7 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Profile picture",
+    "word": "Profielfoto",
     "explanation": "De foto die naast je naam staat op social media."
   },
   {
@@ -14806,7 +14676,7 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Web browser",
+    "word": "Browser",
     "explanation": "Het programma waarmee je op internet surft (zoals Chrome of Safari)."
   },
   {
@@ -14836,7 +14706,7 @@
   },
   {
     "category": "Internet & Lifestyle",
-    "word": "Shopping cart",
+    "word": "Winkelmandje",
     "explanation": "De virtuele plek waar je producten verzamelt voordat je afrekent in een webshop."
   },
   {
@@ -15016,7 +14886,7 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Guggenheim Museum",
+    "word": "Guggenheim",
     "explanation": "Beroemd museum in New York (spiraalvormig) of Bilbao (titanium platen)."
   },
   {
@@ -15031,18 +14901,13 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Marmersculptuur",
+    "word": "Marmeren beeld",
     "explanation": "Een beeldhouwwerk dat uit een groot blok marmer is gehakt."
   },
   {
     "category": "Kunst & Architectuur",
     "word": "Glas-in-lood",
     "explanation": "Gekleurde ramen die je vaak in kerken ziet, waarbij stukjes glas in loden lijsten zitten."
-  },
-  {
-    "category": "Kunst & Architectuur",
-    "word": "Gargouille",
-    "explanation": "Een waterspuwer op een kathedraal, vaak in de vorm van een monsterlijk wezen."
   },
   {
     "category": "Kunst & Architectuur",
@@ -15206,12 +15071,12 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "David van Michelangelo",
+    "word": "David",
     "explanation": "Het reusachtige marmeren beeld van de Bijbelse held in Florence."
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Jheronimus Bosch",
+    "word": "Jeroen Bosch",
     "explanation": "Nederlandse schilder uit de middeleeuwen bekend om zijn monsters en religieuze symboliek."
   },
   {
@@ -15296,11 +15161,6 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Zandlopergevel",
-    "explanation": "Een geveltype met een ingesnoerd midden, waardoor de vorm op een zandloper lijkt."
-  },
-  {
-    "category": "Kunst & Architectuur",
     "word": "Amsterdamse School",
     "explanation": "Architectuurstijl met veel baksteen, ronde vormen en decoratieve details (bijv. Het Schip)."
   },
@@ -15341,7 +15201,7 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Sfinx van Gizeh",
+    "word": "Sfinx",
     "explanation": "Het enorme kalkstenen beeld van een liggende leeuw met een menselijk hoofd."
   },
   {
@@ -15351,12 +15211,12 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Capitol",
+    "word": "Capitool",
     "explanation": "Het gebouw in Washington D.C. met de grote witte koepel waar het Congres vergadert."
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Forbidden City",
+    "word": "Verboden Stad",
     "explanation": "De Verboden Stad; het voormalige Chinese keizerlijke paleis in Peking."
   },
   {
@@ -15371,7 +15231,7 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Kathedraal van Notre-Dame",
+    "word": "Notre-Dame",
     "explanation": "Het beroemde gotische gebouw op het Île de la Cité in Parijs."
   },
   {
@@ -15386,7 +15246,7 @@
   },
   {
     "category": "Kunst & Architectuur",
-    "word": "Statue of Liberty",
+    "word": "Vrijheidsbeeld",
     "explanation": "Het Vrijheidsbeeld; een geschenk van Frankrijk aan de Verenigde Staten."
   },
   {
@@ -15463,11 +15323,6 @@
     "category": "Kunst & Architectuur",
     "word": "National Gallery",
     "explanation": "Het grote kunstmuseum aan Trafalgar Square in Londen."
-  },
-  {
-    "category": "Kunst & Architectuur",
-    "word": "Metropolitan Museum of Art",
-    "explanation": "Ook wel 'The Met' genoemd, het grootste kunstmuseum van de Verenigde Staten."
   },
   {
     "category": "Kunst & Architectuur",
@@ -15808,11 +15663,6 @@
     "category": "Merken & Bedrijven",
     "word": "Stella Artois",
     "explanation": "Beroemd Belgisch pilsener, onderdeel van het reusachtige AB InBev."
-  },
-  {
-    "category": "Merken & Bedrijven",
-    "word": "Lotus Bakeries",
-    "explanation": "Belgisch bedrijf wereldberoemd om hun Biscoff-speculoosjes."
   },
   {
     "category": "Merken & Bedrijven",
@@ -17351,7 +17201,7 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Domino's Pizza",
+    "word": "Domino's",
     "explanation": "De grootste pizzabezorger ter wereld."
   },
   {
@@ -17496,7 +17346,7 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Landal GreenParks",
+    "word": "Landal",
     "explanation": "Organisatie van vakantieparken midden in de natuur."
   },
   {
@@ -17561,7 +17411,7 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "G-Star RAW",
+    "word": "G-Star",
     "explanation": "Nederlands jeansmerk bekend om ongewassen denim en industriële ontwerpen."
   },
   {
@@ -17786,11 +17636,6 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Lotus Biscoff",
-    "explanation": "De internationale naam voor de Belgische speculoosjes."
-  },
-  {
-    "category": "Merken & Bedrijven",
     "word": "Febo",
     "explanation": "Nederlandse snackbarketen beroemd om de automatiek (de muur)."
   },
@@ -17881,7 +17726,7 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Microsoft Teams",
+    "word": "Teams",
     "explanation": "De zakelijke software voor videovergaderen en samenwerken."
   },
   {
@@ -18126,7 +17971,7 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Electronic Arts (EA)",
+    "word": "EA",
     "explanation": "Het bedrijf achter FIFA, The Sims en Battlefield."
   },
   {
@@ -18201,11 +18046,6 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "RTL Nederland",
-    "explanation": "Commercieel mediabedrijf van zenders als RTL 4, 5, 7 en 8."
-  },
-  {
-    "category": "Merken & Bedrijven",
     "word": "SBS6",
     "explanation": "De grootste commerciële zender van het Talpa-concern."
   },
@@ -18231,7 +18071,7 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Het Algemeen Dagblad (AD)",
+    "word": "AD",
     "explanation": "Grote Nederlandse krant met veel aandacht voor regio en sport."
   },
   {
@@ -18241,12 +18081,12 @@
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "NRC Handelsblad",
+    "word": "NRC",
     "explanation": "Nederlandse krant die bekendstaat om diepgang en liberale wortels."
   },
   {
     "category": "Merken & Bedrijven",
-    "word": "Het Laatste Nieuws (HLN)",
+    "word": "Het Laatste Nieuws",
     "explanation": "De populairste krant en nieuwssite van Vlaanderen."
   },
   {
@@ -19726,11 +19566,6 @@
   },
   {
     "category": "Muziek & Wereldsterren",
-    "word": "Dub",
-    "explanation": "Een genre dat voortkwam uit reggae, waarbij vooral bas en echo centraal staan."
-  },
-  {
-    "category": "Muziek & Wereldsterren",
     "word": "Lose Yourself",
     "explanation": "De Oscar-winnende rap van Eminem uit de film 8 Mile."
   },
@@ -19776,7 +19611,7 @@
   },
   {
     "category": "Muziek & Wereldsterren",
-    "word": "Notorious B.I.G.",
+    "word": "Biggie",
     "explanation": "De rivaliserende rap-legende van 2Pac, ook wel Biggie Smalls genoemd, bekend van 'Juicy'."
   },
   {
@@ -19941,7 +19776,7 @@
   },
   {
     "category": "Muziek & Wereldsterren",
-    "word": "Grammy Award",
+    "word": "Grammy",
     "explanation": "De belangrijkste muziekprijs ter wereld die jaarlijks in de Verenigde Staten wordt uitgereikt."
   },
   {
@@ -20011,12 +19846,7 @@
   },
   {
     "category": "Muziek & Wereldsterren",
-    "word": "A-kant",
-    "explanation": "De kant van een vinylplaat of single waar de belangrijkste hit op staat."
-  },
-  {
-    "category": "Muziek & Wereldsterren",
-    "word": "Backing vocals",
+    "word": "Achtergrondzang",
     "explanation": "De achtergrondzangers die de hoofdartiest ondersteunen."
   },
   {
@@ -20936,11 +20766,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "De Gizeh-hoogvlakte",
-    "explanation": "De plek waar de beroemde piramides en de Sfinx staan."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Marrakech",
     "explanation": "Een van de koningssteden van Marokko, beroemd om het Djemaa el Fna-plein."
   },
@@ -20951,7 +20776,7 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Mount Kilimanjaro",
+    "word": "Kilimanjaro",
     "explanation": "De hoogste berg van Afrika, gelegen in Tanzania."
   },
   {
@@ -21253,11 +21078,6 @@
     "category": "Plekken & Bezienswaardigheden",
     "word": "Champs-Élysées",
     "explanation": "De breedste en meest bekende laan van Parijs, vol met luxe winkels."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Riviera",
-    "explanation": "De zonnige kustlijn van Frankrijk en Italië, bekend om plaatsen als Nice en Cannes."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -21836,11 +21656,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Schloss Schönbrunn",
-    "explanation": "Het immense zomerpaleis van de Sissi in Wenen."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Zürich",
     "explanation": "De grootste stad van Zwitserland, een belangrijk wereldcentrum voor bankwezen en financiën."
   },
@@ -22076,11 +21891,6 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Onze Lieve Vrouwentoren",
-    "explanation": "De bekende kerktoren in Amersfoort, ook wel 'Lange Jan' genoemd."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Westerkerk",
     "explanation": "De beroemde kerk in Amsterdam aan de Prinsengracht met de hoogste kerktoren van de stad."
   },
@@ -22101,17 +21911,12 @@
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Deltapark Neeltje Jans",
-    "explanation": "Attractiepark in Zeeland rondom de Deltawerken."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
     "word": "Artis",
     "explanation": "De oudste dierentuin van Nederland, in het centrum van Amsterdam."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
-    "word": "Diergaarde Blijdorp",
+    "word": "Blijdorp",
     "explanation": "De dierentuin in Rotterdam, bekend van gorilla Bokito en het Oceanium."
   },
   {
@@ -22158,11 +21963,6 @@
     "category": "Plekken & Bezienswaardigheden",
     "word": "Bobbejaanland",
     "explanation": "Pretpark in Lichtaart, opgericht door zanger Bobbejaan Schoepen."
-  },
-  {
-    "category": "Plekken & Bezienswaardigheden",
-    "word": "Grote Markt",
-    "explanation": "Het centrale plein van veel steden (zoals Brussel, Antwerpen of Groningen) omringd door historische gebouwen."
   },
   {
     "category": "Plekken & Bezienswaardigheden",
@@ -22581,12 +22381,12 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Wereldkampioenschap Voetbal (WK)",
+    "word": "WK voetbal",
     "explanation": "Het toernooi waar landen strijden om de gouden wereldbeker."
   },
   {
     "category": "Sport & Sporters",
-    "word": "Europees Kampioenschap Voetbal (EK)",
+    "word": "EK voetbal",
     "explanation": "Het vierjaarlijkse voetbaltoernooi voor Europese landen."
   },
   {
@@ -22606,7 +22406,7 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Tour of Flanders (Ronde van Vlaanderen)",
+    "word": "Ronde van Vlaanderen",
     "explanation": "De belangrijkste eendaagse wielerwedstrijd van België, vol kasseien en heuvels."
   },
   {
@@ -23941,7 +23741,7 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Badminton shuttle",
+    "word": "Shuttle",
     "explanation": "Het voorwerp met veertjes waarmee bij badminton wordt gespeeld."
   },
   {
@@ -24281,7 +24081,7 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Knock-out (KO)",
+    "word": "Knock-out",
     "explanation": "Wanneer een bokser door een klap niet meer binnen tien seconden kan opstaan."
   },
   {
@@ -24686,7 +24486,7 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Neymar Jr.",
+    "word": "Neymar",
     "explanation": "Braziliaanse ster bekend om zijn ongekende techniek en de duurste transfer aller tijden naar PSG."
   },
   {
@@ -24801,11 +24601,6 @@
   },
   {
     "category": "Sport & Sporters",
-    "word": "Tattoo-voetballer",
-    "explanation": "Informele aanduiding voor een voetballer met opvallend veel tatoeages."
-  },
-  {
-    "category": "Sport & Sporters",
     "word": "De Muur",
     "explanation": "Een muur of afscheiding; in sport vaak de rij verdedigers bij een vrije trap."
   },
@@ -24848,11 +24643,6 @@
     "category": "Sport & Sporters",
     "word": "Interland",
     "explanation": "Een wedstrijd tussen twee nationale teams (landenteams)."
-  },
-  {
-    "category": "Sport & Sporters",
-    "word": "Rugnummer 10",
-    "explanation": "Het nummer dat traditioneel gedragen wordt door de beste spelmaker."
   },
   {
     "category": "Sport & Sporters",
@@ -25421,11 +25211,6 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "De pot verwijst de ketel dat hij zwart ziet",
-    "explanation": "Iemand bekritiseren om een fout die je zelf ook maakt."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
     "word": "Achter het net vissen",
     "explanation": "Net te laat zijn voor een kans of een voordeeltje."
   },
@@ -25781,11 +25566,6 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Oost west, asbest",
-    "explanation": "Woordgrap op het spreekwoord 'Oost west, thuis best'."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
     "word": "Bezoek en vis blijven drie dagen fris",
     "explanation": "Je moet niet te lang bij iemand blijven logeren."
   },
@@ -25821,7 +25601,7 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Het heft in eigen handen nemen",
+    "word": "Het heft in eigen hand nemen",
     "explanation": "Zelf het initiatief nemen of de leiding pakken."
   },
   {
@@ -25883,11 +25663,6 @@
     "category": "Spreekwoorden & Gezegden",
     "word": "Er geen gras over laten groeien",
     "explanation": "Iets meteen aanpakken zonder uitstel."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
-    "word": "Achter de wolken schijnt de zon",
-    "explanation": "Zelfs in moeilijke tijden is er hoop op betere dagen."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -26031,11 +25806,6 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Het kind bij de naam noemen",
-    "explanation": "Precies en eerlijk zeggen waar het op staat."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
     "word": "Een vliegende start",
     "explanation": "Heel goed en snel aan iets beginnen."
   },
@@ -26078,11 +25848,6 @@
     "category": "Spreekwoorden & Gezegden",
     "word": "Een kat in de zak kopen",
     "explanation": "Iets kopen wat achteraf een miskoop blijkt te zijn."
-  },
-  {
-    "category": "Spreekwoorden & Gezegden",
-    "word": "Voor galg en rad opgroeien",
-    "explanation": "Opgroeien op een manier dat het waarschijnlijk is dat je later in de criminaliteit belandt."
   },
   {
     "category": "Spreekwoorden & Gezegden",
@@ -26186,7 +25951,7 @@
   },
   {
     "category": "Spreekwoorden & Gezegden",
-    "word": "Praten als een kip zonder kop",
+    "word": "Als een kip zonder kop",
     "explanation": "Dingen zeggen zonder erover na te denken."
   },
   {

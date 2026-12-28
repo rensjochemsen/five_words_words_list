@@ -1,7 +1,7 @@
 [
   {
     "category": "90's & 00's Nostalgie",
-    "word": "MSN Messenger",
+    "word": "MSN",
     "explanation": "Hét chatprogramma van de jaren '00 waar je je naam veranderde in songteksten en 'nudges' stuurde om aandacht te trekken."
   },
   {
@@ -311,11 +311,6 @@
   },
   {
     "category": "90's & 00's Nostalgie",
-    "word": "Blueband verzamelalbums",
-    "explanation": "De boeken die je volplakte met plaatjes van dieren of de ruimte die je bij de boter kreeg."
-  },
-  {
-    "category": "90's & 00's Nostalgie",
     "word": "Wuppies",
     "explanation": "De pluizige beestjes met plakoogjes van de Albert Heijn tijdens het WK 2006."
   },
@@ -368,11 +363,6 @@
     "category": "90's & 00's Nostalgie",
     "word": "Inbelverbinding",
     "explanation": "Internetten via de telefoonlijn waardoor je niet bereikbaar was voor gesprekken."
-  },
-  {
-    "category": "90's & 00's Nostalgie",
-    "word": "Tamagotchi kerkhof",
-    "explanation": "De plek waar je digitale huisdier eindigde als je hem een weekend was vergeten."
   },
   {
     "category": "90's & 00's Nostalgie",
@@ -756,7 +746,7 @@
   },
   {
     "category": "Nintendo",
-    "word": "Super Nintendo (SNES)",
+    "word": "Super Nintendo",
     "explanation": "De 16-bit opvolger van de NES, beroemd om games als Super Mario World en F-Zero."
   },
   {
@@ -1686,11 +1676,6 @@
   },
   {
     "category": "Ajax",
-    "word": "Amin Younes",
-    "explanation": "De Duitse dribbelaar die uitblonk met versnellingen en acties vanaf links."
-  },
-  {
-    "category": "Ajax",
     "word": "Kasper Dolberg",
     "explanation": "De ijskoude Deense spits die doorbrak onder Peter Bosz."
   },
@@ -1736,18 +1721,8 @@
   },
   {
     "category": "Ajax",
-    "word": "De Toekomst",
-    "explanation": "Het jeugdcomplex van Ajax, met onder meer het hoofdveld voor Jong Ajax en jeugdteams."
-  },
-  {
-    "category": "Ajax",
     "word": "De 34e titel",
     "explanation": "De emotionele landstitel die werd opgedragen aan Abdelhak Nouri."
-  },
-  {
-    "category": "Ajax",
-    "word": "15 mei 2011",
-    "explanation": "De dag van de 'beslissingswedstrijd' tegen FC Twente voor de 30e titel."
   },
   {
     "category": "Ajax",
@@ -1831,11 +1806,6 @@
   },
   {
     "category": "Ajax",
-    "word": "Gerrie Muhren",
-    "explanation": "Middenvelder uit het gouden elftal, beroemd om zijn hooghoudmoment in Bernabéu."
-  },
-  {
-    "category": "Ajax",
     "word": "Wim Jonk",
     "explanation": "Middenvelder met een fluwelen trap, later hoofd jeugdopleiding."
   },
@@ -1866,11 +1836,6 @@
   },
   {
     "category": "Ajax",
-    "word": "Frank Arnesen",
-    "explanation": "De Deense middenvelder die in 1975 met Ajax de KNVB-beker won."
-  },
-  {
-    "category": "Ajax",
     "word": "Ajax Life",
     "explanation": "Het blad van de officiële supportersvereniging."
   },
@@ -1886,7 +1851,7 @@
   },
   {
     "category": "Econometrie",
-    "word": "Kleinste kwadratenmethode",
+    "word": "OLS",
     "explanation": "OLS (Ordinary Least Squares); de techniek om de som van de kwadraten van de residuen te minimaliseren om een lijn te fitten."
   },
   {
@@ -1991,7 +1956,7 @@
   },
   {
     "category": "Econometrie",
-    "word": "Bayesiaanse",
+    "word": "Bayes",
     "explanation": "Een tak van de econometrie waarbij voorkennis (priors) wordt gecombineerd met nieuwe data."
   },
   {
@@ -2006,12 +1971,12 @@
   },
   {
     "category": "Econometrie",
-    "word": "Dummy variabele",
+    "word": "Dummy",
     "explanation": "Een variabele die alleen de waarden 0 of 1 kan aannemen om kwalitatieve kenmerken aan te duiden."
   },
   {
     "category": "Econometrie",
-    "word": "Lasso regressie",
+    "word": "Lasso",
     "explanation": "Een methode die variabelenselectie doet door een straf (penalty) op de grootte van de coëfficiënten te zetten."
   },
   {
@@ -2261,7 +2226,7 @@
   },
   {
     "category": "Game of Thrones",
-    "word": "Eddard Stark",
+    "word": "Ned Stark",
     "explanation": "Ned; het morele kompas van de serie wiens onverwachte onthoofding de oorlog ontketende."
   },
   {
