@@ -1,0 +1,13 @@
+{
+  "files": {
+    "words-en-uk-pro.json": "1b434f1ac3e9100a155e7fa63b20cef60b7ff7c148ecf6d990c21fce8914b853",
+    "words-en-uk.json": "585c354e4845fe644cbe52ed91b60a141c4011a8b775aa3003807590dc9ac59a",
+    "words-en-us-pro.json": "8658b6ecdbb64825ea6dcd412777c089a60454aa73f7082cfd92f2bbcef3c4ac",
+    "words-en-us.json": "ff6f604751b2b107b46668d1709e543edfec52c4422fa5e1af9d735fc33a5758",
+    "words-nl-be-pro.json": "e8e822cc38c7aee4ee935d0d2b85a40dfe07c2735049be35e72a170e5593a161",
+    "words-nl-be.json": "6319d7b29611b84a82b5685122df76d4b71fd06a0aca49705ddffb545dece7dd",
+    "words-nl-nl-pro.json": "3d53514f0a1fc219b13fcf2d7357ef3fc40989e54e9a20ac2533cae877b7884e",
+    "words-nl-nl.json": "5975d05212d4395d9bd397bef2b791eb9f6fdf915b42df0fd7348b26fbbf5c36"
+  },
+  "version": 4
+}
